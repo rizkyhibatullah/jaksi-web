@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rekomendasi Fasilitas - PILAHIN JAKARTA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<style>
+  .rec-item { padding:14px; border:1px solid var(--color-border); border-radius:12px; margin-bottom:10px; cursor:pointer; transition:all 0.15s; }
+  .rec-item:hover { border-color: var(--color-primary-400); background: var(--color-primary-50); }
+  .rec-item.active { border-color: var(--color-primary-600); background: var(--color-primary-50); box-shadow: var(--shadow-sm); }
+  .rec-rank { width:32px; height:32px; border-radius:8px; background: var(--color-primary-600); color:#fff; font-weight:800; font-size:14px; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .rec-rank.silver { background: var(--color-eco-600); }
+  .rec-rank.bronze { background: var(--color-warning); }
+</style>
+</head>
+<body>
+<div id="root"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/maps.js"></script>
+<script>
+let selectedMaterial = 'pet_bottle';
+
+const content = `
+  <div class="page-head">
+    <div>
+      <h1 class="page-title">Rekomendasi Fasilitas</h1>
+      <p class="page-subtitle">Sistem mencari fasilitas yang menerima material tertentu, lalu mengurutkannya berdasarkan kedekatan lokasi dengan pengguna. Rekomendasi mempertimbangkan kesesuaian material terlebih dahulu, kemudian jarak geografis.</p>
+    </div>
+  </div>
+
+  <!-- Pilih Material -->
+  <div class="card mb-4">
+    <div class="card-body">
+      <div class="flex items-center gap-3" style="flex-wrap:wrap;">
+        <div>
+          <div class="text-sm" style="font-weight:700; color: var(--color-text);">Material yang akan disalurkan:</div>
+          <div class="text-muted text-xs">Pilih kelas YOLO untuk mencari fasilitas yang menerima material tersebut</div>
+        </div>
+        <div style="flex:1; min-width:240px;">
+          <select class="select" id="matSelect" onchange="changeMaterial(this.value)">
+            ${WASTE_CLASSES.map(c => `<option value="${c.code}" ${c.code === selectedMaterial ? 'selected' : ''}>${c.name} &middot; ${c.category}</option>`).join('')}
+          </select>
+        </div>
+        <div class="text-sm" style="color: var(--color-text-2);">
+          Lokasi pengguna: <strong class="text-mono">Jl. Kebon Jeruk Raya</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid grid-2-1" style="align-items:start;">
+    <!-- Kiri: Daftar Rekomendasi -->
+    <div>
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <div class="card-title">Fasilitas yang Direkomendasikan</div>
+            <div class="card-sub" id="recSub">Diurutkan berdasarkan jarak dari lokasi pengguna</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div id="recList"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kanan: Peta & Info -->
+    <div class="flex" style="flex-direction:column; gap:16px; position:sticky; top:88px;">
+      <div class="card" style="padding:0; overflow:hidden;">
+        <div class="card-head">
+          <div>
+            <div class="card-title">Rute pada Peta</div>
+            <div class="card-sub">Garis hijau menunjukkan jarak lurus (Haversine)</div>
+          </div>
+        </div>
+        <div class="map-frame short" style="border:none; border-radius:0;">
+          <div id="mapRec"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <div class="card-title">Catatan Rekomendasi</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="text-sm" style="color: var(--color-text-2);">
+            <p class="mb-3">Fasilitas yang lokasinya dekat tetapi belum memiliki informasi penerimaan material tidak akan ditampilkan sebagai rekomendasi.</p>
+            <p class="mb-3">Jarak yang ditampilkan adalah jarak garis lurus (Haversine). Jarak perjalanan sebenarnya dapat dihitung menggunakan OSRM atau pgRouting.</p>
+            <p>Sistem tidak menjamin fasilitas selalu menerima sampah ketika pengguna datang. Konfirmasi langsung kepada pengelola tetap disarankan.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot-note">
+    <div>Perhitungan jarak: formula Haversine &middot; Jari-jari bumi 6.371 km</div>
+    <div>Rekomendasi berbasis kesesuaian material dan kedekatan lokasi</div>
+  </div>
+`;
+
+document.getElementById('root').innerHTML = renderShell('rekomendasi', ['Beranda', 'Rekomendasi Fasilitas'], content);
+
+let mapInstance, markerLayer, routeLayer;
+
+function buildRecommendations(code) {
+  const cls = findClass(code);
+  const facilities = FACILITIES
+    .filter(f => f.materials.includes(code))
+    .map(f => {
+      const dist = haversine(USER_LOCATION, [f.lat, f.lng]);
+      const eta = Math.round(dist * 3); // estimasi menit kasar untuk kota
+      const price = PRICES[code];
+      return { ...f, distance: dist, eta, price };
+    })
+    .sort((a, b) => a.distance - b.distance);
+  return { cls, facilities };
+}
+
+function renderRecommendations() {
+  const { cls, facilities } = buildRecommendations(selectedMaterial);
+  const list = document.getElementById('recList');
+
+  if (facilities.length === 0) {
+    list.innerHTML = `
+      <div style="text-align:center; padding:30px 12px; color: var(--color-text-muted);">
+        <div style="font-weight:700; color: #92400E; margin-bottom:6px;">Belum ada fasilitas yang tercatat menerima material ini</div>
+        <div class="text-sm">Material: <strong>${cls.name}</strong>. Coba material lain atau hubungi administrator untuk menambahkan data penerimaan.</div>
+      </div>
+    `;
+    document.getElementById('recSub').textContent = '0 fasilitas direkomendasikan';
+    return;
+  }
+
+  document.getElementById('recSub').textContent = facilities.length + ' fasilitas direkomendasikan untuk ' + cls.name;
+
+  list.innerHTML = facilities.map((f, i) => {
+    const rankClass = i === 0 ? '' : i === 1 ? 'silver' : i === 2 ? 'bronze' : '';
+    const rankStyle = i >= 3 ? 'background:var(--color-surface-2); color:var(--color-text-muted);' : '';
+    const hasPrice = f.price && f.price.ref !== null;
+    return `
+      <div class="rec-item" data-id="${f.id}" onclick="selectRec(${f.id})" ${f.status !== 'Aktif' ? 'style="opacity:0.75; border-color:var(--color-warning);"' : ''}>
+        <div class="flex items-center gap-3">
+          <div class="rec-rank ${rankClass}" style="${rankStyle}">${i + 1}</div>
+          <div style="flex:1; min-width:0;">
+            <div class="flex items-center gap-2 mb-2" style="flex-wrap:wrap;">
+              <span class="badge" style="font-size:10.5px; background:${f.type==='BSU'?'var(--color-primary-50)':f.type==='BSI'?'var(--color-eco-50)':'var(--color-warning-bg)'}; color:${f.type==='BSU'?'var(--color-primary-700)':f.type==='BSI'?'var(--color-eco-600)':'#92400E'}; border-color:${f.type==='BSU'?'#E0EEFC':f.type==='BSI'?'#BBF7D0':'#FDE68A'};">${f.type}</span>
+              ${f.status === 'Aktif' ? '<span class="badge"><span class="dot"></span>Aktif</span>' : '<span class="badge warning"><span class="dot"></span>Tutup Sementara</span>'}
+              ${hasPrice ? `<span class="badge eco">Harga: Rp ${f.price.ref.toLocaleString('id-ID')}/kg</span>` : ''}
+            </div>
+            <div style="font-weight:700; color: var(--color-text); font-size:14px; line-height:1.3;">${f.name}</div>
+            <div class="text-muted text-xs mt-2">${f.address}, ${f.subdistrict}</div>
+            <div class="text-muted text-xs">${f.district} &middot; Verifikasi ${f.verified}</div>
+            ${f.status !== 'Aktif' ? '<div class="text-xs" style="color:#92400E; margin-top:4px; font-weight:600;">Konfirmasi status operasional sebelum berkunjung.</div>' : ''}
+          </div>
+          <div style="text-align:right; flex-shrink:0;">
+            <div style="font-size:18px; font-weight:800; color: var(--color-primary-700);">${f.distance.toFixed(1)}<span style="font-size:12px; color: var(--color-text-muted);"> km</span></div>
+            <div class="text-muted text-xs">~${f.eta} menit</div>
+          </div>
+        </div>
+      </div>
+    `;
+  }).join('');
+
+  renderMapRecommendations(facilities);
+}
+
+function renderMapRecommendations(facilities) {
+  if (!mapInstance) return;
+  markerLayer.clearLayers();
+  routeLayer.clearLayers();
+
+  L.marker(USER_LOCATION, { icon: userIcon() })
+    .bindPopup('<div class="pop-title">Lokasi Anda</div><div class="pop-row">Jl. Kebon Jeruk Raya, Kebon Jeruk</div>')
+    .addTo(markerLayer);
+
+  facilities.forEach((f, i) => {
+    L.marker([f.lat, f.lng], { icon: markerIcon(f.type) })
+      .bindPopup(popupHTML(f), { minWidth: 240 })
+      .addTo(markerLayer);
+
+    L.polyline([USER_LOCATION, [f.lat, f.lng]], {
+      color: i === 0 ? '#0f2a1a' : '#15803d',
+      weight: i === 0 ? 5 : 3.5,
+      opacity: i === 0 ? 0.9 : 0.6,
+      dashArray: '8, 8',
+    }).addTo(routeLayer);
+  });
+
+  if (facilities.length) {
+    const bounds = L.latLngBounds([USER_LOCATION, ...facilities.map(f => [f.lat, f.lng])]);
+    mapInstance.fitBounds(bounds, { padding: [50, 50] });
+  }
+}
+
+function changeMaterial(code) {
+  selectedMaterial = code;
+  renderRecommendations();
+}
+
+function selectRec(id) {
+  document.querySelectorAll('.rec-item').forEach(el => el.classList.remove('active'));
+  document.querySelector(`[data-id="${id}"]`).classList.add('active');
+  const f = FACILITIES.find(x => x.id === id);
+  if (f && mapInstance) {
+    mapInstance.setView([f.lat, f.lng], 14);
+  }
+}
+
+setTimeout(() => {
+  mapInstance = L.map('mapRec', { zoomControl: true, scrollWheelZoom: false }).setView(JAKARTA_BARAT_CENTER, 12);
+  L.tileLayer(MAP_TILE_URL, { attribution: MAP_ATTR, maxZoom: 19 }).addTo(mapInstance);
+  markerLayer = L.layerGroup().addTo(mapInstance);
+  routeLayer = L.layerGroup().addTo(mapInstance);
+  renderRecommendations();
+}, 100);
+</script>
+</body>
+</html>

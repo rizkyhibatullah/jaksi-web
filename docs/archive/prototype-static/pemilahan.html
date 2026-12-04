@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rekomendasi Pemilahan - PILAHIN JAKARTA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div id="root"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/ui.js"></script>
+<script>
+const CATEGORIES = [
+  { key: 'Anorganik Bernilai', label: 'Anorganik Bernilai', desc: 'Material yang memiliki nilai jual atau berpotensi didaur ulang oleh fasilitas.', color: 'var(--color-primary-600)', count: 10 },
+  { key: 'Organik', label: 'Organik', desc: 'Sisa material nabati dan hewani yang dapat terurai secara biologis.', color: 'var(--color-eco-600)', count: 2 },
+  { key: 'B3 / e-Waste', label: 'B3 / e-Waste', desc: 'Limbah elektronik dan material berbahaya yang membutuhkan penanganan khusus.', color: 'var(--color-danger)', count: 1 },
+  { key: 'Residu', label: 'Residu', desc: 'Material yang tidak dapat didaur ulang dan harus dibuang melalui jalur reguler.', color: 'var(--color-text-muted)', count: 2 },
+];
+
+const content = `
+  <div class="page-head">
+    <div>
+      <h1 class="page-title">Rekomendasi Pemilahan</h1>
+      <p class="page-subtitle">Panduan kategori dan cara penanganan untuk 15 kelas sampah yang dikelompokkan menjadi 4 kategori operasional. Rekomendasi menggunakan rule-based system yang dapat diperbarui oleh administrator.</p>
+    </div>
+  </div>
+
+  <!-- Kategori Ringkas -->
+  <div class="grid grid-4 mb-4">
+    ${CATEGORIES.map(c => `
+      <div class="card" style="border-top: 3px solid ${c.color};">
+        <div class="card-body">
+          <div class="flex items-center justify-between mb-2">
+            <div class="stat-label">${c.label}</div>
+            <span class="badge" style="background:${c.color}22; color:${c.color}; border-color:${c.color}33;">${c.count} kelas</span>
+          </div>
+          <div class="text-sm" style="color: var(--color-text-2); min-height:54px;">${c.desc}</div>
+          <button class="btn btn-ghost btn-sm mt-2" style="padding-left:0;" onclick="filterByCategory('${c.key}')">
+            Lihat kelas
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    `).join('')}
+  </div>
+
+  <!-- Filter -->
+  <div class="card mb-4">
+    <div class="card-body">
+      <div class="flex items-center gap-3" style="flex-wrap:wrap;">
+        <div class="text-sm" style="font-weight:700; color: var(--color-text);">Filter kategori:</div>
+        <button class="btn btn-secondary btn-sm active" onclick="filterByCategory('all', this)">Semua (15)</button>
+        <button class="btn btn-secondary btn-sm" onclick="filterByCategory('Anorganik Bernilai', this)">Anorganik Bernilai</button>
+        <button class="btn btn-secondary btn-sm" onclick="filterByCategory('Organik', this)">Organik</button>
+        <button class="btn btn-secondary btn-sm" onclick="filterByCategory('B3 / e-Waste', this)">B3 / e-Waste</button>
+        <button class="btn btn-secondary btn-sm" onclick="filterByCategory('Residu', this)">Residu</button>
+        <div style="flex:1;"></div>
+        <input class="input" style="width:240px;" placeholder="Cari nama material..." oninput="filterSearch(this.value)" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Daftar Kelas -->
+  <div id="classList" class="grid grid-3">
+    ${WASTE_CLASSES.map(c => `
+      <div class="card class-card" data-category="${c.category}" data-name="${c.name.toLowerCase()} ${c.code.toLowerCase()}">
+        <div class="card-body">
+          <div class="flex items-center justify-between mb-2">
+            <div class="flex items-center gap-2">
+              <div style="width:36px; height:36px; border-radius:8px; background:${c.color}22; display:flex; align-items:center; justify-content:center; border:1px solid ${c.color}33;">
+                <span style="font-size:13px; font-weight:800; color:${c.color};">${c.id}</span>
+              </div>
+              <div>
+                <div style="font-weight:700; color: var(--color-text); font-size:14px;">${c.name}</div>
+                <div class="text-mono text-xs text-muted">${c.code}</div>
+              </div>
+            </div>
+          </div>
+          <span class="badge" style="background:${c.color}22; color:${c.color}; border-color:${c.color}33; font-size:10.5px;">${c.category}</span>
+          <p class="text-sm mt-3" style="color: var(--color-text-2); min-height:42px;">${c.desc}</p>
+
+          <div class="mt-3" style="border-top:1px solid var(--color-border); padding-top:10px;">
+            <div class="text-xs text-muted" style="text-transform:uppercase; letter-spacing:0.05em; margin-bottom:4px;">Cara Penanganan</div>
+            <div class="text-sm" style="color: var(--color-text);">${c.handling}</div>
+          </div>
+
+          <div class="mt-3">
+            <div class="text-xs text-muted" style="text-transform:uppercase; letter-spacing:0.05em; margin-bottom:4px;">Persiapan Sebelum Disalurkan</div>
+            <div class="text-sm" style="color: var(--color-text);">${c.prepare}</div>
+          </div>
+
+          ${c.warning ? `
+            <div class="mt-3" style="padding:10px 12px; background:#fee2e2; border:1px solid #fecaca; border-radius:8px;">
+              <div class="text-xs" style="color: var(--color-danger); font-weight:700; margin-bottom:2px;">PERINGATAN</div>
+              <div class="text-xs" style="color: var(--color-danger);">${c.warning}</div>
+            </div>
+          ` : ''}
+
+          <div class="flex gap-2 mt-3">
+            <a href="estimasi.html?class=${c.code}" class="btn btn-secondary btn-sm" style="flex:1; justify-content:center;">Cek Nilai</a>
+            <a href="rekomendasi.html?class=${c.code}" class="btn btn-primary btn-sm" style="flex:1; justify-content:center;">Fasilitas</a>
+          </div>
+        </div>
+      </div>
+    `).join('')}
+  </div>
+
+  <div class="foot-note">
+    <div>Rekomendasi berbasis aturan (rule-based) &middot; Dapat diperbarui oleh administrator</div>
+    <div>15 kelas sesuai konfigurasi dataset terbaru</div>
+  </div>
+`;
+
+document.getElementById('root').innerHTML = renderShell('pemilahan', ['Beranda', 'Rekomendasi Pemilahan'], content);
+
+function filterByCategory(cat, btn) {
+  document.querySelectorAll('.card-body .btn.btn-secondary.btn-sm').forEach(b => {
+    if (b.parentElement.classList.contains('flex') || b.parentElement.classList.contains('card-body')) return;
+  });
+  if (btn) {
+    btn.parentElement.querySelectorAll('button').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  }
+  document.querySelectorAll('.class-card').forEach(card => {
+    if (cat === 'all' || card.dataset.category === cat) {
+      card.style.display = '';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+
+function filterSearch(q) {
+  q = q.toLowerCase().trim();
+  document.querySelectorAll('.class-card').forEach(card => {
+    const match = card.dataset.name.includes(q);
+    card.style.display = match ? '' : 'none';
+  });
+}
+</script>
+</body>
+</html>

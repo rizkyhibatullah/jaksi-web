@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Deteksi Sampah - PILAHIN JAKARTA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div id="root"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/ui.js"></script>
+<script>
+const content = `
+  <div class="page-head">
+    <div>
+      <h1 class="page-title">Deteksi Sampah</h1>
+      <p class="page-subtitle">Unggah foto atau gunakan kamera perangkat untuk mengenali jenis material dengan model YOLO. Sistem menampilkan kelas, confidence score, dan jumlah objek yang terdeteksi.</p>
+    </div>
+    <div class="flex gap-2">
+      <button class="btn btn-secondary" id="btnReset" onclick="resetDetection()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+        Reset
+      </button>
+    </div>
+  </div>
+
+  <div class="grid grid-2-1">
+    <!-- Kiri: Upload & Hasil -->
+    <div class="flex" style="flex-direction:column; gap:16px;">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <div class="card-title">Sumber Gambar</div>
+            <div class="card-sub">Foto lokal memiliki karakteristik yang lebih mendekati kondisi penggunaan sebenarnya</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="detect-canvas" id="canvas">
+            <div id="placeholderContent" style="text-align:center; padding:30px;">
+              <div style="width:64px; height:64px; margin:0 auto 14px; border-radius:50%; background: var(--color-primary-50); display:flex; align-items:center; justify-content:center;">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary-600)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/><circle cx="12" cy="13" r="3"/></svg>
+              </div>
+              <div style="font-weight:700; color: var(--color-text); margin-bottom:4px;">Unggah atau ambil foto sampah</div>
+              <div class="text-muted text-sm" style="max-width:340px; margin:0 auto;">Format JPG atau PNG. Ukuran disarankan di bawah 5 MB. Pastikan objek terlihat jelas dan tidak tertutup bayangan.</div>
+              <div class="flex gap-2" style="justify-content:center; margin-top:18px;">
+                <button class="btn btn-primary" onclick="runDetection()">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                  Pilih File
+                </button>
+                <button class="btn btn-secondary" onclick="runDetection()">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                  Buka Kamera
+                </button>
+              </div>
+            </div>
+            <div id="detectionResult" style="display:none;"></div>
+          </div>
+
+          <div id="resultPanel" style="display:none;" class="mt-4">
+            <div class="flex justify-between items-center mb-3">
+              <div>
+                <div class="text-lg">Hasil Deteksi</div>
+                <div class="text-muted text-sm">Model YOLOv8 &middot; 15 kelas &middot; ${DETECTION_RESULT.detected_at}</div>
+              </div>
+              <span class="badge"><span class="dot"></span>Selesai diproses</span>
+            </div>
+
+            <div class="grid grid-3 mb-3">
+              <div style="padding:14px; background: var(--color-surface-2); border-radius:10px; border:1px solid var(--color-border);">
+                <div class="text-xs text-muted" style="text-transform:uppercase; letter-spacing:0.05em;">Total objek</div>
+                <div style="font-size:22px; font-weight:800; color: var(--color-text); margin-top:4px;">${DETECTION_RESULT.total}</div>
+              </div>
+              <div style="padding:14px; background: var(--color-surface-2); border-radius:10px; border:1px solid var(--color-border);">
+                <div class="text-xs text-muted" style="text-transform:uppercase; letter-spacing:0.05em;">Kelas unik</div>
+                <div style="font-size:22px; font-weight:800; color: var(--color-text); margin-top:4px;">2</div>
+              </div>
+              <div style="padding:14px; background: var(--color-surface-2); border-radius:10px; border:1px solid var(--color-border);">
+                <div class="text-xs text-muted" style="text-transform:uppercase; letter-spacing:0.05em;">Confidence rata-rata</div>
+                <div style="font-size:22px; font-weight:800; color: var(--color-text); margin-top:4px;">84%</div>
+              </div>
+            </div>
+
+            <div class="text-sm" style="font-weight:700; color: var(--color-text); margin-bottom:8px;">Detail objek terdeteksi</div>
+            <div class="table-wrap" style="border:1px solid var(--color-border); border-radius:10px; overflow:hidden;">
+              <table class="data">
+                <thead>
+                  <tr><th>#</th><th>Kelas YOLO</th><th>Nama Material</th><th>Confidence</th><th>Aksi</th></tr>
+                </thead>
+                <tbody>
+                  ${DETECTION_RESULT.objects.map((o, i) => {
+                    const cls = findClass(o.class);
+                    const conf = Math.round(o.confidence * 100);
+                    const confColor = conf >= 85 ? 'var(--color-primary-600)' : conf >= 70 ? 'var(--color-warning)' : 'var(--color-danger)';
+                    return `
+                      <tr>
+                        <td class="mono">${i + 1}</td>
+                        <td class="mono">${o.class}</td>
+                        <td><strong>${o.name}</strong><br><span class="text-muted text-xs">${cls?.category}</span></td>
+                        <td>
+                          <div class="flex items-center gap-2">
+                            <div class="progress" style="width:80px;">
+                              <div class="progress-bar" style="width:${conf}%; background:${confColor};"></div>
+                            </div>
+                            <span style="font-family:var(--font-mono); font-size:12px; color:${confColor}; font-weight:600;">${conf}%</span>
+                          </div>
+                        </td>
+                        <td><a href="pemilahan.html?class=${o.class}" class="btn btn-ghost btn-sm">Lihat rekomendasi</a></td>
+                      </tr>
+                    `;
+                  }).join('')}
+                </tbody>
+              </table>
+            </div>
+
+            <div class="mt-3 flex gap-2" style="flex-wrap:wrap;">
+              <a href="estimasi.html" class="btn btn-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                Estimasi Nilai Ekonomi
+              </a>
+              <a href="rekomendasi.html" class="btn btn-secondary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="3"/><circle cx="18" cy="5" r="3"/><path d="M6 16v-4a4 4 0 0 1 4-4h4"/></svg>
+                Cari Fasilitas
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kanan: Info Samping -->
+    <div class="flex" style="flex-direction:column; gap:16px;">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <div class="card-title">Model Aktif</div>
+            <div class="card-sub">Konfigurasi YOLO yang sedang digunakan</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="flex justify-between mb-2"><span class="text-muted text-sm">Versi model</span><span class="text-mono">YOLOv8s &middot; v1.4.0</span></div>
+          <div class="flex justify-between mb-2"><span class="text-muted text-sm">Jumlah kelas</span><span class="text-mono">15</span></div>
+          <div class="flex justify-between mb-2"><span class="text-muted text-sm">Resolusi input</span><span class="text-mono">640 x 640</span></div>
+          <div class="flex justify-between mb-2"><span class="text-muted text-sm">Threshold default</span><span class="text-mono">0.45</span></div>
+          <div class="flex justify-between mb-2"><span class="text-muted text-sm">mAP@50 (terakhir)</span><span style="color: var(--color-primary-600); font-weight:700;">0.812</span></div>
+          <div class="flex justify-between"><span class="text-muted text-sm">mAP@50-95</span><span style="color: var(--color-primary-600); font-weight:700;">0.584</span></div>
+          <div class="mt-3" style="padding:10px 12px; background: var(--color-surface-2); border:1px solid var(--color-border); border-radius:8px; font-size:12px; color: var(--color-text-2);">
+            Model berbasis gambar tidak dapat memastikan komposisi kimia material. Jika confidence rendah, sistem akan meminta konfirmasi pengguna.
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <div class="card-title">15 Kelas YOLO</div>
+            <div class="card-sub">Dipilih sesuai dataset terbaru</div>
+          </div>
+        </div>
+        <div class="card-body" style="padding:8px 12px; max-height:340px; overflow-y:auto;">
+          ${WASTE_CLASSES.map(c => `
+            <div style="display:flex; align-items:center; gap:10px; padding:8px 4px; border-bottom:1px solid var(--color-border);">
+              <div style="width:10px; height:10px; border-radius:3px; background:${c.color}; flex-shrink:0;"></div>
+              <div style="flex:1;">
+                <div style="font-size:12.5px; font-weight:600; color: var(--color-text);">${c.name}</div>
+                <div class="text-muted text-xs">${c.category}</div>
+              </div>
+              <span class="text-mono text-xs">#${c.id}</span>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+
+      <div class="hero-mini">
+        <div class="hero-title">Tips Pengambilan Foto</div>
+        <div class="hero-sub mt-2" style="color:#c4ddc9;">
+          Pastikan pencahayaan cukup, latar belakang kontras, dan objek tidak bertumpuk. Hindari foto yang terlalu gelap atau silau untuk meningkatkan akurasi deteksi.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot-note">
+    <div>PILAHIN JAKARTA &middot; Layanan Computer Vision berbasis YOLOv8</div>
+    <div>Hasil deteksi bersifat indikatif, bukan komposisi kimia pasti</div>
+  </div>
+`;
+
+document.getElementById('root').innerHTML = renderShell('deteksi', ['Beranda', 'Deteksi Sampah'], content);
+
+function runDetection() {
+  document.getElementById('placeholderContent').style.display = 'none';
+  const r = document.getElementById('detectionResult');
+  r.style.display = 'block';
+
+  // Tampilkan state loading singkat lalu hasil
+  r.innerHTML = `
+    <div style="text-align:center; padding:40px 20px;">
+      <div style="width:48px; height:48px; margin:0 auto 14px; border:3px solid var(--color-primary-100); border-top-color: var(--color-primary-600); border-radius:50%; animation: spin 0.8s linear infinite;"></div>
+      <div style="font-weight:700; color: var(--color-text);">Memproses gambar...</div>
+      <div class="text-muted text-sm mt-2">Menjalankan inferensi YOLOv8 pada 15 kelas</div>
+    </div>
+    <style>@keyframes spin { to { transform: rotate(360deg); } }</style>
+  `;
+
+  setTimeout(() => {
+    const boxes = DETECTION_RESULT.objects.map((o, i) => {
+      const cls = findClass(o.class);
+      const colors = ['#16a34a', '#0891b2', '#65a30d', '#d97706'];
+      const color = colors[i % colors.length];
+      const conf = Math.round(o.confidence * 100);
+      return `
+        <div class="bbox" style="
+          left:${o.bbox.x}%; top:${o.bbox.y}%;
+          width:${o.bbox.w}%; height:${o.bbox.h}%;
+          border-color:${color};
+        ">
+          <span class="bbox-label" style="background:${color};">${cls.name} &middot; ${conf}%</span>
+        </div>
+      `;
+    }).join('');
+
+    r.innerHTML = `
+      <div style="position:absolute; inset:0; background: linear-gradient(135deg, #d9e8c8 0%, #c4d8a8 40%, #b8c890 100%);">
+        <svg width="100%" height="100%" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" style="position:absolute; inset:0;">
+          <defs>
+            <linearGradient id="botGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#7dd3fc"/>
+              <stop offset="1" stop-color="#0ea5e9"/>
+            </linearGradient>
+            <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#d6b88a"/>
+              <stop offset="1" stop-color="#a16207"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="200" cy="280" rx="180" ry="14" fill="rgba(0,0,0,0.10)"/>
+          <!-- Botol 1 -->
+          <path d="M 50 70 Q 50 60 60 60 L 60 50 Q 60 45 65 45 Q 70 45 70 50 L 70 60 Q 80 60 80 70 L 80 240 Q 80 250 70 250 L 60 250 Q 50 250 50 240 Z" fill="url(#botGrad)" stroke="#0369a1" stroke-width="1.5"/>
+          <rect x="52" y="160" width="26" height="40" fill="#fff" opacity="0.4"/>
+          <!-- Botol 2 -->
+          <path d="M 175 80 Q 175 72 183 72 L 183 62 Q 183 58 188 58 Q 193 58 193 62 L 193 72 Q 201 72 201 80 L 201 235 Q 201 245 192 245 L 184 245 Q 175 245 175 235 Z" fill="url(#botGrad)" stroke="#0369a1" stroke-width="1.5"/>
+          <rect x="178" y="160" width="20" height="36" fill="#fff" opacity="0.4"/>
+          <!-- Botol 3 -->
+          <path d="M 290 95 Q 290 88 297 88 L 297 80 Q 297 76 301 76 Q 305 76 305 80 L 305 88 Q 312 88 312 95 L 312 230 Q 312 240 304 240 L 298 240 Q 290 240 290 230 Z" fill="url(#botGrad)" stroke="#0369a1" stroke-width="1.5"/>
+          <rect x="292" y="160" width="18" height="32" fill="#fff" opacity="0.4"/>
+          <!-- Kardus -->
+          <rect x="30" y="260" width="340" height="22" fill="url(#cardGrad)" stroke="#713f12" stroke-width="1.5"/>
+          <line x1="30" y1="271" x2="370" y2="271" stroke="#713f12" stroke-width="0.8" opacity="0.6"/>
+        </svg>
+      </div>
+      ${boxes}
+    `;
+
+    document.getElementById('resultPanel').style.display = 'block';
+  }, 1200);
+}
+
+function resetDetection() {
+  document.getElementById('placeholderContent').style.display = 'block';
+  document.getElementById('detectionResult').style.display = 'none';
+  document.getElementById('resultPanel').style.display = 'none';
+}
+</script>
+</body>
+</html>

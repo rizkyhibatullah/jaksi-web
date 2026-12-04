@@ -1,0 +1,1829 @@
+[
+  {
+    "id": "PREVENT-JB-001",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "CENGKARENG",
+      "kelurahan": "CENGKARENG BARAT"
+    },
+    "koordinat": {
+      "latitude": -6.137034,
+      "longitude": 106.725125
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.9058,
+      "skor_risiko_komposit": 0.9442,
+      "kategori_kerawanan": "Tinggi",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 5,
+      "kasus_korsleting_listrik": 3,
+      "jumlah_hidran_2024": 1,
+      "jumlah_hidran_presisi_terpetakan": 2,
+      "titik_api_di_luar_radius_200m": 4,
+      "rata_jarak_hidran_m": 487.1,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-002",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "CENGKARENG",
+      "kelurahan": "DURI KOSAMBI"
+    },
+    "koordinat": {
+      "latitude": -6.16472,
+      "longitude": 106.720266
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.9408,
+      "skor_risiko_komposit": 0.9639,
+      "kategori_kerawanan": "Tinggi",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 7,
+      "kasus_korsleting_listrik": 4,
+      "jumlah_hidran_2024": 1,
+      "jumlah_hidran_presisi_terpetakan": 17,
+      "titik_api_di_luar_radius_200m": 7,
+      "rata_jarak_hidran_m": 675.9,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-003",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "CENGKARENG",
+      "kelurahan": "RAWA BUAYA"
+    },
+    "koordinat": {
+      "latitude": -6.161824,
+      "longitude": 106.740724
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.8339,
+      "skor_risiko_komposit": 0.9084,
+      "kategori_kerawanan": "Tinggi",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 8,
+      "kasus_korsleting_listrik": 5,
+      "jumlah_hidran_2024": 4,
+      "jumlah_hidran_presisi_terpetakan": 6,
+      "titik_api_di_luar_radius_200m": 8,
+      "rata_jarak_hidran_m": 703.5,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-004",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "CENGKARENG",
+      "kelurahan": "KEDAUNG KALI ANGKE"
+    },
+    "koordinat": {
+      "latitude": -6.155754,
+      "longitude": 106.76179
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.3908,
+      "skor_risiko_komposit": 0.5307,
+      "kategori_kerawanan": "Tinggi",
+      "kelas_empiris_aktual": "Sedang",
+      "frekuensi_kebakaran_2025_2026": 2,
+      "kasus_korsleting_listrik": 1,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 0,
+      "titik_api_di_luar_radius_200m": 2,
+      "rata_jarak_hidran_m": 1559.2,
+      "usulan_hidran_baru": 1
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-005",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "CENGKARENG",
+      "kelurahan": "KAPUK"
+    },
+    "koordinat": {
+      "latitude": -6.141763,
+      "longitude": 106.751889
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.8364,
+      "skor_risiko_komposit": 0.8923,
+      "kategori_kerawanan": "Tinggi",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 14,
+      "kasus_korsleting_listrik": 13,
+      "jumlah_hidran_2024": 2,
+      "jumlah_hidran_presisi_terpetakan": 1,
+      "titik_api_di_luar_radius_200m": 14,
+      "rata_jarak_hidran_m": 980.0,
+      "usulan_hidran_baru": 2
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Pemasangan 2 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-006",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "CENGKARENG",
+      "kelurahan": "CENGKARENG TIMUR"
+    },
+    "koordinat": {
+      "latitude": -6.133572,
+      "longitude": 106.735675
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.8923,
+      "skor_risiko_komposit": 0.9366,
+      "kategori_kerawanan": "Tinggi",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 10,
+      "kasus_korsleting_listrik": 6,
+      "jumlah_hidran_2024": 6,
+      "jumlah_hidran_presisi_terpetakan": 6,
+      "titik_api_di_luar_radius_200m": 8,
+      "rata_jarak_hidran_m": 556.4,
+      "usulan_hidran_baru": 2
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Pemasangan 2 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-007",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "GROGOL PETAMBURAN",
+      "kelurahan": "GROGOL"
+    },
+    "koordinat": {
+      "latitude": -6.162866,
+      "longitude": 106.796765
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.0826,
+      "skor_risiko_komposit": 0.1944,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Sedang",
+      "frekuensi_kebakaran_2025_2026": 2,
+      "kasus_korsleting_listrik": 2,
+      "jumlah_hidran_2024": 2,
+      "jumlah_hidran_presisi_terpetakan": 5,
+      "titik_api_di_luar_radius_200m": 2,
+      "rata_jarak_hidran_m": 422.9,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-008",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "GROGOL PETAMBURAN",
+      "kelurahan": "TANJUNG DUREN UTARA"
+    },
+    "koordinat": {
+      "latitude": -6.169711,
+      "longitude": 106.785582
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.122,
+      "skor_risiko_komposit": 0.3281,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Sedang",
+      "frekuensi_kebakaran_2025_2026": 2,
+      "kasus_korsleting_listrik": 2,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 2,
+      "titik_api_di_luar_radius_200m": 2,
+      "rata_jarak_hidran_m": 544.0,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-009",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "GROGOL PETAMBURAN",
+      "kelurahan": "TOMANG"
+    },
+    "koordinat": {
+      "latitude": -6.175962,
+      "longitude": 106.799316
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.3016,
+      "skor_risiko_komposit": 0.459,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Rendah",
+      "frekuensi_kebakaran_2025_2026": 1,
+      "kasus_korsleting_listrik": 1,
+      "jumlah_hidran_2024": 10,
+      "jumlah_hidran_presisi_terpetakan": 4,
+      "titik_api_di_luar_radius_200m": 0,
+      "rata_jarak_hidran_m": 28.4,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-010",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "GROGOL PETAMBURAN",
+      "kelurahan": "JELAMBAR"
+    },
+    "koordinat": {
+      "latitude": -6.158001,
+      "longitude": 106.787638
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.1235,
+      "skor_risiko_komposit": 0.3075,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 4,
+      "kasus_korsleting_listrik": 1,
+      "jumlah_hidran_2024": 5,
+      "jumlah_hidran_presisi_terpetakan": 1,
+      "titik_api_di_luar_radius_200m": 4,
+      "rata_jarak_hidran_m": 836.3,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-011",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "GROGOL PETAMBURAN",
+      "kelurahan": "TANJUNG DUREN SELATAN"
+    },
+    "koordinat": {
+      "latitude": -6.179214,
+      "longitude": 106.785917
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.1305,
+      "skor_risiko_komposit": 0.337,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Sedang",
+      "frekuensi_kebakaran_2025_2026": 2,
+      "kasus_korsleting_listrik": 0,
+      "jumlah_hidran_2024": 3,
+      "jumlah_hidran_presisi_terpetakan": 3,
+      "titik_api_di_luar_radius_200m": 1,
+      "rata_jarak_hidran_m": 347.0,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-012",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "GROGOL PETAMBURAN",
+      "kelurahan": "JELAMBAR BARU"
+    },
+    "koordinat": {
+      "latitude": -6.150503,
+      "longitude": 106.786638
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.179,
+      "skor_risiko_komposit": 0.4158,
+      "kategori_kerawanan": "Sedang",
+      "kelas_empiris_aktual": "Sedang",
+      "frekuensi_kebakaran_2025_2026": 2,
+      "kasus_korsleting_listrik": 2,
+      "jumlah_hidran_2024": 2,
+      "jumlah_hidran_presisi_terpetakan": 0,
+      "titik_api_di_luar_radius_200m": 2,
+      "rata_jarak_hidran_m": 1144.5,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-013",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "GROGOL PETAMBURAN",
+      "kelurahan": "WIJAYA KUSUMA"
+    },
+    "koordinat": {
+      "latitude": -6.156208,
+      "longitude": 106.7754
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.2086,
+      "skor_risiko_komposit": 0.4729,
+      "kategori_kerawanan": "Sedang",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 6,
+      "kasus_korsleting_listrik": 4,
+      "jumlah_hidran_2024": 4,
+      "jumlah_hidran_presisi_terpetakan": 0,
+      "titik_api_di_luar_radius_200m": 6,
+      "rata_jarak_hidran_m": 908.4,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-014",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "TAMAN SARI",
+      "kelurahan": "TAMAN SARI"
+    },
+    "koordinat": {
+      "latitude": -6.152925,
+      "longitude": 106.825142
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.1353,
+      "skor_risiko_komposit": 0.3407,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Sedang",
+      "frekuensi_kebakaran_2025_2026": 2,
+      "kasus_korsleting_listrik": 1,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 1,
+      "titik_api_di_luar_radius_200m": 2,
+      "rata_jarak_hidran_m": 567.6,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-015",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "TAMAN SARI",
+      "kelurahan": "KRUKUT"
+    },
+    "koordinat": {
+      "latitude": -6.154011,
+      "longitude": 106.813301
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.1059,
+      "skor_risiko_komposit": 0.2808,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Rendah",
+      "frekuensi_kebakaran_2025_2026": 1,
+      "kasus_korsleting_listrik": 1,
+      "jumlah_hidran_2024": 1,
+      "jumlah_hidran_presisi_terpetakan": 0,
+      "titik_api_di_luar_radius_200m": 1,
+      "rata_jarak_hidran_m": 630.5,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-016",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "TAMAN SARI",
+      "kelurahan": "MAPHAR"
+    },
+    "koordinat": {
+      "latitude": -6.1485,
+      "longitude": 106.8198
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.0929,
+      "skor_risiko_komposit": 0.2966,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Rendah",
+      "frekuensi_kebakaran_2025_2026": 0,
+      "kasus_korsleting_listrik": 0,
+      "jumlah_hidran_2024": 2,
+      "jumlah_hidran_presisi_terpetakan": 1,
+      "titik_api_di_luar_radius_200m": 0,
+      "rata_jarak_hidran_m": 0.0,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-017",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "TAMAN SARI",
+      "kelurahan": "TANGKI"
+    },
+    "koordinat": {
+      "latitude": -6.145466,
+      "longitude": 106.822773
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.1084,
+      "skor_risiko_komposit": 0.2901,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 5,
+      "kasus_korsleting_listrik": 3,
+      "jumlah_hidran_2024": 1,
+      "jumlah_hidran_presisi_terpetakan": 0,
+      "titik_api_di_luar_radius_200m": 5,
+      "rata_jarak_hidran_m": 559.6,
+      "usulan_hidran_baru": 1
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-018",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "TAMAN SARI",
+      "kelurahan": "MANGGA BESAR"
+    },
+    "koordinat": {
+      "latitude": -6.144121,
+      "longitude": 106.818323
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.0881,
+      "skor_risiko_komposit": 0.2343,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Sedang",
+      "frekuensi_kebakaran_2025_2026": 2,
+      "kasus_korsleting_listrik": 1,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 0,
+      "titik_api_di_luar_radius_200m": 1,
+      "rata_jarak_hidran_m": 298.0,
+      "usulan_hidran_baru": 1
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-019",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "TAMAN SARI",
+      "kelurahan": "KEAGUNGAN"
+    },
+    "koordinat": {
+      "latitude": -6.146038,
+      "longitude": 106.8142
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.1424,
+      "skor_risiko_komposit": 0.2981,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Rendah",
+      "frekuensi_kebakaran_2025_2026": 0,
+      "kasus_korsleting_listrik": 0,
+      "jumlah_hidran_2024": 1,
+      "jumlah_hidran_presisi_terpetakan": 2,
+      "titik_api_di_luar_radius_200m": 0,
+      "rata_jarak_hidran_m": 0.0,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-020",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "TAMAN SARI",
+      "kelurahan": "GLODOK"
+    },
+    "koordinat": {
+      "latitude": -6.143285,
+      "longitude": 106.815023
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.0997,
+      "skor_risiko_komposit": 0.2918,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Rendah",
+      "frekuensi_kebakaran_2025_2026": 1,
+      "kasus_korsleting_listrik": 1,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 2,
+      "titik_api_di_luar_radius_200m": 0,
+      "rata_jarak_hidran_m": 132.5,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-021",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "TAMAN SARI",
+      "kelurahan": "PINANGSIA"
+    },
+    "koordinat": {
+      "latitude": -6.136423,
+      "longitude": 106.818132
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.0701,
+      "skor_risiko_komposit": 0.3708,
+      "kategori_kerawanan": "Sedang",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 4,
+      "kasus_korsleting_listrik": 4,
+      "jumlah_hidran_2024": 6,
+      "jumlah_hidran_presisi_terpetakan": 0,
+      "titik_api_di_luar_radius_200m": 4,
+      "rata_jarak_hidran_m": 817.4,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-022",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "TAMBORA",
+      "kelurahan": "TAMBORA"
+    },
+    "koordinat": {
+      "latitude": -6.14085,
+      "longitude": 106.808086
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.1424,
+      "skor_risiko_komposit": 0.2972,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Rendah",
+      "frekuensi_kebakaran_2025_2026": 1,
+      "kasus_korsleting_listrik": 0,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 2,
+      "titik_api_di_luar_radius_200m": 1,
+      "rata_jarak_hidran_m": 237.7,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-023",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "TAMBORA",
+      "kelurahan": "KALI ANYAR"
+    },
+    "koordinat": {
+      "latitude": -6.1508,
+      "longitude": 106.8015
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.149,
+      "skor_risiko_komposit": 0.4004,
+      "kategori_kerawanan": "Sedang",
+      "kelas_empiris_aktual": "Rendah",
+      "frekuensi_kebakaran_2025_2026": 0,
+      "kasus_korsleting_listrik": 0,
+      "jumlah_hidran_2024": 1,
+      "jumlah_hidran_presisi_terpetakan": 2,
+      "titik_api_di_luar_radius_200m": 0,
+      "rata_jarak_hidran_m": 0.0,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-024",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "TAMBORA",
+      "kelurahan": "DURI UTARA"
+    },
+    "koordinat": {
+      "latitude": -6.152433,
+      "longitude": 106.805503
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.1382,
+      "skor_risiko_komposit": 0.3112,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Sedang",
+      "frekuensi_kebakaran_2025_2026": 3,
+      "kasus_korsleting_listrik": 1,
+      "jumlah_hidran_2024": 2,
+      "jumlah_hidran_presisi_terpetakan": 2,
+      "titik_api_di_luar_radius_200m": 1,
+      "rata_jarak_hidran_m": 106.1,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-025",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "TAMBORA",
+      "kelurahan": "TANAH SEREAL"
+    },
+    "koordinat": {
+      "latitude": -6.155295,
+      "longitude": 106.8102
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.2312,
+      "skor_risiko_komposit": 0.4591,
+      "kategori_kerawanan": "Sedang",
+      "kelas_empiris_aktual": "Sedang",
+      "frekuensi_kebakaran_2025_2026": 3,
+      "kasus_korsleting_listrik": 2,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 0,
+      "titik_api_di_luar_radius_200m": 3,
+      "rata_jarak_hidran_m": 545.5,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-026",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "TAMBORA",
+      "kelurahan": "KRENDANG"
+    },
+    "koordinat": {
+      "latitude": -6.149085,
+      "longitude": 106.805438
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.2098,
+      "skor_risiko_komposit": 0.4013,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 4,
+      "kasus_korsleting_listrik": 1,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 7,
+      "titik_api_di_luar_radius_200m": 3,
+      "rata_jarak_hidran_m": 281.1,
+      "usulan_hidran_baru": 1
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-027",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "TAMBORA",
+      "kelurahan": "JEMBATAN BESI"
+    },
+    "koordinat": {
+      "latitude": -6.151556,
+      "longitude": 106.798206
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.228,
+      "skor_risiko_komposit": 0.4291,
+      "kategori_kerawanan": "Sedang",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 7,
+      "kasus_korsleting_listrik": 6,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 3,
+      "titik_api_di_luar_radius_200m": 3,
+      "rata_jarak_hidran_m": 163.5,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-028",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "TAMBORA",
+      "kelurahan": "ANGKE"
+    },
+    "koordinat": {
+      "latitude": -6.140625,
+      "longitude": 106.793152
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.3696,
+      "skor_risiko_komposit": 0.51,
+      "kategori_kerawanan": "Tinggi",
+      "kelas_empiris_aktual": "Rendah",
+      "frekuensi_kebakaran_2025_2026": 1,
+      "kasus_korsleting_listrik": 1,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 0,
+      "titik_api_di_luar_radius_200m": 1,
+      "rata_jarak_hidran_m": 823.4,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-029",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "TAMBORA",
+      "kelurahan": "JEMBATAN LIMA"
+    },
+    "koordinat": {
+      "latitude": -6.144521,
+      "longitude": 106.79613
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.1925,
+      "skor_risiko_komposit": 0.4092,
+      "kategori_kerawanan": "Sedang",
+      "kelas_empiris_aktual": "Sedang",
+      "frekuensi_kebakaran_2025_2026": 2,
+      "kasus_korsleting_listrik": 2,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 2,
+      "titik_api_di_luar_radius_200m": 2,
+      "rata_jarak_hidran_m": 676.7,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-030",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "TAMBORA",
+      "kelurahan": "PEKOJAN"
+    },
+    "koordinat": {
+      "latitude": -6.137399,
+      "longitude": 106.80495
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.2239,
+      "skor_risiko_komposit": 0.4005,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 5,
+      "kasus_korsleting_listrik": 2,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 5,
+      "titik_api_di_luar_radius_200m": 2,
+      "rata_jarak_hidran_m": 175.0,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-031",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "TAMBORA",
+      "kelurahan": "ROA MALAKA"
+    },
+    "koordinat": {
+      "latitude": -6.138344,
+      "longitude": 106.808492
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.1525,
+      "skor_risiko_komposit": 0.3137,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Rendah",
+      "frekuensi_kebakaran_2025_2026": 1,
+      "kasus_korsleting_listrik": 1,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 1,
+      "titik_api_di_luar_radius_200m": 0,
+      "rata_jarak_hidran_m": 144.4,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-032",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "TAMBORA",
+      "kelurahan": "DURI SELATAN"
+    },
+    "koordinat": {
+      "latitude": -6.160344,
+      "longitude": 106.804569
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.1256,
+      "skor_risiko_komposit": 0.3013,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Rendah",
+      "frekuensi_kebakaran_2025_2026": 1,
+      "kasus_korsleting_listrik": 1,
+      "jumlah_hidran_2024": 1,
+      "jumlah_hidran_presisi_terpetakan": 8,
+      "titik_api_di_luar_radius_200m": 0,
+      "rata_jarak_hidran_m": 45.3,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-033",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "KEBON JERUK",
+      "kelurahan": "KEBON JERUK"
+    },
+    "koordinat": {
+      "latitude": -6.1948,
+      "longitude": 106.777405
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.793,
+      "skor_risiko_komposit": 0.8806,
+      "kategori_kerawanan": "Tinggi",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 7,
+      "kasus_korsleting_listrik": 7,
+      "jumlah_hidran_2024": 6,
+      "jumlah_hidran_presisi_terpetakan": 3,
+      "titik_api_di_luar_radius_200m": 6,
+      "rata_jarak_hidran_m": 613.5,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Perbaikan 1 Unit Hidran Eksisting Rusak",
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-034",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "KEBON JERUK",
+      "kelurahan": "SUKABUMI UTARA"
+    },
+    "koordinat": {
+      "latitude": -6.209628,
+      "longitude": 106.778212
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.1468,
+      "skor_risiko_komposit": 0.365,
+      "kategori_kerawanan": "Sedang",
+      "kelas_empiris_aktual": "Sedang",
+      "frekuensi_kebakaran_2025_2026": 3,
+      "kasus_korsleting_listrik": 2,
+      "jumlah_hidran_2024": 3,
+      "jumlah_hidran_presisi_terpetakan": 0,
+      "titik_api_di_luar_radius_200m": 3,
+      "rata_jarak_hidran_m": 1232.7,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-035",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "KEBON JERUK",
+      "kelurahan": "SUKABUMI SELATAN"
+    },
+    "koordinat": {
+      "latitude": -6.219444,
+      "longitude": 106.771502
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.1704,
+      "skor_risiko_komposit": 0.3425,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Sedang",
+      "frekuensi_kebakaran_2025_2026": 2,
+      "kasus_korsleting_listrik": 1,
+      "jumlah_hidran_2024": 4,
+      "jumlah_hidran_presisi_terpetakan": 1,
+      "titik_api_di_luar_radius_200m": 2,
+      "rata_jarak_hidran_m": 1094.7,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-036",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "KEBON JERUK",
+      "kelurahan": "KELAPA DUA"
+    },
+    "koordinat": {
+      "latitude": -6.204057,
+      "longitude": 106.769358
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.1812,
+      "skor_risiko_komposit": 0.3687,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Sedang",
+      "frekuensi_kebakaran_2025_2026": 3,
+      "kasus_korsleting_listrik": 0,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 0,
+      "titik_api_di_luar_radius_200m": 2,
+      "rata_jarak_hidran_m": 431.1,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-037",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "KEBON JERUK",
+      "kelurahan": "DURI KEPA"
+    },
+    "koordinat": {
+      "latitude": -6.174718,
+      "longitude": 106.776162
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.7296,
+      "skor_risiko_komposit": 0.8298,
+      "kategori_kerawanan": "Tinggi",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 5,
+      "kasus_korsleting_listrik": 4,
+      "jumlah_hidran_2024": 2,
+      "jumlah_hidran_presisi_terpetakan": 1,
+      "titik_api_di_luar_radius_200m": 5,
+      "rata_jarak_hidran_m": 580.3,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-038",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "KEBON JERUK",
+      "kelurahan": "KEDOYA UTARA"
+    },
+    "koordinat": {
+      "latitude": -6.168192,
+      "longitude": 106.761341
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.1996,
+      "skor_risiko_komposit": 0.4448,
+      "kategori_kerawanan": "Sedang",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 5,
+      "kasus_korsleting_listrik": 5,
+      "jumlah_hidran_2024": 2,
+      "jumlah_hidran_presisi_terpetakan": 0,
+      "titik_api_di_luar_radius_200m": 4,
+      "rata_jarak_hidran_m": 974.3,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-039",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "KEBON JERUK",
+      "kelurahan": "KEDOYA SELATAN"
+    },
+    "koordinat": {
+      "latitude": -6.17555,
+      "longitude": 106.759649
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.2473,
+      "skor_risiko_komposit": 0.4768,
+      "kategori_kerawanan": "Sedang",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 4,
+      "kasus_korsleting_listrik": 3,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 1,
+      "titik_api_di_luar_radius_200m": 4,
+      "rata_jarak_hidran_m": 1042.8,
+      "usulan_hidran_baru": 1
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-040",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "KALIDERES",
+      "kelurahan": "KALIDERES"
+    },
+    "koordinat": {
+      "latitude": -6.146963,
+      "longitude": 106.695764
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.9339,
+      "skor_risiko_komposit": 0.9605,
+      "kategori_kerawanan": "Tinggi",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 4,
+      "kasus_korsleting_listrik": 3,
+      "jumlah_hidran_2024": 2,
+      "jumlah_hidran_presisi_terpetakan": 0,
+      "titik_api_di_luar_radius_200m": 4,
+      "rata_jarak_hidran_m": 1151.0,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-041",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "KALIDERES",
+      "kelurahan": "SEMANAN"
+    },
+    "koordinat": {
+      "latitude": -6.163757,
+      "longitude": 106.710201
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.8244,
+      "skor_risiko_komposit": 0.8821,
+      "kategori_kerawanan": "Tinggi",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 5,
+      "kasus_korsleting_listrik": 4,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 1,
+      "titik_api_di_luar_radius_200m": 5,
+      "rata_jarak_hidran_m": 1055.5,
+      "usulan_hidran_baru": 2
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Pemasangan 2 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-042",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "KALIDERES",
+      "kelurahan": "TEGAL ALUR"
+    },
+    "koordinat": {
+      "latitude": -6.117228,
+      "longitude": 106.715382
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.8245,
+      "skor_risiko_komposit": 0.896,
+      "kategori_kerawanan": "Tinggi",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 11,
+      "kasus_korsleting_listrik": 10,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 0,
+      "titik_api_di_luar_radius_200m": 11,
+      "rata_jarak_hidran_m": 1951.0,
+      "usulan_hidran_baru": 3
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Pemasangan 3 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-043",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "KALIDERES",
+      "kelurahan": "KAMAL"
+    },
+    "koordinat": {
+      "latitude": -6.107711,
+      "longitude": 106.705219
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.5742,
+      "skor_risiko_komposit": 0.6978,
+      "kategori_kerawanan": "Tinggi",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 5,
+      "kasus_korsleting_listrik": 3,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 0,
+      "titik_api_di_luar_radius_200m": 5,
+      "rata_jarak_hidran_m": 2598.5,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-044",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "KALIDERES",
+      "kelurahan": "PEGADUNGAN"
+    },
+    "koordinat": {
+      "latitude": -6.13238,
+      "longitude": 106.705119
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.8801,
+      "skor_risiko_komposit": 0.9278,
+      "kategori_kerawanan": "Tinggi",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 15,
+      "kasus_korsleting_listrik": 7,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 13,
+      "titik_api_di_luar_radius_200m": 13,
+      "rata_jarak_hidran_m": 629.5,
+      "usulan_hidran_baru": 3
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Pemasangan 3 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-045",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "PALMERAH",
+      "kelurahan": "PALMERAH"
+    },
+    "koordinat": {
+      "latitude": -6.200936,
+      "longitude": 106.789039
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.5826,
+      "skor_risiko_komposit": 0.6857,
+      "kategori_kerawanan": "Tinggi",
+      "kelas_empiris_aktual": "Sedang",
+      "frekuensi_kebakaran_2025_2026": 2,
+      "kasus_korsleting_listrik": 2,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 2,
+      "titik_api_di_luar_radius_200m": 2,
+      "rata_jarak_hidran_m": 897.8,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-046",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "PALMERAH",
+      "kelurahan": "SLIPI"
+    },
+    "koordinat": {
+      "latitude": -6.188816,
+      "longitude": 106.80286
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.1383,
+      "skor_risiko_komposit": 0.3332,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Rendah",
+      "frekuensi_kebakaran_2025_2026": 1,
+      "kasus_korsleting_listrik": 1,
+      "jumlah_hidran_2024": 6,
+      "jumlah_hidran_presisi_terpetakan": 5,
+      "titik_api_di_luar_radius_200m": 1,
+      "rata_jarak_hidran_m": 367.8,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-047",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "PALMERAH",
+      "kelurahan": "KOTA BAMBU UTARA"
+    },
+    "koordinat": {
+      "latitude": -6.188506,
+      "longitude": 106.801082
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.227,
+      "skor_risiko_komposit": 0.3764,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Sedang",
+      "frekuensi_kebakaran_2025_2026": 2,
+      "kasus_korsleting_listrik": 2,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 22,
+      "titik_api_di_luar_radius_200m": 2,
+      "rata_jarak_hidran_m": 234.6,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-048",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "PALMERAH",
+      "kelurahan": "JATIPULO"
+    },
+    "koordinat": {
+      "latitude": -6.17556,
+      "longitude": 106.809369
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.1529,
+      "skor_risiko_komposit": 0.3281,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Sedang",
+      "frekuensi_kebakaran_2025_2026": 2,
+      "kasus_korsleting_listrik": 2,
+      "jumlah_hidran_2024": 3,
+      "jumlah_hidran_presisi_terpetakan": 1,
+      "titik_api_di_luar_radius_200m": 2,
+      "rata_jarak_hidran_m": 608.3,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-049",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "PALMERAH",
+      "kelurahan": "KEMANGGISAN"
+    },
+    "koordinat": {
+      "latitude": -6.189429,
+      "longitude": 106.78961
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.1185,
+      "skor_risiko_komposit": 0.3752,
+      "kategori_kerawanan": "Sedang",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 5,
+      "kasus_korsleting_listrik": 3,
+      "jumlah_hidran_2024": 3,
+      "jumlah_hidran_presisi_terpetakan": 2,
+      "titik_api_di_luar_radius_200m": 4,
+      "rata_jarak_hidran_m": 348.9,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-050",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "PALMERAH",
+      "kelurahan": "KOTA BAMBU SELATAN"
+    },
+    "koordinat": {
+      "latitude": -6.186332,
+      "longitude": 106.804036
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.115,
+      "skor_risiko_komposit": 0.3045,
+      "kategori_kerawanan": "Rendah",
+      "kelas_empiris_aktual": "Sedang",
+      "frekuensi_kebakaran_2025_2026": 2,
+      "kasus_korsleting_listrik": 1,
+      "jumlah_hidran_2024": 3,
+      "jumlah_hidran_presisi_terpetakan": 1,
+      "titik_api_di_luar_radius_200m": 1,
+      "rata_jarak_hidran_m": 277.2,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-051",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "KEMBANGAN",
+      "kelurahan": "KEMBANGAN UTARA"
+    },
+    "koordinat": {
+      "latitude": -6.175789,
+      "longitude": 106.739796
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.8554,
+      "skor_risiko_komposit": 0.9007,
+      "kategori_kerawanan": "Tinggi",
+      "kelas_empiris_aktual": "Sedang",
+      "frekuensi_kebakaran_2025_2026": 3,
+      "kasus_korsleting_listrik": 3,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 0,
+      "titik_api_di_luar_radius_200m": 3,
+      "rata_jarak_hidran_m": 937.1,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-052",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "KEMBANGAN",
+      "kelurahan": "MERUYA UTARA"
+    },
+    "koordinat": {
+      "latitude": -6.190616,
+      "longitude": 106.734471
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.4956,
+      "skor_risiko_komposit": 0.6797,
+      "kategori_kerawanan": "Tinggi",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 11,
+      "kasus_korsleting_listrik": 7,
+      "jumlah_hidran_2024": 1,
+      "jumlah_hidran_presisi_terpetakan": 0,
+      "titik_api_di_luar_radius_200m": 11,
+      "rata_jarak_hidran_m": 1708.8,
+      "usulan_hidran_baru": 1
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-053",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "KEMBANGAN",
+      "kelurahan": "MERUYA SELATAN"
+    },
+    "koordinat": {
+      "latitude": -6.205245,
+      "longitude": 106.733286
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.3385,
+      "skor_risiko_komposit": 0.5187,
+      "kategori_kerawanan": "Sedang",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 8,
+      "kasus_korsleting_listrik": 4,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 0,
+      "titik_api_di_luar_radius_200m": 8,
+      "rata_jarak_hidran_m": 2393.4,
+      "usulan_hidran_baru": 1
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-054",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "KEMBANGAN",
+      "kelurahan": "SRENGSENG"
+    },
+    "koordinat": {
+      "latitude": -6.203835,
+      "longitude": 106.755181
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.5866,
+      "skor_risiko_komposit": 0.7331,
+      "kategori_kerawanan": "Tinggi",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 5,
+      "kasus_korsleting_listrik": 4,
+      "jumlah_hidran_2024": 1,
+      "jumlah_hidran_presisi_terpetakan": 0,
+      "titik_api_di_luar_radius_200m": 5,
+      "rata_jarak_hidran_m": 1048.0,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-055",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "KEMBANGAN",
+      "kelurahan": "JOGLO"
+    },
+    "koordinat": {
+      "latitude": -6.214571,
+      "longitude": 106.735499
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.4271,
+      "skor_risiko_komposit": 0.6328,
+      "kategori_kerawanan": "Tinggi",
+      "kelas_empiris_aktual": "Tinggi",
+      "frekuensi_kebakaran_2025_2026": 5,
+      "kasus_korsleting_listrik": 2,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 0,
+      "titik_api_di_luar_radius_200m": 5,
+      "rata_jarak_hidran_m": 2629.7,
+      "usulan_hidran_baru": 0
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  },
+  {
+    "id": "PREVENT-JB-056",
+    "wilayah": {
+      "kota_kabupaten": "JAKARTA BARAT",
+      "kecamatan": "KEMBANGAN",
+      "kelurahan": "KEMBANGAN SELATAN"
+    },
+    "koordinat": {
+      "latitude": -6.187709,
+      "longitude": 106.745232
+    },
+    "waktu": "2026-03",
+    "skor": {
+      "probabilitas_risiko_tinggi": 0.4454,
+      "skor_risiko_komposit": 0.6414,
+      "kategori_kerawanan": "Tinggi",
+      "kelas_empiris_aktual": "Sedang",
+      "frekuensi_kebakaran_2025_2026": 3,
+      "kasus_korsleting_listrik": 3,
+      "jumlah_hidran_2024": 0,
+      "jumlah_hidran_presisi_terpetakan": 3,
+      "titik_api_di_luar_radius_200m": 3,
+      "rata_jarak_hidran_m": 813.4,
+      "usulan_hidran_baru": 1
+    },
+    "rekomendasi_pencegahan": [
+      "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
+      "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
+    ],
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
+    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+  }
+]

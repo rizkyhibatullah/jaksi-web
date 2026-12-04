@@ -1,0 +1,142 @@
+id_hidran,kecamatan,kelurahan,nama_lokasi,alamat,tipe_hidran,kategori_akses,latitude,longitude,kondisi,sumber_data,tanggal_verifikasi
+HDR-JB-001,TAMBORA,JEMBATAN BESI,DCP-5,Perlu verifikasi nama jalan (Google Street View),wall,Umum,-6.148783,106.796604,Aktif,OpenStreetMap (ID:4822379357),2026-11-27
+HDR-JB-002,TAMBORA,KALI ANYAR,Pawang Geni,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.148528,106.800915,Aktif,OpenStreetMap (ID:4822652093),2026-11-27
+HDR-JB-003,TAMBORA,JEMBATAN BESI,Hidran OSM #4822652094,Perlu verifikasi nama jalan (Google Street View),wall,Umum,-6.151523,106.798271,Aktif,OpenStreetMap (ID:4822652094),2026-11-27
+HDR-JB-004,TAMBORA,KALI ANYAR,Hidran OSM #4822652095,Perlu verifikasi nama jalan (Google Street View),wall,Umum,-6.153431,106.800604,Aktif,OpenStreetMap (ID:4822652095),2026-11-27
+HDR-JB-005,TAMBORA,JEMBATAN BESI,Hidran OSM #4822652096,Perlu verifikasi nama jalan (Google Street View),wall,Umum,-6.153507,106.799197,Aktif,OpenStreetMap (ID:4822652096),2026-11-27
+HDR-JB-006,TAMBORA,ROA MALAKA,Hidran OSM #4836653827,Perlu verifikasi nama jalan (Google Street View),wall,Umum,-6.138863,106.807295,Aktif,OpenStreetMap (ID:4836653827),2026-11-27
+HDR-JB-007,TAMBORA,PEKOJAN,Hidran OSM #4839597974,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.133869,106.80166,Aktif,OpenStreetMap (ID:4839597974),2026-11-27
+HDR-JB-008,TAMBORA,PEKOJAN,Hidran OSM #4839597975,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.133636,106.80164,Aktif,OpenStreetMap (ID:4839597975),2026-11-27
+HDR-JB-009,TAMBORA,PEKOJAN,Hidran OSM #4839597988,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.134369,106.800994,Aktif,OpenStreetMap (ID:4839597988),2026-11-27
+HDR-JB-010,TAMBORA,PEKOJAN,Hidran OSM #4839597991,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.133944,106.801232,Aktif,OpenStreetMap (ID:4839597991),2026-11-27
+HDR-JB-011,TAMBORA,JEMBATAN LIMA,Hidran OSM #4841373465,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.141104,106.800584,Aktif,OpenStreetMap (ID:4841373465),2026-11-27
+HDR-JB-012,TAMBORA,PEKOJAN,Hidran OSM #4841373626,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.136411,106.803868,Aktif,OpenStreetMap (ID:4841373626),2026-11-27
+HDR-JB-013,TAMBORA,TAMBORA,Pawang Geni,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.143356,106.803066,Aktif,OpenStreetMap (ID:4843187463),2026-11-27
+HDR-JB-014,TAMBORA,KRENDANG,Pawang Geni,Perlu verifikasi nama jalan (Google Street View),wall,Umum,-6.144815,106.802807,Aktif,OpenStreetMap (ID:4843187472),2026-11-27
+HDR-JB-015,CENGKARENG,RAWA BUAYA,Hidran OSM #4854810531,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.16462,106.749687,Perlu Verifikasi,OpenStreetMap (ID:4854810531),
+HDR-JB-016,CENGKARENG,RAWA BUAYA,Hidran OSM #4854810591,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.163638,106.750374,Perlu Verifikasi,OpenStreetMap (ID:4854810591),
+HDR-JB-017,CENGKARENG,RAWA BUAYA,Hidran OSM #4854810593,Perlu verifikasi nama jalan (Google Street View),wall,Perlu Cek,-6.163917,106.751081,Perlu Verifikasi,OpenStreetMap (ID:4854810593),
+HDR-JB-018,PALMERAH,PALMERAH,Hydrant NIKITA,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.199126,106.798178,Perlu Verifikasi,OpenStreetMap (ID:4855236360),
+HDR-JB-019,PALMERAH,KEMANGGISAN,Hidran OSM #4859119633,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.195147,106.794233,Perlu Verifikasi,OpenStreetMap (ID:4859119633),
+HDR-JB-020,PALMERAH,KOTA BAMBU UTARA,Hidran OSM #4859119646,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.196384,106.797237,Aktif,OpenStreetMap (ID:4859119646),2026-11-27
+HDR-JB-021,PALMERAH,KEMANGGISAN,Fire Hydrant Kemanggisan Utama,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.189547,106.789424,Perlu Verifikasi,OpenStreetMap (ID:4863139805),
+HDR-JB-022,TAMBORA,DURI SELATAN,Hidran OSM #4863790774,Perlu verifikasi nama jalan (Google Street View),wall,Umum,-6.156189,106.80243,Aktif,OpenStreetMap (ID:4863790774),2026-11-27
+HDR-JB-023,TAMBORA,DURI UTARA,Hydrant Jalan Trikora,Perlu verifikasi nama jalan (Google Street View),wall,Umum,-6.155734,106.803738,Aktif,OpenStreetMap (ID:4863790779),2026-11-27
+HDR-JB-024,KEMBANGAN,KEMBANGAN SELATAN,Hidran OSM #4863808251,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.190625,106.75076,Perlu Verifikasi,OpenStreetMap (ID:4863808251),
+HDR-JB-025,KEMBANGAN,KEMBANGAN SELATAN,Hidran OSM #4863808258,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.190648,106.750389,Perlu Verifikasi,OpenStreetMap (ID:4863808258),
+HDR-JB-026,KEMBANGAN,KEMBANGAN SELATAN,Hidran OSM #4863808259,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.190796,106.749056,Perlu Verifikasi,OpenStreetMap (ID:4863808259),
+HDR-JB-027,TAMBORA,DURI SELATAN,Hydrant Jalan Duri Selatan,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.161443,106.803379,Aktif,OpenStreetMap (ID:4871144038),2026-11-27
+HDR-JB-028,TAMBORA,DURI SELATAN,Hydrant Jalan Duri Selatan,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.160098,106.802044,Aktif,OpenStreetMap (ID:4871144039),2026-11-27
+HDR-JB-029,TAMBORA,DURI SELATAN,Hydrant Gang Gerindo 3,Perlu verifikasi nama jalan (Google Street View),wall,Umum,-6.160203,106.802859,Aktif,OpenStreetMap (ID:4871144082),2026-11-27
+HDR-JB-030,TAMBORA,DURI SELATAN,Hidran OSM #4871144861,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.15702,106.801949,Aktif,OpenStreetMap (ID:4871144861),2026-11-27
+HDR-JB-031,TAMBORA,DURI SELATAN,Hidran OSM #4871144888,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.158881,106.80202,Aktif,OpenStreetMap (ID:4871144888),2026-11-27
+HDR-JB-032,TAMBORA,DURI SELATAN,Hydrant Duri Selatan V,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.159954,106.80445,Aktif,OpenStreetMap (ID:4871144905),2026-11-27
+HDR-JB-033,PALMERAH,KOTA BAMBU UTARA,Hydrant Darmais,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.187894,106.798482,Aktif,OpenStreetMap (ID:4871519096),2026-11-27
+HDR-JB-034,PALMERAH,KOTA BAMBU UTARA,Hydrant Darmais,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.186059,106.798503,Aktif,OpenStreetMap (ID:4871519478),2026-11-27
+HDR-JB-035,PALMERAH,KOTA BAMBU UTARA,Hydrant Darmais,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.187617,106.798439,Aktif,OpenStreetMap (ID:4871519859),2026-11-27
+HDR-JB-036,PALMERAH,KOTA BAMBU UTARA,Hydrant Darmais,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.186337,106.797624,Aktif,OpenStreetMap (ID:4871519975),2026-11-27
+HDR-JB-037,PALMERAH,KOTA BAMBU UTARA,Hydrant RSAB,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.185174,106.800424,Aktif,OpenStreetMap (ID:4877554293),2026-11-27
+HDR-JB-038,PALMERAH,KOTA BAMBU UTARA,Hydrant,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.18485,106.800392,Aktif,OpenStreetMap (ID:4877554295),2026-11-27
+HDR-JB-039,PALMERAH,KOTA BAMBU UTARA,Hydrant RSAB,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.185239,106.797861,Aktif,OpenStreetMap (ID:4877554296),2026-11-27
+HDR-JB-040,PALMERAH,KOTA BAMBU UTARA,Hydrant RSAB,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.184198,106.798023,Aktif,OpenStreetMap (ID:4877554297),2026-11-27
+HDR-JB-041,PALMERAH,KOTA BAMBU UTARA,Hydrant RSAB,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.184201,106.797709,Aktif,OpenStreetMap (ID:4877554298),2026-11-27
+HDR-JB-042,PALMERAH,KOTA BAMBU UTARA,Hydrant RSAB,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.18534,106.797489,Aktif,OpenStreetMap (ID:4877554300),2026-11-27
+HDR-JB-043,PALMERAH,KOTA BAMBU UTARA,Hydrant Depan RSAB,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.185118,106.797189,Aktif,OpenStreetMap (ID:4877554301),2026-11-27
+HDR-JB-044,PALMERAH,KOTA BAMBU UTARA,Hydrant RSAB,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.185248,106.799092,Aktif,OpenStreetMap (ID:4877554302),2026-11-27
+HDR-JB-045,PALMERAH,KOTA BAMBU UTARA,Hydrant RSAB,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.18524,106.799632,Aktif,OpenStreetMap (ID:4877554304),2026-11-27
+HDR-JB-046,PALMERAH,KOTA BAMBU UTARA,Hydrant RSAB,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.18519,106.800064,Aktif,OpenStreetMap (ID:4877554305),2026-11-27
+HDR-JB-047,PALMERAH,KOTA BAMBU UTARA,Hydrant RSAB,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.185286,106.798566,Aktif,OpenStreetMap (ID:4877554306),2026-11-27
+HDR-JB-048,PALMERAH,KOTA BAMBU UTARA,Hydrant RSAB,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.184302,106.797557,Aktif,OpenStreetMap (ID:4877554307),2026-11-27
+HDR-JB-049,PALMERAH,KOTA BAMBU SELATAN,Hydrant Kamboja,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.183493,106.80157,Perlu Verifikasi,OpenStreetMap (ID:4877554309),
+HDR-JB-050,TAMBORA,KRENDANG,Hydrant Pekapuran III,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.149827,106.807841,Aktif,OpenStreetMap (ID:4882823915),2026-11-27
+HDR-JB-051,TAMBORA,KRENDANG,Hydrant Tambora Gang 7,Perlu verifikasi nama jalan (Google Street View),wall,Umum,-6.146034,106.809005,Aktif,OpenStreetMap (ID:4883199006),2026-11-27
+HDR-JB-052,TAMBORA,KRENDANG,Hydrant Tambora Gang 1,Perlu verifikasi nama jalan (Google Street View),wall,Umum,-6.1462,106.807937,Aktif,OpenStreetMap (ID:4883210931),2026-11-27
+HDR-JB-053,TAMBORA,KRENDANG,Hydrant Tambora III,Perlu verifikasi nama jalan (Google Street View),wall,Umum,-6.146424,106.807941,Aktif,OpenStreetMap (ID:4883210952),2026-11-27
+HDR-JB-054,TAMBORA,KRENDANG,Hydrant Tambora Gang 1,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.145489,106.807945,Aktif,OpenStreetMap (ID:4883210971),2026-11-27
+HDR-JB-055,TAMAN SARI,KEAGUNGAN,Hydrant Tambora III,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.146137,106.810525,Perlu Verifikasi,OpenStreetMap (ID:4883210980),
+HDR-JB-056,PALMERAH,SLIPI,Hydrant Slipi,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.193782,106.802023,Perlu Verifikasi,OpenStreetMap (ID:4887133161),
+HDR-JB-057,PALMERAH,PALMERAH,Hydrant Hotel Ibis,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.199486,106.798957,Perlu Verifikasi,OpenStreetMap (ID:4887139080),
+HDR-JB-058,PALMERAH,KOTA BAMBU UTARA,Hydrant Wisma 77,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.19077,106.797476,Aktif,OpenStreetMap (ID:4887139091),2026-11-27
+HDR-JB-059,PALMERAH,KOTA BAMBU UTARA,Hydrant Wisma 77,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.19096,106.798655,Aktif,OpenStreetMap (ID:4887139092),2026-11-27
+HDR-JB-060,PALMERAH,KOTA BAMBU UTARA,Hydrant Wisma 77,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.18967,106.798714,Aktif,OpenStreetMap (ID:4887139093),2026-11-27
+HDR-JB-061,PALMERAH,SLIPI,Hydrant Pos 48,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.197579,106.803267,Perlu Verifikasi,OpenStreetMap (ID:4887139470),
+HDR-JB-062,PALMERAH,SLIPI,Hydrant Pelni,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.193291,106.804833,Perlu Verifikasi,OpenStreetMap (ID:4887139562),
+HDR-JB-063,PALMERAH,SLIPI,Hydrant Pelni,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.193121,106.805415,Perlu Verifikasi,OpenStreetMap (ID:4887139563),
+HDR-JB-064,PALMERAH,KOTA BAMBU UTARA,Hydrant Wisma 77,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.1903,106.79895,Aktif,OpenStreetMap (ID:4887139722),2026-11-27
+HDR-JB-065,PALMERAH,SLIPI,Hydrant Slipi II,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.191414,106.804919,Perlu Verifikasi,OpenStreetMap (ID:4887139932),
+HDR-JB-066,PALMERAH,KOTA BAMBU UTARA,Hydrant Wisma 77,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.190727,106.797639,Aktif,OpenStreetMap (ID:4887139933),2026-11-27
+HDR-JB-067,GROGOL PETAMBURAN,TOMANG,Hydrant Kasturi,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.179417,106.801188,Perlu Verifikasi,OpenStreetMap (ID:4887274445),
+HDR-JB-068,PALMERAH,JATIPULO,Hydrant Semangka I,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.179836,106.806003,Perlu Verifikasi,OpenStreetMap (ID:4887274447),
+HDR-JB-069,GROGOL PETAMBURAN,TOMANG,Hydrant Kamboja Raya,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.176695,106.801322,Perlu Verifikasi,OpenStreetMap (ID:4887274448),
+HDR-JB-070,CENGKARENG,DURI KOSAMBI,Hydrant Rusunawa,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.161845,106.716716,Aktif,OpenStreetMap (ID:4905517373),2026-11-27
+HDR-JB-071,CENGKARENG,DURI KOSAMBI,Hydrant Rusunawa,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.162176,106.717641,Aktif,OpenStreetMap (ID:4905517375),2026-11-27
+HDR-JB-072,CENGKARENG,DURI KOSAMBI,Hydrant Rusunawa,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.161413,106.715885,Aktif,OpenStreetMap (ID:4905517377),2026-11-27
+HDR-JB-073,CENGKARENG,DURI KOSAMBI,Hydrant Rusunawa,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.162136,106.716114,Aktif,OpenStreetMap (ID:4905517378),2026-11-27
+HDR-JB-074,TAMBORA,KRENDANG,Hydrant Tambora Raya,Perlu verifikasi nama jalan (Google Street View),underground,Umum,-6.145248,106.807365,Aktif,OpenStreetMap (ID:4909983151),2026-11-27
+HDR-JB-075,TAMBORA,DURI SELATAN,Hidran OSM #4912180473,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.160438,106.803396,Aktif,OpenStreetMap (ID:4912180473),2026-11-27
+HDR-JB-076,KEBON JERUK,SUKABUMI SELATAN,Hidran OSM #4913949523,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.217207,106.761896,Perlu Verifikasi,OpenStreetMap (ID:4913949523),
+HDR-JB-077,TAMBORA,DURI UTARA,Hidran Umum,Perlu verifikasi nama jalan (Google Street View),underground,Umum,-6.151186,106.805977,Aktif,OpenStreetMap (ID:4917974317),2026-11-27
+HDR-JB-078,TAMBORA,TAMBORA,Hidran Umum,Perlu verifikasi nama jalan (Google Street View),underground,Umum,-6.143352,106.805195,Aktif,OpenStreetMap (ID:4961436167),2026-11-27
+HDR-JB-079,TAMBORA,JEMBATAN LIMA,Hidran Umum,Perlu verifikasi nama jalan (Google Street View),underground,Umum,-6.142632,106.801582,Aktif,OpenStreetMap (ID:4961436168),2026-11-27
+HDR-JB-080,KALIDERES,PEGADUNGAN,Hydrant Puskesmas,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.130055,106.696517,Aktif,OpenStreetMap (ID:4967774406),2026-11-27
+HDR-JB-081,KALIDERES,PEGADUNGAN,Hydrant Lotte Mart,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.131829,106.703682,Aktif,OpenStreetMap (ID:4967774412),2026-11-27
+HDR-JB-082,KALIDERES,PEGADUNGAN,Hydrant Lotte Mart,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.131402,106.703575,Aktif,OpenStreetMap (ID:4967774413),2026-11-27
+HDR-JB-083,KALIDERES,PEGADUNGAN,Hydrant Lotte Mart,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.131679,106.703553,Aktif,OpenStreetMap (ID:4967774415),2026-11-27
+HDR-JB-084,KALIDERES,PEGADUNGAN,Hydrant Citra 2,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.141941,106.71003,Aktif,OpenStreetMap (ID:4969771437),2026-11-27
+HDR-JB-085,KALIDERES,PEGADUNGAN,Hydrant Lotte Mart,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.131039,106.704261,Aktif,OpenStreetMap (ID:4969771447),2026-11-27
+HDR-JB-086,KALIDERES,PEGADUNGAN,Hydrant Lotte Mart,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.132064,106.704926,Aktif,OpenStreetMap (ID:4974594508),2026-11-27
+HDR-JB-087,KALIDERES,PEGADUNGAN,Hydrant Lotte Mart,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.131765,106.704991,Aktif,OpenStreetMap (ID:4974594509),2026-11-27
+HDR-JB-088,KALIDERES,PEGADUNGAN,Hydrant Lotte Mart,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.132213,106.704884,Aktif,OpenStreetMap (ID:4974594513),2026-11-27
+HDR-JB-089,KALIDERES,PEGADUNGAN,Hydrant Citra Garden 5,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.13714,106.69726,Aktif,OpenStreetMap (ID:4974594623),2026-11-27
+HDR-JB-090,KALIDERES,PEGADUNGAN,Hydrant Palm Mansion,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.131957,106.705291,Aktif,OpenStreetMap (ID:4974594628),2026-11-27
+HDR-JB-091,KALIDERES,PEGADUNGAN,Hydrant Palm Mansion,Perlu verifikasi nama jalan (Google Street View),pillar,Kompleks/Privat,-6.132256,106.705205,Aktif,OpenStreetMap (ID:4974594630),2026-11-27
+HDR-JB-092,KALIDERES,PEGADUNGAN,Hydrant Super Indo,Perlu verifikasi nama jalan (Google Street View),tidak_tercatat,Kompleks/Privat,-6.142467,106.707351,Aktif,OpenStreetMap (ID:4974965849),2026-11-27
+HDR-JB-093,TAMAN SARI,TAMAN SARI,Hidran OSM #4999417719,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.149735,106.825646,Perlu Verifikasi,OpenStreetMap (ID:4999417719),
+HDR-JB-094,KEBON JERUK,KEDOYA SELATAN,Hidran OSM #5009129452,Perlu verifikasi nama jalan (Google Street View),underground,Perlu Cek,-6.1769,106.767758,Perlu Verifikasi,OpenStreetMap (ID:5009129452),
+HDR-JB-095,CENGKARENG,RAWA BUAYA,Hydrant Bojong Raya,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.162606,106.733259,Perlu Verifikasi,OpenStreetMap (ID:5019652249),
+HDR-JB-096,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,Hidrant,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.183923,106.787601,Perlu Verifikasi,OpenStreetMap (ID:5028033699),
+HDR-JB-097,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,Hidrant,Perlu verifikasi nama jalan (Google Street View),tidak_tercatat,Perlu Cek,-6.180661,106.788676,Perlu Verifikasi,OpenStreetMap (ID:5033660306),
+HDR-JB-098,CENGKARENG,DURI KOSAMBI,Hydrant Diklat Garuda,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.174363,106.723343,Aktif,OpenStreetMap (ID:5034144476),2026-11-27
+HDR-JB-099,KALIDERES,SEMANAN,Hydrant Green Lake,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.179404,106.711085,Perlu Verifikasi,OpenStreetMap (ID:5034144481),
+HDR-JB-100,CENGKARENG,DURI KOSAMBI,Hidran OSM #5042189917,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.17454,106.723874,Aktif,OpenStreetMap (ID:5042189917),2026-11-27
+HDR-JB-101,CENGKARENG,DURI KOSAMBI,Hidran OSM #5042189918,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.173772,106.723466,Aktif,OpenStreetMap (ID:5042189918),2026-11-27
+HDR-JB-102,CENGKARENG,DURI KOSAMBI,Hidran OSM #5042189919,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.176246,106.723423,Aktif,OpenStreetMap (ID:5042189919),2026-11-27
+HDR-JB-103,CENGKARENG,DURI KOSAMBI,Hidran OSM #5042189920,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.174945,106.723015,Aktif,OpenStreetMap (ID:5042189920),2026-11-27
+HDR-JB-104,CENGKARENG,DURI KOSAMBI,Hidran OSM #5042190022,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.173793,106.723852,Aktif,OpenStreetMap (ID:5042190022),2026-11-27
+HDR-JB-105,CENGKARENG,DURI KOSAMBI,Hidran OSM #5042190023,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.176097,106.722543,Aktif,OpenStreetMap (ID:5042190023),2026-11-27
+HDR-JB-106,CENGKARENG,DURI KOSAMBI,Hidran OSM #5042190024,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.175542,106.722608,Aktif,OpenStreetMap (ID:5042190024),2026-11-27
+HDR-JB-107,CENGKARENG,DURI KOSAMBI,Hidran OSM #5042190025,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.175841,106.722908,Aktif,OpenStreetMap (ID:5042190025),2026-11-27
+HDR-JB-108,CENGKARENG,DURI KOSAMBI,Hidran OSM #5042190027,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.175372,106.723423,Aktif,OpenStreetMap (ID:5042190027),2026-11-27
+HDR-JB-109,CENGKARENG,DURI KOSAMBI,Hidran OSM #5042190028,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.176353,106.723123,Aktif,OpenStreetMap (ID:5042190028),2026-11-27
+HDR-JB-110,CENGKARENG,DURI KOSAMBI,Hidran OSM #5042190029,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.176076,106.723487,Aktif,OpenStreetMap (ID:5042190029),2026-11-27
+HDR-JB-111,CENGKARENG,DURI KOSAMBI,Hidran OSM #5042190030,Perlu verifikasi nama jalan (Google Street View),pillar,Umum,-6.175201,106.723101,Aktif,OpenStreetMap (ID:5042190030),2026-11-27
+HDR-JB-112,CENGKARENG,CENGKARENG BARAT,Hydrant Utama Raya,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.149707,106.721621,Perlu Verifikasi,OpenStreetMap (ID:5042318786),
+HDR-JB-113,CENGKARENG,CENGKARENG TIMUR,Hydrant Kamal Raya,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.133152,106.729689,Perlu Verifikasi,OpenStreetMap (ID:5042931430),
+HDR-JB-114,GROGOL PETAMBURAN,JELAMBAR,Hidran OSM #5047494887,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.161505,106.781187,Perlu Verifikasi,OpenStreetMap (ID:5047494887),
+HDR-JB-115,CENGKARENG,CENGKARENG TIMUR,Hidran OSM #5055157300,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.139253,106.732822,Perlu Verifikasi,OpenStreetMap (ID:5055157300),
+HDR-JB-116,CENGKARENG,CENGKARENG TIMUR,Hidran OSM #5055157302,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.131679,106.736791,Perlu Verifikasi,OpenStreetMap (ID:5055157302),
+HDR-JB-117,CENGKARENG,RAWA BUAYA,Hidran OSM #5055157303,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.152054,106.736083,Perlu Verifikasi,OpenStreetMap (ID:5055157303),
+HDR-JB-118,CENGKARENG,RAWA BUAYA,Hydrant Cengkareng Timur,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.154593,106.730118,Perlu Verifikasi,OpenStreetMap (ID:5055940531),
+HDR-JB-119,GROGOL PETAMBURAN,TOMANG,Hidran OSM #5056125323,Perlu verifikasi nama jalan (Google Street View),underground,Perlu Cek,-6.176016,106.799065,Perlu Verifikasi,OpenStreetMap (ID:5056125323),
+HDR-JB-120,GROGOL PETAMBURAN,TOMANG,Hidran OSM #5056125388,Perlu verifikasi nama jalan (Google Street View),underground,Perlu Cek,-6.176816,106.796983,Perlu Verifikasi,OpenStreetMap (ID:5056125388),
+HDR-JB-121,GROGOL PETAMBURAN,GROGOL,Hidran OSM #5057542820,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.166412,106.798697,Perlu Verifikasi,OpenStreetMap (ID:5057542820),
+HDR-JB-122,GROGOL PETAMBURAN,TANJUNG DUREN UTARA,Hidran OSM #5057542823,Perlu verifikasi nama jalan (Google Street View),underground,Perlu Cek,-6.172391,106.789649,Perlu Verifikasi,OpenStreetMap (ID:5057542823),
+HDR-JB-123,GROGOL PETAMBURAN,GROGOL,Hidran OSM #5057542824,Perlu verifikasi nama jalan (Google Street View),underground,Perlu Cek,-6.166642,106.793316,Perlu Verifikasi,OpenStreetMap (ID:5057542824),
+HDR-JB-124,CENGKARENG,CENGKARENG TIMUR,Hydrant Lake Residence,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.128031,106.73089,Perlu Verifikasi,OpenStreetMap (ID:5057618582),
+HDR-JB-125,CENGKARENG,CENGKARENG BARAT,Hydrant Taman Palem,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.139145,106.730632,Perlu Verifikasi,OpenStreetMap (ID:5057618591),
+HDR-JB-126,CENGKARENG,CENGKARENG TIMUR,Hydrant Pah Tsung School,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.13666,106.737939,Perlu Verifikasi,OpenStreetMap (ID:5057618595),
+HDR-JB-127,CENGKARENG,KAPUK,Hidran OSM #5088213717,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.138699,106.755288,Perlu Verifikasi,OpenStreetMap (ID:5088213717),
+HDR-JB-128,CENGKARENG,CENGKARENG TIMUR,Hidran OSM #5088214025,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.130229,106.744967,Perlu Verifikasi,OpenStreetMap (ID:5088214025),
+HDR-JB-129,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,Hidran OSM #6210540290,Perlu verifikasi nama jalan (Google Street View),tidak_tercatat,Perlu Cek,-6.176379,106.792175,Perlu Verifikasi,OpenStreetMap (ID:6210540290),
+HDR-JB-130,TAMAN SARI,KEAGUNGAN,Hidran OSM #6265881486,Perlu verifikasi nama jalan (Google Street View),tidak_tercatat,Perlu Cek,-6.149059,106.816079,Perlu Verifikasi,OpenStreetMap (ID:6265881486),
+HDR-JB-131,TAMAN SARI,MAPHAR,Hidran OSM #6265898285,Perlu verifikasi nama jalan (Google Street View),tidak_tercatat,Perlu Cek,-6.149056,106.816323,Perlu Verifikasi,OpenStreetMap (ID:6265898285),
+HDR-JB-132,TAMAN SARI,GLODOK,Hidran OSM #6337559288,Perlu verifikasi nama jalan (Google Street View),tidak_tercatat,Perlu Cek,-6.144321,106.815614,Perlu Verifikasi,OpenStreetMap (ID:6337559288),
+HDR-JB-133,TAMAN SARI,GLODOK,Hidran OSM #6337559486,Perlu verifikasi nama jalan (Google Street View),tidak_tercatat,Perlu Cek,-6.141953,106.815887,Perlu Verifikasi,OpenStreetMap (ID:6337559486),
+HDR-JB-134,GROGOL PETAMBURAN,TANJUNG DUREN UTARA,Hidran OSM #6482029951,Perlu verifikasi nama jalan (Google Street View),pillar,Perlu Cek,-6.173913,106.788497,Perlu Verifikasi,OpenStreetMap (ID:6482029951),
+HDR-JB-135,GROGOL PETAMBURAN,GROGOL,Hidran OSM #13744127701,Perlu verifikasi nama jalan (Google Street View),tidak_tercatat,Perlu Cek,-6.16703,106.800093,Perlu Verifikasi,OpenStreetMap (ID:13744127701),
+HDR-JB-136,GROGOL PETAMBURAN,GROGOL,Hidran OSM #13747293101,Perlu verifikasi nama jalan (Google Street View),tidak_tercatat,Perlu Cek,-6.1669,106.8002,Perlu Verifikasi,OpenStreetMap (ID:13747293101),
+HDR-JB-137,GROGOL PETAMBURAN,GROGOL,Hidran OSM #13747293201,Perlu verifikasi nama jalan (Google Street View),tidak_tercatat,Perlu Cek,-6.166574,106.799989,Perlu Verifikasi,OpenStreetMap (ID:13747293201),
+HDR-JB-138,KEBON JERUK,KEBON JERUK,Hidran Pilar Non-Aktif Depan Indomaret Jl. Rw. Belong,"Jl. Rw. Belong No.24, RT.1/RW.9, Kb. Jeruk, Kec. Kb. Jeruk, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11480",pillar,Umum,-6.199222,106.782303,Rusak,Verifikasi Google Street View,2026-11-28
+HDR-JB-139,KEBON JERUK,KEBON JERUK,Hidran Pilar Depan FamilyMart Jl. Panjang No. 10,"Kompas Gramedia Group Of Magazine, Jl. Panjang No.10, RT.5/RW.10, Kb. Jeruk, Kec. Kb. Jeruk, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11530",pillar,Umum,-6.202912,106.769578,Aktif,Verifikasi Google Street View,2026-11-28
+HDR-JB-140,KEBON JERUK,KEBON JERUK,Hidran Pilar & Boks Depan Kyoyu Cafe Jl. Perjuangan No. 88,"Jl. Perjuangan No.88, RT.11/RW.10, Kb. Jeruk, Kec. Kb. Jeruk, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11530",pillar,Kompleks/Privat,-6.190358,106.764826,Aktif,Verifikasi Google Street View,2026-11-28
+HDR-JB-141,KEBON JERUK,DURI KEPA,Hidran Kompleks Universitas Esa Unggul,"Jl. Arjuna Utara No.9, RT.1/RW.2, Duri Kepa, Kec. Kb. Jeruk, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11510",pillar,Kompleks/Privat,-6.186123,106.779127,Aktif,Verifikasi Google Street View,2026-11-28

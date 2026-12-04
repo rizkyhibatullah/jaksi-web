@@ -1,0 +1,931 @@
+/* ============================================================
+   PILAHIN JAKARTA - Design System v3
+   Tema: Horizon UI (Chakra-based, indigo/navy brand)
+   ============================================================ */
+
+:root {
+  /* Brand - Horizon UI indigo */
+  --color-brand-100: #E9E3FF;
+  --color-brand-200: #7551FF;
+  --color-brand-300: #422AFB;
+  --color-brand-400: #3311DB;
+  --color-brand-500: #2B2C7E;
+  --color-brand-600: #190793;
+  --color-brand-700: #11047A;
+
+  /* Navy (sidebar dark, text) */
+  --color-navy-50:   #D0DCFB;
+  --color-navy-100:  #AAC0FE;
+  --color-navy-200:  #8F9BBA;
+  --color-navy-300:  #8094C6;
+  --color-navy-400:  #708ECC;
+  --color-navy-500:  #5979C9;
+  --color-navy-600:  #3761C9;
+  --color-navy-700:  #1B2559;
+  --color-navy-800:  #111C44;
+  --color-navy-900:  #0B1437;
+
+  /* Secondary gray */
+  --color-gray-50:   #FAFCFE;
+  --color-gray-100:  #F4F7FE;
+  --color-gray-200:  #E0E5F2;
+  --color-gray-300:  #E1E9F8;
+  --color-gray-400:  #C3C6D4;
+  --color-gray-500:  #A3AED0;
+  --color-gray-600:  #8F9BBA;
+  --color-gray-700:  #70779E;
+
+  /* Status colors - Horizon UI palette */
+  --color-success-100: #E6FAF5;
+  --color-success-500: #01B574;
+  --color-success-600: #05CD99;
+  --color-warning-100: #FFF6DA;
+  --color-warning-500: #FFB547;
+  --color-warning-600: #FFB547;
+  --color-danger-100:  #FEEFEE;
+  --color-danger-500:  #EE5D50;
+  --color-danger-600:  #E31A1A;
+  --color-info-50:     #EFF4FB;
+  --color-info-500:    #3965FF;
+  --color-info-600:    #3965FF;
+
+  /* Semantic mapping */
+  --color-bg:        var(--color-gray-100);     /* #F4F7FE */
+  --color-surface:   #FFFFFF;
+  --color-surface-2: var(--color-gray-50);      /* #FAFCFE */
+  --color-surface-3: var(--color-gray-200);     /* #E0E5F2 */
+  --color-border:        var(--color-gray-200);
+  --color-border-soft:   var(--color-gray-200);
+  --color-border-strong: #C3C6D4;
+  --color-text:      var(--color-navy-700);     /* #1B2559 */
+  --color-text-2:    var(--color-gray-600);     /* #8F9BBA */
+  --color-text-muted: var(--color-gray-500);    /* #A3AED0 */
+  --color-text-soft: var(--color-gray-400);
+
+  /* Brand aliases */
+  --color-primary:    var(--color-brand-300);   /* #422AFB */
+  --color-primary-dark: var(--color-brand-400); /* #3311DB */
+  --color-primary-light: var(--color-brand-100);/* #E9E3FF */
+  --color-accent:    var(--color-info-500);     /* #3965FF */
+
+  /* Tipografi */
+  --font-sans: 'DM Sans', 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Bayangan halus ala Horizon UI */
+  --shadow-xs: 0 1px 2px rgba(27, 37, 89, 0.04);
+  --shadow-sm: 0 2px 4px rgba(27, 37, 89, 0.06), 0 1px 2px rgba(27, 37, 89, 0.03);
+  --shadow-md: 0 8px 16px rgba(27, 37, 89, 0.06), 0 2px 4px rgba(27, 37, 89, 0.03);
+  --shadow-lg: 0 18px 40px rgba(27, 37, 89, 0.10), 0 6px 12px rgba(27, 37, 89, 0.04);
+  --shadow-base: 0 4px 12px rgba(27, 37, 89, 0.08);
+  --shadow-brand: 0 4px 14px rgba(66, 42, 251, 0.30);
+  --shadow-navy: 0 4px 12px rgba(27, 37, 89, 0.15);
+
+  /* Radius - Horizon menggunakan radius lebih besar */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+  --radius-3xl: 30px;
+
+  /* Layout */
+  --sidebar-w: 280px;
+  --topbar-h: 70px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  color: var(--color-navy-700);
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; }
+img { max-width: 100%; display: block; }
+
+/* ============================================================
+   Layout - Shell
+   ============================================================ */
+
+.app-shell {
+  display: grid;
+  grid-template-columns: var(--sidebar-w) 1fr;
+  min-height: 100vh;
+}
+
+/* SIDEBAR - Navy gelap ala Horizon UI */
+.sidebar {
+  background: linear-gradient(180deg, var(--color-navy-800) 0%, var(--color-navy-900) 100%);
+  color: #FFFFFF;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-navy);
+}
+
+.sidebar::-webkit-scrollbar { width: 4px; }
+.sidebar::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.15); border-radius: 2px; }
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 22px 20px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.brand-mark {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.brand-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.brand-tag {
+  font-size: 11px;
+  color: var(--color-gray-400);
+  letter-spacing: 0.02em;
+  font-weight: 500;
+}
+
+.nav-group {
+  padding: 14px 14px 4px;
+}
+.nav-label {
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-gray-500);
+  padding: 10px 14px 8px;
+  font-weight: 700;
+  opacity: 0.7;
+}
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 14px;
+  border-radius: var(--radius-md);
+  color: var(--color-gray-300);
+  font-size: 13.5px;
+  font-weight: 500;
+  margin-bottom: 3px;
+  transition: background 0.18s, color 0.18s;
+}
+.nav-item:hover {
+  background: rgba(255,255,255,0.06);
+  color: #FFFFFF;
+}
+.nav-item.active {
+  background: var(--color-brand-300);
+  color: #FFFFFF;
+  font-weight: 600;
+  box-shadow: var(--shadow-brand);
+}
+.nav-item .nav-ico {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  opacity: 0.95;
+}
+
+.sidebar-foot {
+  margin-top: auto;
+  padding: 16px 18px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  font-size: 11.5px;
+  color: var(--color-gray-500);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.sidebar-foot .pulse {
+  width: 8px; height: 8px;
+  background: var(--color-success-500);
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px rgba(1, 181, 116, 0.25);
+}
+
+/* Main */
+.main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.topbar {
+  height: var(--topbar-h);
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 0 30px;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+.breadcrumb .sep { color: var(--color-text-soft); }
+.breadcrumb .current { color: var(--color-navy-700); font-weight: 600; }
+
+.topbar-spacer { flex: 1; }
+
+.topbar-search {
+  width: 320px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--color-gray-50);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 9px 14px;
+  color: var(--color-text-muted);
+  transition: all 0.18s;
+}
+.topbar-search:focus-within {
+  background: #FFFFFF;
+  border-color: var(--color-brand-300);
+  box-shadow: 0 0 0 3px rgba(66, 42, 251, 0.10);
+}
+.topbar-search input {
+  border: none;
+  background: transparent;
+  outline: none;
+  flex: 1;
+  font-family: inherit;
+  font-size: 13px;
+  color: var(--color-text);
+}
+
+.user-chip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 8px 5px 5px;
+  border-radius: 999px;
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  transition: all 0.18s;
+  cursor: pointer;
+}
+.user-chip:hover { background: #FFFFFF; border-color: var(--color-brand-300); box-shadow: var(--shadow-sm); }
+.user-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-brand-300), var(--color-brand-200));
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 12.5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.user-name { font-size: 12.5px; font-weight: 600; color: var(--color-navy-700); }
+.user-role { font-size: 11px; color: var(--color-text-muted); line-height: 1.2; }
+
+.content {
+  padding: 28px 30px;
+  flex: 1;
+  max-width: 1500px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.page-head {
+  margin-bottom: 24px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.page-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--color-navy-700);
+  letter-spacing: -0.025em;
+}
+.page-subtitle {
+  font-size: 13.5px;
+  color: var(--color-text-muted);
+  margin-top: 6px;
+  max-width: 720px;
+  line-height: 1.6;
+}
+
+/* ============================================================
+   Buttons - Horizon UI style (rounded, brand)
+   ============================================================ */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  font-size: 13px;
+  font-weight: 600;
+  background: transparent;
+  transition: all 0.18s;
+  white-space: nowrap;
+  cursor: pointer;
+  line-height: 1.2;
+}
+.btn svg { width: 16px; height: 16px; }
+
+.btn-primary {
+  background: var(--color-brand-300);
+  color: #FFFFFF;
+  box-shadow: var(--shadow-brand);
+}
+.btn-primary:hover { background: var(--color-brand-400); transform: translateY(-1px); }
+
+.btn-secondary {
+  background: #FFFFFF;
+  border-color: var(--color-border-strong);
+  color: var(--color-navy-700);
+  box-shadow: var(--shadow-xs);
+}
+.btn-secondary:hover {
+  border-color: var(--color-brand-300);
+  color: var(--color-brand-300);
+  background: var(--color-brand-100);
+}
+
+.btn-ghost { color: var(--color-text-2); }
+.btn-ghost:hover { background: var(--color-gray-50); color: var(--color-brand-300); }
+
+.btn-danger {
+  background: var(--color-danger-500);
+  color: #FFFFFF;
+  box-shadow: 0 4px 14px rgba(238, 93, 80, 0.30);
+}
+.btn-danger:hover { background: var(--color-danger-600); }
+
+.btn-success {
+  background: var(--color-success-500);
+  color: #FFFFFF;
+  box-shadow: 0 4px 14px rgba(1, 181, 116, 0.30);
+}
+.btn-success:hover { background: #049B65; }
+
+.btn-sm { padding: 6px 12px; font-size: 12px; border-radius: var(--radius-sm); }
+.btn-lg { padding: 13px 24px; font-size: 14.5px; }
+
+/* ============================================================
+   Cards - Horizon UI style (clean, large radius, soft shadow)
+   ============================================================ */
+
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.card-head {
+  padding: 18px 22px 16px;
+  border-bottom: 1px solid var(--color-border-soft);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.card-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-navy-700);
+  letter-spacing: -0.01em;
+}
+.card-sub {
+  font-size: 12.5px;
+  color: var(--color-text-muted);
+  margin-top: 3px;
+}
+.card-body { padding: 22px; }
+
+/* Equal-height card */
+.class-card { display: flex; flex-direction: column; }
+.class-card .card-body { display: flex; flex-direction: column; flex: 1; }
+.class-card .card-body > .flex.gap-2 { margin-top: auto; padding-top: 14px; }
+
+/* Statistik - ala Horizon UI mini cards */
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+.stat-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: 20px 22px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+.stat-icon {
+  position: absolute;
+  top: 18px; right: 18px;
+  width: 40px; height: 40px;
+  border-radius: var(--radius-md);
+  display: flex; align-items: center; justify-content: center;
+  background: var(--color-brand-100);
+  color: var(--color-brand-300);
+}
+.stat-icon.eco  { background: var(--color-success-100); color: var(--color-success-500); }
+.stat-icon.warn { background: var(--color-warning-100); color: var(--color-warning-500); }
+.stat-icon.info { background: var(--color-info-50);    color: var(--color-info-500); }
+.stat-icon.danger { background: var(--color-danger-100); color: var(--color-danger-500); }
+
+.stat-label {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.stat-value {
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--color-navy-700);
+  margin-top: 6px;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+.stat-meta {
+  font-size: 12.5px;
+  color: var(--color-text-muted);
+  margin-top: 6px;
+}
+.stat-meta .pos { color: var(--color-success-500); font-weight: 600; }
+.stat-meta .neg { color: var(--color-danger-500); font-weight: 600; }
+
+/* ============================================================
+   Badge & Tag - Horizon UI pill
+   ============================================================ */
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  background: var(--color-brand-100);
+  color: var(--color-brand-300);
+  border: 1px solid var(--color-brand-100);
+}
+.badge.warning { background: var(--color-warning-100); color: #B45309; border-color: var(--color-warning-100); }
+.badge.danger  { background: var(--color-danger-100);  color: var(--color-danger-500); border-color: var(--color-danger-100); }
+.badge.info    { background: var(--color-info-50);    color: var(--color-info-500);  border-color: var(--color-info-50); }
+.badge.muted   { background: var(--color-gray-200);    color: var(--color-navy-700);  border-color: var(--color-gray-200); }
+.badge.eco     { background: var(--color-success-100); color: var(--color-success-500); border-color: var(--color-success-100); }
+.badge .dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: currentColor;
+}
+
+/* ============================================================
+   Table - Horizon UI style
+   ============================================================ */
+
+.table-wrap {
+  overflow-x: auto;
+}
+table.data {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+table.data th {
+  text-align: left;
+  font-weight: 700;
+  color: var(--color-text-muted);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 14px 18px;
+  border-bottom: 2px solid var(--color-border);
+  background: var(--color-gray-50);
+  white-space: nowrap;
+}
+table.data td {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--color-border-soft);
+  color: var(--color-navy-700);
+  vertical-align: middle;
+}
+table.data tr:last-child td { border-bottom: none; }
+table.data tbody tr { transition: background 0.12s; }
+table.data tbody tr:hover { background: var(--color-gray-50); }
+table.data .mono { font-family: var(--font-mono); font-size: 12px; color: var(--color-text-2); }
+
+/* ============================================================
+   Form
+   ============================================================ */
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+.field-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-navy-700);
+}
+.field-hint { font-size: 11.5px; color: var(--color-text-muted); }
+.input, .select, .textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  font-family: inherit;
+  font-size: 13.5px;
+  color: var(--color-navy-700);
+  background: var(--color-surface);
+  transition: all 0.18s;
+}
+.input:focus, .select:focus, .textarea:focus {
+  outline: none;
+  border-color: var(--color-brand-300);
+  box-shadow: 0 0 0 3px rgba(66, 42, 251, 0.12);
+}
+.textarea { min-height: 88px; resize: vertical; }
+
+/* ============================================================
+   Util
+   ============================================================ */
+
+.grid { display: grid; gap: 16px; }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+.grid-2-1 { grid-template-columns: 2fr 1fr; }
+.grid-1-2 { grid-template-columns: 1fr 2fr; }
+
+.flex { display: flex; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.gap-2 { gap: 8px; }
+.gap-3 { gap: 12px; }
+.gap-4 { gap: 16px; }
+.mt-2 { margin-top: 8px; }
+.mt-3 { margin-top: 12px; }
+.mt-4 { margin-top: 16px; }
+.mt-6 { margin-top: 24px; }
+.mb-2 { margin-bottom: 8px; }
+.mb-3 { margin-bottom: 12px; }
+.mb-4 { margin-bottom: 16px; }
+.text-muted { color: var(--color-text-muted); }
+.text-soft { color: var(--color-text-soft); }
+.text-sm { font-size: 12.5px; }
+.text-xs { font-size: 11.5px; }
+.text-lg { font-size: 18px; font-weight: 700; color: var(--color-navy-700); letter-spacing: -0.015em; }
+.text-mono { font-family: var(--font-mono); }
+.text-pos { color: var(--color-success-500); font-weight: 600; }
+.text-neg { color: var(--color-danger-500); font-weight: 600; }
+
+/* Peta */
+.map-frame {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  height: 480px;
+  background: #E8EEF3;
+}
+.map-frame.tall { height: 560px; }
+.map-frame.short { height: 360px; }
+#map, #mapMini, #mapAdmin, #mapRec { width: 100%; height: 100%; }
+
+.leaflet-container { font-family: var(--font-sans); font-size: 12px; background: #E8EEF3; }
+.leaflet-popup-content-wrapper {
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--color-border);
+}
+.leaflet-popup-content { margin: 14px 16px; }
+.leaflet-popup-content .pop-title {
+  font-weight: 700;
+  color: var(--color-navy-700);
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+.leaflet-popup-content .pop-row {
+  font-size: 12px;
+  color: var(--color-text-2);
+  margin: 2px 0;
+}
+.leaflet-popup-content .pop-badge { margin-top: 6px; }
+.leaflet-bar a {
+  border-radius: 6px !important;
+  color: var(--color-brand-300) !important;
+  border-color: var(--color-border) !important;
+}
+
+/* Marker kustom - Horizon brand */
+.marker-pin {
+  width: 30px; height: 30px;
+  border-radius: 50% 50% 50% 0;
+  background: var(--color-brand-300);
+  transform: rotate(-45deg);
+  border: 2.5px solid #fff;
+  box-shadow: 0 4px 10px rgba(27, 37, 89, 0.30);
+  display: flex; align-items: center; justify-content: center;
+}
+.marker-pin span { transform: rotate(45deg); color: #fff; font-size: 11px; font-weight: 800; }
+.marker-pin.bsu { background: var(--color-brand-300); }
+.marker-pin.bsi { background: var(--color-success-500); }
+.marker-pin.tps3r { background: var(--color-warning-500); }
+.marker-pin.user {
+  background: var(--color-navy-700);
+  border-radius: 50%;
+  width: 18px; height: 18px;
+  border: 4px solid #fff;
+  box-shadow: 0 0 0 3px rgba(66, 42, 251, 0.30), 0 4px 10px rgba(27, 37, 89, 0.3);
+}
+
+/* Deteksi gambar */
+.detect-canvas {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  background:
+    linear-gradient(45deg, var(--color-gray-50) 25%, transparent 25%),
+    linear-gradient(-45deg, var(--color-gray-50) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, var(--color-gray-50) 75%),
+    linear-gradient(-45deg, transparent 75%, var(--color-gray-50) 75%);
+  background-size: 18px 18px;
+  background-position: 0 0, 0 9px, 9px -9px, -9px 0px;
+  background-color: #FAFCFE;
+  aspect-ratio: 4/3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.bbox {
+  position: absolute;
+  border: 2.5px solid;
+  border-radius: 6px;
+  font-size: 11px;
+  color: #fff;
+  font-weight: 700;
+}
+.bbox-label {
+  position: absolute;
+  top: -22px;
+  left: -2px;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 10.5px;
+  white-space: nowrap;
+  color: #fff;
+  font-weight: 700;
+}
+
+/* Progress bar */
+.progress {
+  height: 8px;
+  background: var(--color-gray-200);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-brand-300), var(--color-brand-200));
+  border-radius: 4px;
+  transition: width 0.3s;
+}
+.progress-bar.eco  { background: linear-gradient(90deg, var(--color-success-600), var(--color-success-500)); }
+.progress-bar.warn  { background: linear-gradient(90deg, #FBBF24, var(--color-warning-500)); }
+.progress-bar.info  { background: linear-gradient(90deg, #38BDF8, var(--color-info-500)); }
+.progress-bar.danger{ background: linear-gradient(90deg, #F87171, var(--color-danger-500)); }
+
+/* Dropdown */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+.dropdown-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  min-width: 220px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  padding: 8px;
+  z-index: 100;
+  display: none;
+}
+.dropdown.open .dropdown-menu { display: block; }
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  color: var(--color-navy-700);
+  cursor: pointer;
+  font-weight: 500;
+}
+.dropdown-item:hover { background: var(--color-gray-50); }
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 4px;
+  border-bottom: 2px solid var(--color-border);
+  margin-bottom: 20px;
+}
+.tab {
+  padding: 12px 18px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  cursor: pointer;
+  transition: color 0.18s;
+}
+.tab:hover { color: var(--color-navy-700); }
+.tab.active {
+  color: var(--color-brand-300);
+  border-color: var(--color-brand-300);
+}
+
+/* Footer */
+.foot-note {
+  margin-top: 36px;
+  padding: 16px 0;
+  border-top: 1px solid var(--color-border-soft);
+  font-size: 11.5px;
+  color: var(--color-text-soft);
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Hero gradient ala Horizon UI */
+.hero-mini {
+  background: linear-gradient(135deg, var(--color-brand-300) 0%, var(--color-brand-400) 50%, var(--color-navy-700) 100%);
+  border-radius: var(--radius-2xl);
+  padding: 24px 28px;
+  color: #FFFFFF;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+.hero-mini::after {
+  content: '';
+  position: absolute;
+  top: -50px; right: -40px;
+  width: 220px; height: 220px;
+  border-radius: 50%;
+  background: rgba(117, 81, 255, 0.22);
+}
+.hero-mini::before {
+  content: '';
+  position: absolute;
+  bottom: -70px; right: 90px;
+  width: 140px; height: 140px;
+  border-radius: 50%;
+  background: rgba(57, 101, 255, 0.18);
+}
+.hero-mini > * { position: relative; z-index: 1; }
+.hero-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+.hero-sub {
+  font-size: 13.5px;
+  color: #D1D5F5;
+  margin-top: 6px;
+  max-width: 540px;
+  line-height: 1.6;
+}
+
+/* Mobile sidebar toggle */
+.menu-toggle {
+  display: none;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  width: 40px; height: 40px;
+  align-items: center; justify-content: center;
+  color: var(--color-brand-300);
+}
+
+.backdrop {
+  display: none;
+  position: fixed; inset: 0;
+  background: rgba(27, 37, 89, 0.5);
+  z-index: 60;
+}
+.backdrop.show { display: block; }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .grid-2-1, .grid-1-2 { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 860px) {
+  .app-shell { grid-template-columns: 1fr; }
+  .sidebar {
+    position: fixed;
+    left: 0; top: 0; bottom: 0;
+    z-index: 70;
+    width: 280px;
+    transform: translateX(-100%);
+    transition: transform 0.25s;
+  }
+  .sidebar.show { transform: translateX(0); }
+  .menu-toggle { display: inline-flex; }
+  .topbar { padding: 0 16px; gap: 10px; }
+  .content { padding: 20px; }
+  .topbar-search { display: none; }
+}
+
+@media (max-width: 640px) {
+  .grid-4, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  .stat-grid { grid-template-columns: 1fr; }
+  .page-title { font-size: 22px; }
+  .content { padding: 16px; }
+}
+
+/* Spinner */
+@keyframes spin { to { transform: rotate(360deg); } }
+.spin {
+  width: 44px; height: 44px;
+  border: 3px solid var(--color-brand-100);
+  border-top-color: var(--color-brand-300);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@media print {
+  .sidebar, .topbar, .menu-toggle { display: none; }
+  .app-shell { grid-template-columns: 1fr; }
+}

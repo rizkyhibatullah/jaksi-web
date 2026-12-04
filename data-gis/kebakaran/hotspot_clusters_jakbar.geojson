@@ -1,0 +1,5405 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.70853402181892,
+          -6.130504528250168
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-001",
+        "periode_data": 202503,
+        "bulan": 1,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "PEGADUNGAN",
+        "alamat": "JL. PERMATA TAMAN PALEM BLOK A7 NO. 27 RT.08 RW. 03",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 393.2,
+        "id_hidran_terdekat": "HDR-JB-090",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7309141281526,
+          -6.200532543746928
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-002",
+        "periode_data": 202503,
+        "bulan": 1,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "MERUYA UTARA",
+        "alamat": "JL. H. LEBAR RT.001 RW.010",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 2279.1,
+        "id_hidran_terdekat": "HDR-JB-026",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.81649648990818,
+          -6.142026700246969
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-003",
+        "periode_data": 202503,
+        "bulan": 1,
+        "kecamatan": "TAMAN SARI",
+        "kelurahan": "MANGGA BESAR",
+        "alamat": "JL. PINANGSIA RAYA NO.1, RT.1 RW.6",
+        "penyebab_bencana": "-",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 67.9,
+        "id_hidran_terdekat": "HDR-JB-133",
+        "status_jangkauan_hidran": "Zona Aman (<=100m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.71641148464904,
+          -6.154596162307336
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-004",
+        "periode_data": 202503,
+        "bulan": 1,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "DURI KOSAMBI",
+        "alamat": "JL. RAYA KRESEK, RT.04/RW.014",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 760.2,
+        "id_hidran_terdekat": "HDR-JB-072",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7765080853024,
+          -6.152252846452936
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-005",
+        "periode_data": 202503,
+        "bulan": 1,
+        "kecamatan": "GROGOL PETAMBURAN",
+        "kelurahan": "WIJAYA KUSUMA",
+        "alamat": "JL BIDARA NO.59 RT 05 / 02",
+        "penyebab_bencana": "BARA BEKAS BAKAR IKAN MENGENAI ALAS DAK KAYU",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 1151.5,
+        "id_hidran_terdekat": "HDR-JB-114",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.793680260058,
+          -6.191795328647843
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-006",
+        "periode_data": 202503,
+        "bulan": 1,
+        "kecamatan": "PALMERAH",
+        "kelurahan": "KEMANGGISAN",
+        "alamat": "JL. HAJI SAILI BLOK F NO.46 RT 005 RW 005",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 377.7,
+        "id_hidran_terdekat": "HDR-JB-019",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.72398470710765,
+          -6.199599274893039
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-007",
+        "periode_data": 202503,
+        "bulan": 1,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "MERUYA SELATAN",
+        "alamat": "JL. H. BERIT RT 001 RW 004",
+        "penyebab_bencana": "KOREK API",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 2586.6,
+        "id_hidran_terdekat": "HDR-JB-109",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.79476765142422,
+          -6.149557165636981
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-008",
+        "periode_data": 202503,
+        "bulan": 1,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "JEMBATAN BESI",
+        "alamat": "JL. JEMBATAN BESI 2, RT.07 RW.01",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 220.5,
+        "id_hidran_terdekat": "HDR-JB-001",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.70709983552524,
+          -6.101026284944928
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-009",
+        "periode_data": 202503,
+        "bulan": 1,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "KAMAL",
+        "alamat": "JLN. KEBON KELAPA, RT 005 / RW. 02",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 3352.0,
+        "id_hidran_terdekat": "HDR-JB-085",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.76292379401096,
+          -6.183936001173104
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-010",
+        "periode_data": 202503,
+        "bulan": 1,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "KEDOYA SELATAN",
+        "alamat": "JL. AZALEA VII BLOK A RT 004 RW 004",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 744.4,
+        "id_hidran_terdekat": "HDR-JB-140",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.70532199946702,
+          -6.164224663059314
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-011",
+        "periode_data": 202503,
+        "bulan": 1,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "SEMANAN",
+        "alamat": "JL. SEMANAN RAYA RT.03 RW.06 TITIK KENAL SMK SATRIA",
+        "penyebab_bencana": "PERCIKAN LAS LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 1208.9,
+        "id_hidran_terdekat": "HDR-JB-072",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.75701065010593,
+          -6.203006805940037
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-012",
+        "periode_data": 202503,
+        "bulan": 1,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "SRENGSENG",
+        "alamat": "JL. SRENGSENG RAYA RT.06 RW.06 TITIK KENAL SMK SATRIA.",
+        "penyebab_bencana": "GAS",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 1389.3,
+        "id_hidran_terdekat": "HDR-JB-139",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80808631350874,
+          -6.140850268574335
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-013",
+        "periode_data": 202503,
+        "bulan": 1,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "TAMBORA",
+        "alamat": "JL. PERNIAGAAN RT. 009/RW. 01",
+        "penyebab_bencana": "GAS",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 237.7,
+        "id_hidran_terdekat": "HDR-JB-006",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.70879542577164,
+          -6.141076119021819
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-014",
+        "periode_data": 202503,
+        "bulan": 1,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "PEGADUNGAN",
+        "alamat": "JLN, KEBAHAGIAAN TABACHI RT.07/ RW.11.",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 167.0,
+        "id_hidran_terdekat": "HDR-JB-084",
+        "status_jangkauan_hidran": "Batas Darurat (100-200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.75333632441638,
+          -6.16272959060253
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-015",
+        "periode_data": 202503,
+        "bulan": 1,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "KEMBANGAN UTARA",
+        "alamat": "JL. KAMPUNG SALO RT.004 RW.004",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 282.1,
+        "id_hidran_terdekat": "HDR-JB-017",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.69331662384364,
+          -6.154901936940878
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-016",
+        "periode_data": 202503,
+        "bulan": 1,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "KALIDERES",
+        "alamat": "JL. DAAN MOGOT RAYA KM 18 KEL. KALIDERES, KEC. KALIDERES",
+        "penyebab_bencana": "GAS",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 2022.6,
+        "id_hidran_terdekat": "HDR-JB-089",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.72211836207596,
+          -6.13096903588825
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-017",
+        "periode_data": 202503,
+        "bulan": 1,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "CENGKARENG BARAT",
+        "alamat": "JL. PULO HARAPAN INDAH RT.07 RW.10",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 871.5,
+        "id_hidran_terdekat": "HDR-JB-113",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.78470792653214,
+          -6.148641574473638
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-018",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "GROGOL PETAMBURAN",
+        "kelurahan": "JELAMBAR BARU",
+        "alamat": "JL. JELAMBAR SELATAN, RT.002/RW.003",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 1315.3,
+        "id_hidran_terdekat": "HDR-JB-001",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.79987411280445,
+          -6.181434582048891
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-019",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "PALMERAH",
+        "kelurahan": "KOTA BAMBU UTARA",
+        "alamat": "JL. KATALIA I NO.33, RT.5 RW.8",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 267.3,
+        "id_hidran_terdekat": "HDR-JB-067",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.70825865317371,
+          -6.113187513600455
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-020",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "KAMAL",
+        "alamat": "JL. PREPEDAN RAYA RT 04 RW 07",
+        "penyebab_bencana": "DIDUGA ORANG DENGAN GANGGUAN JIWA YANG SEDANG MEMBAKAR PUING",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 2033.6,
+        "id_hidran_terdekat": "HDR-JB-085",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.74243704428788,
+          -6.16616937495006
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-021",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "RAWA BUAYA",
+        "alamat": "JL. BOJONG KAVLING RT 016 RW 004",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 819.8,
+        "id_hidran_terdekat": "HDR-JB-015",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.72885519617492,
+          -6.1359895725409785
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-022",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "CENGKARENG BARAT",
+        "alamat": "JL. TAMAN PALEM LESTARI NO.21, RT.07 / RW.08",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 328.7,
+        "id_hidran_terdekat": "HDR-JB-113",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.73158105107728,
+          -6.208183759722201
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-023",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "MERUYA SELATAN",
+        "alamat": "JL. MENARA ANTV RT 05/02",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 2733.1,
+        "id_hidran_terdekat": "HDR-JB-026",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7688183498902,
+          -6.1601946764034645
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-024",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "KEDOYA UTARA",
+        "alamat": "JL. DAAN MOGOT GG. MALVINAS RT 001 RW 002",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 1375.1,
+        "id_hidran_terdekat": "HDR-JB-114",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.81502282019405,
+          -6.14328474870959
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-025",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "TAMAN SARI",
+        "kelurahan": "GLODOK",
+        "alamat": "HOTEL 101 URBAN JL. PASAR GLODOK SELATAN RT 001/01",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 132.5,
+        "id_hidran_terdekat": "HDR-JB-132",
+        "status_jangkauan_hidran": "Batas Darurat (100-200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80399234745296,
+          -6.149234448810638
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-026",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "KRENDANG",
+        "alamat": "JLN. KRENDANG TENGAH, RT 004/03",
+        "penyebab_bencana": "GAS",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 308.6,
+        "id_hidran_terdekat": "HDR-JB-077",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7897333487219,
+          -6.185527462866728
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-027",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "PALMERAH",
+        "kelurahan": "KEMANGGISAN",
+        "alamat": "JL. KOMPLEK HANKAM RT 003 RW 002",
+        "penyebab_bencana": "OBAT NYAMUK BAKAR",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 295.6,
+        "id_hidran_terdekat": "HDR-JB-096",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.78732820485573,
+          -6.160760533499208
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-028",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "GROGOL PETAMBURAN",
+        "kelurahan": "JELAMBAR",
+        "alamat": "JL. LATUMENTEN III, RT 06 RW 05",
+        "penyebab_bencana": "LEDAKAN DISPENSER PEMANAS AIR",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 684.0,
+        "id_hidran_terdekat": "HDR-JB-114",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.76594727805973,
+          -6.158336152201509
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-029",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "KEDAUNG KALI ANGKE",
+        "alamat": "JL. DAAN MOGOT, RT. 04 RW. 05",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 1721.2,
+        "id_hidran_terdekat": "HDR-JB-114",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.70152020810268,
+          -6.121031330491825
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-030",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "PEGADUNGAN",
+        "alamat": "JLN. GOLDEN PALM BLOK.F NO.76 CITRA 5, RT. 03 RW. 03 KEL. PEGADUNGAN KEC. KALIDERES",
+        "penyebab_bencana": "GAS",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 1145.8,
+        "id_hidran_terdekat": "HDR-JB-080",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.74388608525888,
+          -6.150863447184437
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-031",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "KAPUK",
+        "alamat": "JL. PEDONGKELAN DALAM RT 19 RW 16",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 2,
+        "status_klaster": "Klaster Hotspot 3",
+        "jarak_hidran_terdekat_m": 872.8,
+        "id_hidran_terdekat": "HDR-JB-117",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.73105120486572,
+          -6.19602047891558
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-032",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "MERUYA UTARA",
+        "alamat": "GG. H. JIMUN 002/RW. 001",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 2073.4,
+        "id_hidran_terdekat": "HDR-JB-026",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.74606059292448,
+          -6.141264216824034
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-033",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "KAPUK",
+        "alamat": "JL. PASAR TIMBUL, RT.019 RW.016 KEL. KAPUK, KEC. CENGKARENG",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 2,
+        "status_klaster": "Klaster Hotspot 3",
+        "jarak_hidran_terdekat_m": 1033.6,
+        "id_hidran_terdekat": "HDR-JB-126",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.75116827980456,
+          -6.170314888746611
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-034",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "KEDOYA UTARA",
+        "alamat": "JLN. KOMP. GREEN GARDEN Y 1 NO 11 RT004/RW03",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 654.1,
+        "id_hidran_terdekat": "HDR-JB-015",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80456850099256,
+          -6.160343867711123
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-035",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "DURI SELATAN",
+        "alamat": "JL. DURI SELATAN V GG HAJI AMIR RT 011 RW 003",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 45.3,
+        "id_hidran_terdekat": "HDR-JB-032",
+        "status_jangkauan_hidran": "Zona Aman (<=100m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.82169153698412,
+          -6.146079817544499
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-036",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "TAMAN SARI",
+        "kelurahan": "TANGKI",
+        "alamat": "JLN. BADILA II RT 001/05",
+        "penyebab_bencana": "GAS",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 596.9,
+        "id_hidran_terdekat": "HDR-JB-093",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7263045439884,
+          -6.197740691765877
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-037",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "MERUYA UTARA",
+        "alamat": "JL. PENYELESAIAN TOMANG 3 NO.15 RT 002 RW 004",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 2404.1,
+        "id_hidran_terdekat": "HDR-JB-109",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.79105572195166,
+          -6.190358627032044
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-038",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "PALMERAH",
+        "kelurahan": "KEMANGGISAN",
+        "alamat": "JL. KEMANGGISAN ILIR RAYA NO 3 RT 18 RW 01 KEL. KEMANGGISAN KEC. PALMERAH",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 201.7,
+        "id_hidran_terdekat": "HDR-JB-021",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.72298640208854,
+          -6.165358832744902
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-039",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "DURI KOSAMBI",
+        "alamat": "TAMAN SEMANAN INDAH NO.19 BLOK M, RT005/RW11",
+        "penyebab_bencana": "PEMBAKARAN DUPA",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 688.8,
+        "id_hidran_terdekat": "HDR-JB-071",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.73165213555316,
+          -6.145606679800159
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-040",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "CENGKARENG TIMUR",
+        "alamat": "JL. FAJAR BARU UTARA, RT 13 / RW 07",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 2,
+        "status_klaster": "Klaster Hotspot 3",
+        "jarak_hidran_terdekat_m": 718.2,
+        "id_hidran_terdekat": "HDR-JB-115",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.74383770485612,
+          -6.161718155368657
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-041",
+        "periode_data": 202503,
+        "bulan": 2,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "RAWA BUAYA",
+        "alamat": "JL. KLINGKIT 1 RT 002 RW 012",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 2,
+        "status_klaster": "Klaster Hotspot 3",
+        "jarak_hidran_terdekat_m": 722.7,
+        "id_hidran_terdekat": "HDR-JB-015",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7320125355349,
+          -6.136872523751326
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-042",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "CENGKARENG TIMUR",
+        "alamat": "JL. TAMAN PALEM MUTIARA BLOK A17 NO 2 (GOFFEE DOUGHNUTS & COFFEE)",
+        "penyebab_bencana": "KOMPOR",
+        "cluster_id": 2,
+        "status_klaster": "Klaster Hotspot 3",
+        "jarak_hidran_terdekat_m": 279.4,
+        "id_hidran_terdekat": "HDR-JB-115",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.76509002815196,
+          -6.197795924341343
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-043",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "KEBON JERUK",
+        "alamat": "JLN. DOKTER KASIH, RT 001 RW 001",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 754.8,
+        "id_hidran_terdekat": "HDR-JB-139",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.71752909058496,
+          -6.11064914423884
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-044",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "TEGAL ALUR",
+        "alamat": "JL. KAYU BESAR PERGUDANGAN MIAMI BLOK M RT.07/008",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 2432.6,
+        "id_hidran_terdekat": "HDR-JB-124",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.79604097416797,
+          -6.152516170577714
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-045",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "JEMBATAN BESI",
+        "alamat": "JL. PROF. DR. LATUMETEN NO.33, RT.001/RW.005",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 270.1,
+        "id_hidran_terdekat": "HDR-JB-003",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.71056201819242,
+          -6.164647523821404
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-046",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "SEMANAN",
+        "alamat": "JL. KP. BULAK RT 010 RW 001",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 674.3,
+        "id_hidran_terdekat": "HDR-JB-073",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7674086829965,
+          -6.176886728323243
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-047",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "KEDOYA UTARA",
+        "alamat": "JL. BAHAGIA 4 RT 016 W 08 KELURAHAN KEDOYA UTARA KECAMATAN KEBON JERUK JAKARTA BARAT",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 38.6,
+        "id_hidran_terdekat": "HDR-JB-094",
+        "status_jangkauan_hidran": "Zona Aman (<=100m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7879968895183,
+          -6.180031246033709
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-048",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "GROGOL PETAMBURAN",
+        "kelurahan": "TANJUNG DUREN SELATAN",
+        "alamat": "JL. TANJUNG DUREN TIMUR, NO. 16, RT. 001/RW. 001",
+        "penyebab_bencana": "GAS",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 102.7,
+        "id_hidran_terdekat": "HDR-JB-097",
+        "status_jangkauan_hidran": "Batas Darurat (100-200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.77501998211648,
+          -6.173234655238881
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-049",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "DURI KEPA",
+        "alamat": "JL. MANGGA 24 RT 09/04",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 900.3,
+        "id_hidran_terdekat": "HDR-JB-094",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.79504291199724,
+          -6.16138457521451
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-050",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "GROGOL PETAMBURAN",
+        "kelurahan": "GROGOL",
+        "alamat": "JL. MUWARDI RAYA, RT. 006 / RW. 004, JL. MAKAIWE 1, RT.012/RW.08",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 615.0,
+        "id_hidran_terdekat": "HDR-JB-123",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.79084785774164,
+          -6.188475056759234
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-051",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "PALMERAH",
+        "kelurahan": "KEMANGGISAN",
+        "alamat": "JL. KEMANGGISAN ILIR RAYA RT.16 RW.08",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 197.4,
+        "id_hidran_terdekat": "HDR-JB-021",
+        "status_jangkauan_hidran": "Batas Darurat (100-200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.77267363094292,
+          -6.201431194935744
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-052",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "KELAPA DUA",
+        "alamat": "JL. SASAK 1, 62 C, RT. 03/RW. 02",
+        "penyebab_bencana": "PETASAN",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 379.8,
+        "id_hidran_terdekat": "HDR-JB-139",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8169003048498,
+          -6.138660055067125
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-053",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "TAMAN SARI",
+        "kelurahan": "PINANGSIA",
+        "alamat": "JL. PINANGSIA 10 RT 04 RW 05",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 382.9,
+        "id_hidran_terdekat": "HDR-JB-133",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.76453485884032,
+          -6.207694563148452
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-054",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "KELAPA DUA",
+        "alamat": "JL. H. KELIK NO.RT 04/08, RT.4/RW.8,",
+        "penyebab_bencana": "KOMPOR",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 770.5,
+        "id_hidran_terdekat": "HDR-JB-139",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.78129031018705,
+          -6.187750372234963
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-055",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "KEBON JERUK",
+        "alamat": "JL. BUDI SWADAYA NO. 110, RT. 16/RW. 04",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 299.9,
+        "id_hidran_terdekat": "HDR-JB-141",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.732698013843,
+          -6.211020442746527
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-056",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "JOGLO",
+        "alamat": "JL. JOGLO RAYA NO.61 9, RT.9/RW.3",
+        "penyebab_bencana": "KOREK API",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 2885.7,
+        "id_hidran_terdekat": "HDR-JB-026",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7726323588403,
+          -6.207657835816889
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-057",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "SUKABUMI UTARA",
+        "alamat": "JL. HUD II NO. 48 RT 07/05",
+        "penyebab_bencana": "GAS",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 626.5,
+        "id_hidran_terdekat": "HDR-JB-139",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8079866741774,
+          -6.18787093119314
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-058",
+        "periode_data": 202506,
+        "bulan": 5,
+        "kecamatan": "PALMERAH",
+        "kelurahan": "KOTA BAMBU SELATAN",
+        "alamat": "JL. KS TUBUN I RT. 03/RW. 02",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 519.8,
+        "id_hidran_terdekat": "HDR-JB-065",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.74586240676096,
+          -6.1484567669078265
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-059",
+        "periode_data": 202506,
+        "bulan": 5,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "KAPUK",
+        "alamat": "JL. WARU RAYA RT.013/RW.09",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 2,
+        "status_klaster": "Klaster Hotspot 3",
+        "jarak_hidran_terdekat_m": 1152.8,
+        "id_hidran_terdekat": "HDR-JB-117",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.72447404348502,
+          -6.16369283368869
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-060",
+        "periode_data": 202506,
+        "bulan": 5,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "DURI KOSAMBI",
+        "alamat": "JLN. TAMAN SEMANAN INDAH, D32A, RT.2/RW.7",
+        "penyebab_bencana": "GAS",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 774.0,
+        "id_hidran_terdekat": "HDR-JB-071",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.76512041349342,
+          -6.16784646497663
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-061",
+        "periode_data": 202506,
+        "bulan": 5,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "KEDOYA SELATAN",
+        "alamat": "JL. PANJANG NO.26, RT.015/RW.07",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 1048.1,
+        "id_hidran_terdekat": "HDR-JB-094",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.77450561780157,
+          -6.155484911970995
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-062",
+        "periode_data": 202506,
+        "bulan": 5,
+        "kecamatan": "GROGOL PETAMBURAN",
+        "kelurahan": "WIJAYA KUSUMA",
+        "alamat": "JL. KOMPLEK BNI QQ RT 001 RW 004",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 996.8,
+        "id_hidran_terdekat": "HDR-JB-114",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.77614160487224,
+          -6.21975428486175
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-063",
+        "periode_data": 202506,
+        "bulan": 5,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "SUKABUMI SELATAN",
+        "alamat": "JL. H. SHOLEH LL RT 06 /RW 02",
+        "penyebab_bencana": "KOREK API",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 1600.0,
+        "id_hidran_terdekat": "HDR-JB-076",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.71632347324665,
+          -6.139096554933041
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-064",
+        "periode_data": 202506,
+        "bulan": 5,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "PEGADUNGAN",
+        "alamat": "JL. MADRASAH RT.03/RW.04",
+        "penyebab_bencana": "KEBOCORAN KOMPOR GAS",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 764.3,
+        "id_hidran_terdekat": "HDR-JB-084",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.75763173559528,
+          -6.153171491146235
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-065",
+        "periode_data": 202506,
+        "bulan": 5,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "KEDAUNG KALI ANGKE",
+        "alamat": "JL. GG. H. MUSANIF RT 001 RW 08",
+        "penyebab_bencana": "GAS",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 1397.2,
+        "id_hidran_terdekat": "HDR-JB-017",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.79962125397049,
+          -6.151185093442956
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-066",
+        "periode_data": 202506,
+        "bulan": 5,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "JEMBATAN BESI",
+        "alamat": "JL. JEMBATAN BESI RAYA, RT. 01 RW. 03",
+        "penyebab_bencana": "GAS",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 153.9,
+        "id_hidran_terdekat": "HDR-JB-003",
+        "status_jangkauan_hidran": "Batas Darurat (100-200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.81065019161431,
+          -6.1730014202162655
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-067",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "PALMERAH",
+        "kelurahan": "JATIPULO",
+        "alamat": "JL. TOMANG PULO II NO 2, RT. 18 RW. 06",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 917.3,
+        "id_hidran_terdekat": "HDR-JB-068",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.78457657417212,
+          -6.16769832910229
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-068",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "GROGOL PETAMBURAN",
+        "kelurahan": "TANJUNG DUREN UTARA",
+        "alamat": "JL. TAMAN DAAN MOGOT RAYA, RT. 02/RW. 01",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 766.0,
+        "id_hidran_terdekat": "HDR-JB-122",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.72412514985434,
+          -6.15960838047033
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-069",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "DURI KOSAMBI",
+        "alamat": "TERMINAL BUS TRANSJAKARTA; JL. KH. ABDUL WAHAB RT 006 RW 006",
+        "penyebab_bencana": "PERCIKAN API (PROSES PEMOTONGAN MINIBUS TERKENA MATERIAL YANG MUDAH TERBAKAR DAN TERJADI PERAMBATAN KE UNIT BUS LAINNYA).",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 771.6,
+        "id_hidran_terdekat": "HDR-JB-071",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.75241631094096,
+          -6.200011834667992
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-070",
+        "periode_data": 202506,
+        "bulan": 5,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "SRENGSENG",
+        "alamat": "JL.MERUYA ILIR RT. 01/RW. 01",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 1059.7,
+        "id_hidran_terdekat": "HDR-JB-024",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.76686283555786,
+          -6.21913413164076
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-071",
+        "periode_data": 202506,
+        "bulan": 5,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "SUKABUMI SELATAN",
+        "alamat": "JL. PAHLAWAN II 33-65, RT.1/RW.5",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 589.4,
+        "id_hidran_terdekat": "HDR-JB-076",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7328895143542,
+          -6.202195172327883
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-072",
+        "periode_data": 202506,
+        "bulan": 5,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "MERUYA SELATAN",
+        "alamat": "KAVLING DKI GG. MUSHOLLA NURUL IMAN",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 2191.0,
+        "id_hidran_terdekat": "HDR-JB-026",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.74874375496488,
+          -6.198284061875406
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-073",
+        "periode_data": 202506,
+        "bulan": 5,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "SRENGSENG",
+        "alamat": "JL. TAMAN KEBON JERUK INTERCON RT 007 RW 002",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 833.3,
+        "id_hidran_terdekat": "HDR-JB-026",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8093553134933,
+          -6.152308159735703
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-074",
+        "periode_data": 202506,
+        "bulan": 5,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "TANAH SEREAL",
+        "alamat": "JLN. TANAH SEREAL XVIII NO 17A RT 01/RW 09",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 322.7,
+        "id_hidran_terdekat": "HDR-JB-050",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.74507820078696,
+          -6.141817191316402
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-075",
+        "periode_data": 202506,
+        "bulan": 5,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "KAPUK",
+        "alamat": "JL. PASAR TIMBUL RT 003 RW 016, KEL. KAPUK, CENGKARENG",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 2,
+        "status_klaster": "Klaster Hotspot 3",
+        "jarak_hidran_terdekat_m": 975.6,
+        "id_hidran_terdekat": "HDR-JB-126",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7242690993262,
+          -6.126364405330232
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-076",
+        "periode_data": 202506,
+        "bulan": 5,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "CENGKARENG BARAT",
+        "alamat": "JL. JAYA 10 B RT.001 RW.009",
+        "penyebab_bencana": "OBAT NYAMUK BAKAR",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 755.1,
+        "id_hidran_terdekat": "HDR-JB-124",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.82398939145224,
+          -6.143986831364525
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-077",
+        "periode_data": 202506,
+        "bulan": 5,
+        "kecamatan": "TAMAN SARI",
+        "kelurahan": "TANGKI",
+        "alamat": "JL. IBRAHIM DALAM, RT.13/RW.6",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 664.9,
+        "id_hidran_terdekat": "HDR-JB-093",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.73804738602428,
+          -6.209468088351525
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-078",
+        "periode_data": 202506,
+        "bulan": 5,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "MERUYA SELATAN",
+        "alamat": "JL. MERUYA SELATAN RT 001 RW 001",
+        "penyebab_bencana": "PUNTUNG ROKOK",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 2406.6,
+        "id_hidran_terdekat": "HDR-JB-026",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.76406742833412,
+          -6.16655206107398
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-079",
+        "periode_data": 202506,
+        "bulan": 4,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "RAWA BUAYA",
+        "alamat": "JL. BOJONG KAVLING RT 16 RW 04",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 1220.8,
+        "id_hidran_terdekat": "HDR-JB-094",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.76928373157288,
+          -6.172216566206792
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-080",
+        "periode_data": 202506,
+        "bulan": 4,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "DURI KEPA",
+        "alamat": "JL. TAMAN RATU ANGGREK RT 01 RW 013",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 547.4,
+        "id_hidran_terdekat": "HDR-JB-094",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.72625827093194,
+          -6.161705153513783
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-081",
+        "periode_data": 202506,
+        "bulan": 4,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "DURI KOSAMBI",
+        "alamat": "JL. RAYA DURI KOSAMBI NO.7, RT.13 RW.7",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 780.4,
+        "id_hidran_terdekat": "HDR-JB-095",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80547342093,
+          -6.1517076420844825
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-082",
+        "periode_data": 202506,
+        "bulan": 4,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "DURI UTARA",
+        "alamat": "JL. DURI UTARA III NO.35 RT.12/RW.01",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 80.4,
+        "id_hidran_terdekat": "HDR-JB-077",
+        "status_jangkauan_hidran": "Zona Aman (<=100m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.82231257092924,
+          -6.148532301414522
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-083",
+        "periode_data": 202506,
+        "bulan": 4,
+        "kecamatan": "TAMAN SARI",
+        "kelurahan": "TANGKI",
+        "alamat": "JL. MANGGA BESAR VII NO.63K, RT. 01 / RW.02",
+        "penyebab_bencana": "GAS",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 392.0,
+        "id_hidran_terdekat": "HDR-JB-093",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7330571655429,
+          -6.156396598607016
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-084",
+        "periode_data": 202506,
+        "bulan": 4,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "RAWA BUAYA",
+        "alamat": "JL. DHARMA WANITA IV RT 012 RW 002",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 381.8,
+        "id_hidran_terdekat": "HDR-JB-118",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.75107079494842,
+          -6.179295785480721
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-085",
+        "periode_data": 202506,
+        "bulan": 4,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "KEDOYA SELATAN",
+        "alamat": "JLN. GREEN GARDEN BLOK A10 RT.6 RW.3",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 1260.2,
+        "id_hidran_terdekat": "HDR-JB-024",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7475295482765,
+          -6.14940838199459
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-086",
+        "periode_data": 202506,
+        "bulan": 4,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "KAPUK",
+        "alamat": "JL. DAHLIA, RT. 009 RW. 009",
+        "penyebab_bencana": "GAS",
+        "cluster_id": 2,
+        "status_klaster": "Klaster Hotspot 3",
+        "jarak_hidran_terdekat_m": 1299.2,
+        "id_hidran_terdekat": "HDR-JB-117",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.70242504040404,
+          -6.138930022084224
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-087",
+        "periode_data": 202506,
+        "bulan": 4,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "PEGADUNGAN",
+        "alamat": "JL. PETA UTARA KAMPUNG WADAS, RT. 007 RW. 011",
+        "penyebab_bencana": "PEMBAKARAN SAMPAH",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 604.7,
+        "id_hidran_terdekat": "HDR-JB-089",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.824080620928,
+          -6.145703273901067
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-088",
+        "periode_data": 202506,
+        "bulan": 4,
+        "kecamatan": "TAMAN SARI",
+        "kelurahan": "TANGKI",
+        "alamat": "JL. MANGGA BESAR IX RT 011 RW 001",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 480.6,
+        "id_hidran_terdekat": "HDR-JB-093",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.82422624951566,
+          -6.157946479721072
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-089",
+        "periode_data": 202506,
+        "bulan": 4,
+        "kecamatan": "TAMAN SARI",
+        "kelurahan": "TAMAN SARI",
+        "alamat": "JL. MANGGA BESAR 4 SELATAN RT 010 RW 007",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 926.5,
+        "id_hidran_terdekat": "HDR-JB-093",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.78273457116488,
+          -6.190988742230739
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-090",
+        "periode_data": 202506,
+        "bulan": 4,
+        "kecamatan": "PALMERAH",
+        "kelurahan": "KEMANGGISAN",
+        "alamat": "JL.BAKTI DALAM 4 NO. 1 RT 04 RW 09",
+        "penyebab_bencana": "GAS",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 672.1,
+        "id_hidran_terdekat": "HDR-JB-141",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8260570016208,
+          -6.147902605424727
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-091",
+        "periode_data": 202506,
+        "bulan": 4,
+        "kecamatan": "TAMAN SARI",
+        "kelurahan": "TAMAN SARI",
+        "alamat": "JL. RAYA MANGGA BESAR, RT.15 RW. 01",
+        "penyebab_bencana": "PUTUNG ROKOK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 208.8,
+        "id_hidran_terdekat": "HDR-JB-093",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8140817446802,
+          -6.130264448062041
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-092",
+        "periode_data": 202506,
+        "bulan": 4,
+        "kecamatan": "TAMAN SARI",
+        "kelurahan": "PINANGSIA",
+        "alamat": "JL. KUNIR NO.18, RT 002/07",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 1215.4,
+        "id_hidran_terdekat": "HDR-JB-006",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.72900979903412,
+          -6.142591287224663
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-093",
+        "periode_data": 202506,
+        "bulan": 4,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "CENGKARENG BARAT",
+        "alamat": "JL. RING ROAD, RT.9 RW.7",
+        "penyebab_bencana": "GAS",
+        "cluster_id": 2,
+        "status_klaster": "Klaster Hotspot 3",
+        "jarak_hidran_terdekat_m": 423.1,
+        "id_hidran_terdekat": "HDR-JB-125",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.74255060964036,
+          -6.196612366174139
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-094",
+        "periode_data": 202506,
+        "bulan": 4,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "MERUYA SELATAN",
+        "alamat": "JL. H. MANDOR JUHRI, GG. H. BADOL , RT.3 RW.2",
+        "penyebab_bencana": "GAS",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 967.2,
+        "id_hidran_terdekat": "HDR-JB-026",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80724872020645,
+          -6.15140366204537
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-095",
+        "periode_data": 202506,
+        "bulan": 4,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "KRENDANG",
+        "alamat": "JL. KRENDANG 1 RT. 07 RW. 02",
+        "penyebab_bencana": "GAS",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 142.7,
+        "id_hidran_terdekat": "HDR-JB-077",
+        "status_jangkauan_hidran": "Batas Darurat (100-200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.70489109318244,
+          -6.11521376727269
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-096",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "KAMAL",
+        "alamat": "JL. PREPEDAN DALAM RT 009 RW 009",
+        "penyebab_bencana": "GAS",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 1761.1,
+        "id_hidran_terdekat": "HDR-JB-085",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.74544856676452,
+          -6.140663672263297
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-097",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "KAPUK",
+        "alamat": "JL. PASAR TIMBUL, RT.019/RW.016",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 2,
+        "status_klaster": "Klaster Hotspot 3",
+        "jarak_hidran_terdekat_m": 942.1,
+        "id_hidran_terdekat": "HDR-JB-126",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.69463512594652,
+          -6.150041142176884
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-098",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "KALIDERES",
+        "alamat": "PERUMAHAN CITRA GARDEN 1. JALAN ALAM TIMUR BLOK D 4 NO. 6 RT 008 RW 016",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 1463.6,
+        "id_hidran_terdekat": "HDR-JB-089",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7084411667748,
+          -6.177799911060853
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-099",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "DURI KOSAMBI",
+        "alamat": "JLN. OMPLEK KRESEK INDAH, JL. MELATI BLK. J, RT.05 / RW.12",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 342.4,
+        "id_hidran_terdekat": "HDR-JB-099",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.771351530615,
+          -6.198644648161171
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-100",
+        "periode_data": 202503,
+        "bulan": 3,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "KEBON JERUK",
+        "alamat": "JL. H. OPENG, RT.11 RW.2",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 513.4,
+        "id_hidran_terdekat": "HDR-JB-139",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.71654764079834,
+          -6.129236768908898
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-101",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "TEGAL ALUR",
+        "alamat": "JL. TAMAN PALEM BLOK AA RT 003 RW 016",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 1280.8,
+        "id_hidran_terdekat": "HDR-JB-090",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.74177369325407,
+          -6.160900896361561
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-102",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "RAWA BUAYA",
+        "alamat": "JLN. CABE RAWIT RAYA NO 9B RT 5 RW 12",
+        "penyebab_bencana": "SISA BAKARAN SAMPAH YANG KEMBALI MENYALA",
+        "cluster_id": 2,
+        "status_klaster": "Klaster Hotspot 3",
+        "jarak_hidran_terdekat_m": 960.2,
+        "id_hidran_terdekat": "HDR-JB-095",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.72705873558198,
+          -6.207241779119784
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-103",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "MERUYA SELATAN",
+        "alamat": "JL. GANG H. ONAR RT. 002/RW.0",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 3042.6,
+        "id_hidran_terdekat": "HDR-JB-026",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.75768484889612,
+          -6.140425150874523
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-104",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "KAPUK",
+        "alamat": "JL. PETERNAKAN II KEBON SAYUR RT 006 RW 007",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 2,
+        "status_klaster": "Klaster Hotspot 3",
+        "jarak_hidran_terdekat_m": 327.2,
+        "id_hidran_terdekat": "HDR-JB-127",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8033066722015,
+          -6.190868909351302
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-105",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "KEBON JERUK",
+        "alamat": "JL. PANJANG NO 8 RT 010/ RW 011",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 188.3,
+        "id_hidran_terdekat": "HDR-JB-065",
+        "status_jangkauan_hidran": "Batas Darurat (100-200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.73605718156902,
+          -6.1564315160155925
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-106",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "RAWA BUAYA",
+        "alamat": "JL. PULO NANGKA 1, RT.10 RW.02 (SEBELAH APARTEMEN VITTORIA RESIDENCE)",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 2,
+        "status_klaster": "Klaster Hotspot 3",
+        "jarak_hidran_terdekat_m": 486.8,
+        "id_hidran_terdekat": "HDR-JB-117",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7627102222777,
+          -6.140074245622088
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-107",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "KAPUK",
+        "alamat": "JL. PETERNAKAN DALAM NO.3 RT 002 RW 005",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 834.7,
+        "id_hidran_terdekat": "HDR-JB-127",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7379078488094,
+          -6.143603719603993
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-108",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "CENGKARENG TIMUR",
+        "alamat": "JLN. BARU PERUMNAS RT 06/RW 14",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 2,
+        "status_klaster": "Klaster Hotspot 3",
+        "jarak_hidran_terdekat_m": 741.8,
+        "id_hidran_terdekat": "HDR-JB-115",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.74260377667032,
+          -6.192949721871467
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-109",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "KEMBANGAN SELATAN",
+        "alamat": "JL. KEMBANG KEREP RT 3 RW 02",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 752.4,
+        "id_hidran_terdekat": "HDR-JB-026",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.71316340175706,
+          -6.123690815508265
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-110",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "PEGADUNGAN",
+        "alamat": "RUKO AEROPRIME BLOK F5-03, JL. RAYA CITRA NO.8",
+        "penyebab_bencana": "GAS",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 1265.9,
+        "id_hidran_terdekat": "HDR-JB-090",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.76470107885628,
+          -6.159220019556435
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-111",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "KEDOYA UTARA",
+        "alamat": "JL. PESING GARDEN GG. PELDU II B RT.03/08",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 1593.7,
+        "id_hidran_terdekat": "HDR-JB-017",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7510924885418,
+          -6.136005251075828
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-112",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "KAPUK",
+        "alamat": "JL. KAPUK (PASAR DARURAT), RT.05 RW.012",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 2,
+        "status_klaster": "Klaster Hotspot 3",
+        "jarak_hidran_terdekat_m": 552.2,
+        "id_hidran_terdekat": "HDR-JB-127",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8047331741636,
+          -6.136919721933515
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-113",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "PEKOJAN",
+        "alamat": "JL. PEJAGALAN I, RT. 07/RW. 05",
+        "penyebab_bencana": "PERCIKAN API DARI GERINDA",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 111.1,
+        "id_hidran_terdekat": "HDR-JB-012",
+        "status_jangkauan_hidran": "Batas Darurat (100-200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.81330126503852,
+          -6.154011086688709
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-114",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "TAMAN SARI",
+        "kelurahan": "KRUKUT",
+        "alamat": "JL. KEUTAMAAN DALAM, RT. 01 RW 03",
+        "penyebab_bencana": "KORSLETING LISTRIK PADA MESIN DI PABRIK LILIN",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 630.5,
+        "id_hidran_terdekat": "HDR-JB-130",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7303156378171,
+          -6.196538437414023
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-115",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "MERUYA UTARA",
+        "alamat": "JL. GANG H DAUS RT 02/01",
+        "penyebab_bencana": "PEMBAKARAN SAMPAH",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 2167.8,
+        "id_hidran_terdekat": "HDR-JB-026",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.79315174232887,
+          -6.14062491722038
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-116",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "ANGKE",
+        "alamat": "JL.JEMBATAN DUA BARAT RT 006 RW 010",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 823.4,
+        "id_hidran_terdekat": "HDR-JB-011",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.78658814908188,
+          -6.171724578559024
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-117",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "GROGOL PETAMBURAN",
+        "kelurahan": "TANJUNG DUREN UTARA",
+        "alamat": "JL. ALPUKAT V NO.52 RT 004 RW 002",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 322.1,
+        "id_hidran_terdekat": "HDR-JB-134",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.81500790484884,
+          -6.135988048837049
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-118",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "TAMAN SARI",
+        "kelurahan": "PINANGSIA",
+        "alamat": "JL. LADA DALAM NO.1 RT 005 RW 006",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 670.4,
+        "id_hidran_terdekat": "HDR-JB-133",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.71505840953584,
+          -6.138727180243044
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-119",
+        "periode_data": 202506,
+        "bulan": 6,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "PEGADUNGAN",
+        "alamat": "JL. TAMAN SURYA 5 BLOK KK1 , RT.1/RW.19",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 660.9,
+        "id_hidran_terdekat": "HDR-JB-084",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.698318264418,
+          -6.125454913269129
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-120",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "PEGADUNGAN",
+        "alamat": "JL.TANJUNG PURA 1 NO.3, RT 09 RW. 05",
+        "penyebab_bencana": "GAS",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 548.9,
+        "id_hidran_terdekat": "HDR-JB-080",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.75560267890324,
+          -6.189491600513742
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-121",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "MERUYA UTARA",
+        "alamat": "JL. PESANGGRAHAN NO.33, RT. 010/RW. 05",
+        "penyebab_bencana": "KEBOCORAN PADA SELANG GAS",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 550.0,
+        "id_hidran_terdekat": "HDR-JB-024",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.71983737252998,
+          -6.116674810893413
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-122",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "TEGAL ALUR",
+        "alamat": "JLN. KAMAL RAYA RT 006 RW 002",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 1757.2,
+        "id_hidran_terdekat": "HDR-JB-124",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.78786967280382,
+          -6.143230097340734
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-123",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "JEMBATAN LIMA",
+        "alamat": "JLN. PANGERAN TUBAGUS ANGKE NO.93, RT 011/04",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 1146.2,
+        "id_hidran_terdekat": "HDR-JB-001",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.72137220052656,
+          -6.149256335920411
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-124",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "CENGKARENG BARAT",
+        "alamat": "JL. CEMARA RAYA, RT. 09 RW. 02",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 57.2,
+        "id_hidran_terdekat": "HDR-JB-112",
+        "status_jangkauan_hidran": "Zona Aman (<=100m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.72388933034937,
+          -6.12201639677554
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-125",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "MERUYA UTARA",
+        "alamat": "JL. PESANGGRAHAN RT 09 RW. 05",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 1022.9,
+        "id_hidran_terdekat": "HDR-JB-124",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80484031747976,
+          -6.133423988310828
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-126",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "PEKOJAN",
+        "alamat": "JL. GEDONG PANJANG I GANG RIBERIA DALAM II, RT. 08/RW. 010",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 349.1,
+        "id_hidran_terdekat": "HDR-JB-012",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.731654079761,
+          -6.205478416746988
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-127",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "MERUYA UTARA",
+        "alamat": "- JL. PENYELESAIAN TOMANG III JL. KAV. DKI NO.14 BLOK 123, RT.2/RW.2",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 2523.1,
+        "id_hidran_terdekat": "HDR-JB-026",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.78153450244784,
+          -6.2090669314388265
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-128",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "SUKABUMI UTARA",
+        "alamat": "JL. ADAM GG. MASJID NURUL LATHIF RT.3 RW.2",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 1488.4,
+        "id_hidran_terdekat": "HDR-JB-139",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.691659887895,
+          -6.135704031450022
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-129",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "PEGADUNGAN",
+        "alamat": "JLN. PETA BARAT, GG. LANGGAR, NO 18 RT 02 RW 07",
+        "penyebab_bencana": "KOMPOR GAS",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 639.4,
+        "id_hidran_terdekat": "HDR-JB-089",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7255770066736,
+          -6.164142988817469
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-130",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "SEMANAN",
+        "alamat": "JL. SEMANAN RAYA NO.2 RT004 RW00",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 866.3,
+        "id_hidran_terdekat": "HDR-JB-095",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80519966441656,
+          -6.154370860998354
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-131",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "DURI UTARA",
+        "alamat": "JL. DURI UTARA L, RT 005, 011, 012, 013, 014/RW 02",
+        "penyebab_bencana": "GAS",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 221.6,
+        "id_hidran_terdekat": "HDR-JB-023",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.81110469113963,
+          -6.1591348394928
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-132",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "TANAH SEREAL",
+        "alamat": "JLN. TANAH SEREAL IV B, BLOK E NO. 16, RT.005 RW.013",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 741.3,
+        "id_hidran_terdekat": "HDR-JB-032",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80713096459348,
+          -6.139627710844023
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-133",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "PEKOJAN",
+        "alamat": "JLN. PENGUKIRAN IV II RT.4 RW.2",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 86.9,
+        "id_hidran_terdekat": "HDR-JB-006",
+        "status_jangkauan_hidran": "Zona Aman (<=100m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.70489941475736,
+          -6.160621196260375
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-134",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "SEMANAN",
+        "alamat": "JL. KRAMAT RT 006 RW 002",
+        "penyebab_bencana": "API KOREK MENYAMBAR BENSIN",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 1217.7,
+        "id_hidran_terdekat": "HDR-JB-072",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.77390840953608,
+          -6.146216384870881
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-135",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "KAPUK",
+        "alamat": "JL. KAPUK POGLAR, RT. 02 RW. 01",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 1880.8,
+        "id_hidran_terdekat": "HDR-JB-114",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7486216939234,
+          -6.133883925521869
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-136",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "KAPUK",
+        "alamat": "JL. KAPUK RAYA GG PELITA ABADI 1 RT 009 RW 003",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 2,
+        "status_klaster": "Klaster Hotspot 3",
+        "jarak_hidran_terdekat_m": 573.1,
+        "id_hidran_terdekat": "HDR-JB-128",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8084920981449,
+          -6.138343935016437
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-137",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "ROA MALAKA",
+        "alamat": "JL. PASAR. PAGI RAYA NO.112, RT. 01/RW. 04,",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 144.4,
+        "id_hidran_terdekat": "HDR-JB-006",
+        "status_jangkauan_hidran": "Batas Darurat (100-200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.75947952705516,
+          -6.171120669717159
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-138",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "KEDOYA SELATAN",
+        "alamat": "JL. KEDOYA PESING RT.3 RW.3",
+        "penyebab_bencana": "PERCIKAN API LAS",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 1118.3,
+        "id_hidran_terdekat": "HDR-JB-094",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.73099114907384,
+          -6.21799607996867
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-139",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "JOGLO",
+        "alamat": "JL. JOGLO RAYA NO.59 RT 001 RW 002",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 3417.4,
+        "id_hidran_terdekat": "HDR-JB-076",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.69202292512676,
+          -6.136448005723994
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-140",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "PEGADUNGAN",
+        "alamat": "JL. KUMBANG RAYA RT 013 RW 001 NO. 38 A",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 584.1,
+        "id_hidran_terdekat": "HDR-JB-089",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.77394768951936,
+          -6.160013797707019
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-141",
+        "periode_data": 202509,
+        "bulan": 7,
+        "kecamatan": "GROGOL PETAMBURAN",
+        "kelurahan": "WIJAYA KUSUMA",
+        "alamat": "JL. DAAN MOGOT, RT 013 /RW 03",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 817.3,
+        "id_hidran_terdekat": "HDR-JB-114",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.78942608156945,
+          -6.157990879725257
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-142",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "GROGOL PETAMBURAN",
+        "kelurahan": "JELAMBAR",
+        "alamat": "JL. EMPANG BAHAGIA RT 01, RW 06, NO 24 D",
+        "penyebab_bencana": "KEBOCORAN GAS",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 991.1,
+        "id_hidran_terdekat": "HDR-JB-114",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7479529434788,
+          -6.141304770357534
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-143",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "KAPUK",
+        "alamat": "JLN. GOTONG ROYONG NO.14, RT.007/RW.08",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 2,
+        "status_klaster": "Klaster Hotspot 3",
+        "jarak_hidran_terdekat_m": 861.2,
+        "id_hidran_terdekat": "HDR-JB-127",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.74273665727203,
+          -6.192681150028214
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-144",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "MERUYA UTARA",
+        "alamat": "JL. KEMBANG KEREP, GG MIE AYAM, RT. 005 RW.02",
+        "penyebab_bencana": "GAS",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 729.4,
+        "id_hidran_terdekat": "HDR-JB-026",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.69089283604416,
+          -6.138883080010374
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-145",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "KALIDERES",
+        "alamat": "JL. GANG PARIS GEMBOL PAYA RT 10/RW 13",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 730.1,
+        "id_hidran_terdekat": "HDR-JB-089",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7140946080706,
+          -6.120990305161369
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-146",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "TEGAL ALUR",
+        "alamat": "JL. PERMATA RT. 05 RW. 11",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 1559.0,
+        "id_hidran_terdekat": "HDR-JB-085",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.75513932883578,
+          -6.221744164105663
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-147",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "JOGLO",
+        "alamat": "JL. TAMAN ALFA INDAH NO.F4 NO.5, RT 010/05",
+        "penyebab_bencana": "KEBOCORAN GAS LPG",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 901.3,
+        "id_hidran_terdekat": "HDR-JB-076",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.70236223435076,
+          -6.109878377509706
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-148",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "KAMAL",
+        "alamat": "JL PREPEDAN DALAM NO.3 RT 006 RW 009",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 2334.8,
+        "id_hidran_terdekat": "HDR-JB-080",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.77781457416862,
+          -6.155980604720102
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-149",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "GROGOL PETAMBURAN",
+        "kelurahan": "WIJAYA KUSUMA",
+        "alamat": "JL. INDRALOKA II NO.88A, RT. 07 / RW. 06",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 718.6,
+        "id_hidran_terdekat": "HDR-JB-114",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.77212341474996,
+          -6.146267829947128
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-150",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "KAPUK",
+        "alamat": "JL. KAPUK POGLAR RT 003 RW 004, KEL. KAPUK, KEC. CENGKARENG",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 1968.4,
+        "id_hidran_terdekat": "HDR-JB-114",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.82014986013768,
+          -6.146214805699247
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-151",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "TAMAN SARI",
+        "kelurahan": "MANGGA BESAR",
+        "alamat": "JL. BLIMBING RT 004 RW 004",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 528.0,
+        "id_hidran_terdekat": "HDR-JB-131",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.70464564372732,
+          -6.16514763976096
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-152",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "SEMANAN",
+        "alamat": "JL. MASJID AL HUSNA RT.01 RW.02",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 1310.1,
+        "id_hidran_terdekat": "HDR-JB-072",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.77111258951112,
+          -6.154642933104258
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-153",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "GROGOL PETAMBURAN",
+        "kelurahan": "WIJAYA KUSUMA",
+        "alamat": "JL. WIJAYA KUSUMA RT 008 RW 004 BLOK UU NO.2",
+        "penyebab_bencana": "KOMPOR INDUKSI",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 1350.1,
+        "id_hidran_terdekat": "HDR-JB-114",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.77079644232856,
+          -6.193989144265412
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-154",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "KEBON JERUK",
+        "alamat": "JL. RAMPAI NO . 25, RT 03 RW 06",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 773.7,
+        "id_hidran_terdekat": "HDR-JB-140",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.71541955087012,
+          -6.108413140419326
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-155",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "TEGAL ALUR",
+        "alamat": "JL. RAWA MELATI BLOK A 1 NO.5 RT 03 RW 02",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 2772.0,
+        "id_hidran_terdekat": "HDR-JB-124",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.79843185088184,
+          -6.15100126344289
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-156",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "JEMBATAN BESI",
+        "alamat": "JLN. JEMBATAN BESI RAYA, RT.05/RW.07",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 60.7,
+        "id_hidran_terdekat": "HDR-JB-003",
+        "status_jangkauan_hidran": "Zona Aman (<=100m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.77851182698568,
+          -6.158874894546842
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-157",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "GROGOL PETAMBURAN",
+        "kelurahan": "WIJAYA KUSUMA",
+        "alamat": "JL. ANYAR 4, RT.005 RW. 010",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 415.9,
+        "id_hidran_terdekat": "HDR-JB-114",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.79789536334052,
+          -6.152772247766832
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-158",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "JEMBATAN BESI",
+        "alamat": "JL. JEMBATAN BESI VIII RT 004, RT 013 RW. 006 (BELAKANG POS JEMBATAN BESI BARU)",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 145.0,
+        "id_hidran_terdekat": "HDR-JB-003",
+        "status_jangkauan_hidran": "Batas Darurat (100-200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7885673522511,
+          -6.1523644541373415
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-159",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "GROGOL PETAMBURAN",
+        "kelurahan": "JELAMBAR BARU",
+        "alamat": "JL. JELAMBAR JAYA III RT.011 RW.02",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 973.7,
+        "id_hidran_terdekat": "HDR-JB-001",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.77086515374477,
+          -6.203045868345881
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-160",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "KELAPA DUA",
+        "alamat": "JL. ANGGREK NO.46, RT 007 RW 002",
+        "penyebab_bencana": "GAS",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 143.1,
+        "id_hidran_terdekat": "HDR-JB-139",
+        "status_jangkauan_hidran": "Batas Darurat (100-200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.71916516529932,
+          -6.17027787430424
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-161",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "DURI KOSAMBI",
+        "alamat": "JL. KOSAMBI TIMUR RAYA BLOK. E9 NO. 36 RT. 01 RW. 09",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 614.0,
+        "id_hidran_terdekat": "HDR-JB-101",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.738517801206,
+          -6.1998514324980905
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-162",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "MERUYA UTARA",
+        "alamat": "JL. TAMAN MERUYA ILIR RT 018 RW 004, KEL. MERUYA UTARA, KEC. KEMBANGAN",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 1539.8,
+        "id_hidran_terdekat": "HDR-JB-026",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.71021462782608,
+          -6.125454833404613
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-163",
+        "periode_data": 202509,
+        "bulan": 9,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "TEGAL ALUR",
+        "alamat": "CITRA GARDEN 6 CLUSTER OREN HELICONIA BLOK H 5 NO.17 RT 011 RW 015",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 904.9,
+        "id_hidran_terdekat": "HDR-JB-085",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7836892975955,
+          -6.200849762502319
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-164",
+        "periode_data": 202509,
+        "bulan": 9,
+        "kecamatan": "PALMERAH",
+        "kelurahan": "PALMERAH",
+        "alamat": "JL. KH SYAHDAN, RT. 02/12",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 1326.9,
+        "id_hidran_terdekat": "HDR-JB-019",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.805296541758,
+          -6.147777790907147
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-165",
+        "periode_data": 202509,
+        "bulan": 9,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "KRENDANG",
+        "alamat": "JL. KRENDANG UTARA, RT.14 RW.03",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 328.8,
+        "id_hidran_terdekat": "HDR-JB-053",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.74217021718948,
+          -6.206014092600511
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-166",
+        "periode_data": 202509,
+        "bulan": 9,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "MERUYA SELATAN",
+        "alamat": "JL. MANUNGGAL RT 004 RW 001",
+        "penyebab_bencana": "GAS",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 1855.5,
+        "id_hidran_terdekat": "HDR-JB-026",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7365301423528,
+          -6.132606999060048
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-167",
+        "periode_data": 202509,
+        "bulan": 9,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "CENGKARENG TIMUR",
+        "alamat": "PUJASERA RUSUN CINTA KASIH TZU CHI BLOK B RT.14 RW.17",
+        "penyebab_bencana": "KOMPOR GAS",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 107.1,
+        "id_hidran_terdekat": "HDR-JB-116",
+        "status_jangkauan_hidran": "Batas Darurat (100-200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.70948485597113,
+          -6.139295490156832
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-168",
+        "periode_data": 202509,
+        "bulan": 9,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "PEGADUNGAN",
+        "alamat": "JL. JAMBU AIR RT 008 RW 002, KEL. PEGADUNGAN, KEC. KALIDERES",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 300.3,
+        "id_hidran_terdekat": "HDR-JB-084",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7838364234156,
+          -6.178396563467746
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-169",
+        "periode_data": 202509,
+        "bulan": 9,
+        "kecamatan": "GROGOL PETAMBURAN",
+        "kelurahan": "TANJUNG DUREN SELATAN",
+        "alamat": "JLN. TANJUNG DUREN RAYA NO.71, RT.06 RW.05",
+        "penyebab_bencana": "KOMPOR",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 591.3,
+        "id_hidran_terdekat": "HDR-JB-097",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.69728069744504,
+          -6.121196536057426
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-170",
+        "periode_data": 202509,
+        "bulan": 9,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "PEGADUNGAN",
+        "alamat": "CITRA GARDEN 8 CLUSTER AERO MANSION BLOK N3 NO.08, RT. 006/ RW.04",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 988.6,
+        "id_hidran_terdekat": "HDR-JB-080",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.75857975828043,
+          -6.20755861674615
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-171",
+        "periode_data": 202509,
+        "bulan": 9,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "SRENGSENG",
+        "alamat": "JL. SRENGSENG RAYA NO.86, RT 010 RW 005",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 1133.8,
+        "id_hidran_terdekat": "HDR-JB-076",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.79438951782709,
+          -6.201021274015943
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-172",
+        "periode_data": 202509,
+        "bulan": 9,
+        "kecamatan": "PALMERAH",
+        "kelurahan": "PALMERAH",
+        "alamat": "JL. PALMERAH UTARA II GG. MANGGA II, RT. 03/RW. 05,",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 468.8,
+        "id_hidran_terdekat": "HDR-JB-018",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7307125945791,
+          -6.15715002105633
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-173",
+        "periode_data": 202509,
+        "bulan": 9,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "RAWA BUAYA",
+        "alamat": "JL. RAWA BUAYA NO.8, RT.11 RW.01",
+        "penyebab_bencana": "PEMBAKARAN SAMPAH",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 291.8,
+        "id_hidran_terdekat": "HDR-JB-118",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.82178925163878,
+          -6.14302728916599
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-174",
+        "periode_data": 202509,
+        "bulan": 9,
+        "kecamatan": "TAMAN SARI",
+        "kelurahan": "TANGKI",
+        "alamat": "JL. TANGKI GG LANGGAR RT.10 RW.06",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 663.4,
+        "id_hidran_terdekat": "HDR-JB-133",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.72361223063788,
+          -6.203061003421935
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-175",
+        "periode_data": 202509,
+        "bulan": 9,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "JOGLO",
+        "alamat": "JL. KENANGA (ASRAMA PEMADAM) RT 009 RW 002",
+        "penyebab_bencana": "DALAM PENDATAAN",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 2970.3,
+        "id_hidran_terdekat": "HDR-JB-109",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80285994527289,
+          -6.188815564434903
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-176",
+        "periode_data": 202509,
+        "bulan": 9,
+        "kecamatan": "PALMERAH",
+        "kelurahan": "SLIPI",
+        "alamat": "JL. BRIGJEN KATAMSO NO.05, RT.10/RW.06",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 367.8,
+        "id_hidran_terdekat": "HDR-JB-065",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.82653764802014,
+          -6.140778779309276
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-177",
+        "periode_data": 202509,
+        "bulan": 9,
+        "kecamatan": "TAMAN SARI",
+        "kelurahan": "PINANGSIA",
+        "alamat": "JL. PANGERAN JAYAKARTA, RT.08 / RW. 01",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 1000.8,
+        "id_hidran_terdekat": "HDR-JB-093",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.73848024347556,
+          -6.128037299494896
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-178",
+        "periode_data": 202509,
+        "bulan": 9,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "KAPUK",
+        "alamat": "JL. RAWA GABUS RT. 08 RW. 011",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 445.9,
+        "id_hidran_terdekat": "HDR-JB-116",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.71886776651762,
+          -6.126284698481081
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-179",
+        "periode_data": 202509,
+        "bulan": 9,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "TEGAL ALUR",
+        "alamat": "JL. MENVO DALAM RT 007 RW 010",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 1343.3,
+        "id_hidran_terdekat": "HDR-JB-124",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.73505629272792,
+          -6.219034176940025
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-180",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "JOGLO",
+        "alamat": "JL. JOGLO RAYA NO.25, RT.04 RW.03",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 2973.8,
+        "id_hidran_terdekat": "HDR-JB-076",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.73533018206834,
+          -6.130414488930077
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-181",
+        "periode_data": 202509,
+        "bulan": 8,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "CENGKARENG TIMUR",
+        "alamat": "JL. KAPUK CENGKARENG ( APARTEMEN CITY PARK TOWER H) RT 009 RW 009",
+        "penyebab_bencana": "KOMPOR GAS",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 214.1,
+        "id_hidran_terdekat": "HDR-JB-116",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7144514016136,
+          -6.109557972529164
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-182",
+        "periode_data": 202603,
+        "bulan": 3,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "TEGAL ALUR",
+        "alamat": "JL. KAYU BESAR 10 NO. 12 BLOK D1 RT. 003 RW.002",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 2641.0,
+        "id_hidran_terdekat": "HDR-JB-085",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.71235323949873,
+          -6.109660744976851
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-183",
+        "periode_data": 202603,
+        "bulan": 3,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "TEGAL ALUR",
+        "alamat": "JL. KAMAL RAYA NO 45, RT.12 & RT.15 RW.09",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 2539.9,
+        "id_hidran_terdekat": "HDR-JB-085",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.74468138140966,
+          -6.19014366230731
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-184",
+        "periode_data": 202603,
+        "bulan": 3,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "KEMBANGAN SELATAN",
+        "alamat": "JL. KENCANA INDAH I BLOK. K7 NO. 01 E, F, G RT. 11/RW 07",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 489.0,
+        "id_hidran_terdekat": "HDR-JB-026",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.78047002698368,
+          -6.212158601868694
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-185",
+        "periode_data": 202603,
+        "bulan": 3,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "SUKABUMI UTARA",
+        "alamat": "JL. RAYA BANG PITUNG RT 005 RW 001",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 1583.3,
+        "id_hidran_terdekat": "HDR-JB-139",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.81014143553996,
+          -6.154440773792554
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-186",
+        "periode_data": 202603,
+        "bulan": 3,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "TANAH SEREAL",
+        "alamat": "JL. TANAH SEREAL 13 RT 10 DAN RT 11 RW 09",
+        "penyebab_bencana": "KORSLETING MESIN KONVEKSI",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 572.6,
+        "id_hidran_terdekat": "HDR-JB-050",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7439521575625,
+          -6.195427277289083
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-187",
+        "periode_data": 202603,
+        "bulan": 3,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "MERUYA UTARA",
+        "alamat": "JL. KEMBANG KEREP RT.07 RW.02",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 763.9,
+        "id_hidran_terdekat": "HDR-JB-026",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.73385045213767,
+          -6.169274732509531
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-188",
+        "periode_data": 202603,
+        "bulan": 3,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "RAWA BUAYA",
+        "alamat": "JLN. BOJONG RAYA NO.5, RT.013/RW.004",
+        "penyebab_bencana": "PETASAN",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 744.4,
+        "id_hidran_terdekat": "HDR-JB-095",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.73437036749031,
+          -6.184497299568309
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-189",
+        "periode_data": 202603,
+        "bulan": 3,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "KEMBANGAN UTARA",
+        "alamat": "JL. KEMBANGAN RAYA NO. 9, RT. 003/001",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 1518.7,
+        "id_hidran_terdekat": "HDR-JB-102",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.70421301737784,
+          -6.144025582927393
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-190",
+        "periode_data": 202603,
+        "bulan": 3,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "KALIDERES",
+        "alamat": "JLN. UTAN JATI NO.42 10, RT.010/RW.014",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 387.8,
+        "id_hidran_terdekat": "HDR-JB-092",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.70892026118564,
+          -6.130547198807007
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-191",
+        "periode_data": 202603,
+        "bulan": 3,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "PEGADUNGAN",
+        "alamat": "JL. PERMATA TAMAN PALEM NO.18-19 BLOK D9 RT 003 RW 003",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 430.8,
+        "id_hidran_terdekat": "HDR-JB-090",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7385768524302,
+          -6.14066015814872
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-192",
+        "periode_data": 202603,
+        "bulan": 3,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "CENGKARENG TIMUR",
+        "alamat": "JL. H. LENGKONG RT 02 RW 014",
+        "penyebab_bencana": "API BERASAL DARI PEMANAS UBI",
+        "cluster_id": 2,
+        "status_klaster": "Klaster Hotspot 3",
+        "jarak_hidran_terdekat_m": 450.4,
+        "id_hidran_terdekat": "HDR-JB-126",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.73609305419784,
+          -6.109488754373807
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-193",
+        "periode_data": 202603,
+        "bulan": 3,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "CENGKARENG TIMUR",
+        "alamat": "JL. RUSUN BUDHA TZU TZI RT 001 RW 017",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 2140.6,
+        "id_hidran_terdekat": "HDR-JB-124",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80583473690712,
+          -6.15121991726287
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-194",
+        "periode_data": 202603,
+        "bulan": 2,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "DURI UTARA",
+        "alamat": "JL. KRENDANG RAYA NO.5 A RT 01 RW 01",
+        "penyebab_bencana": "GAS",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 16.2,
+        "id_hidran_terdekat": "HDR-JB-077",
+        "status_jangkauan_hidran": "Zona Aman (<=100m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80521578108711,
+          -6.14792521561381
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-195",
+        "periode_data": 202603,
+        "bulan": 2,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "KRENDANG",
+        "alamat": "JLN. KRENDANG UTARA NO.04, RT.1/RW.3",
+        "penyebab_bencana": "KEBOCORAN GAS",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 344.4,
+        "id_hidran_terdekat": "HDR-JB-053",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7316276668692,
+          -6.12738430221413
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-196",
+        "periode_data": 202603,
+        "bulan": 2,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "CENGKARENG TIMUR",
+        "alamat": "JL. SAN LORENZO BOULEVARD, PERUMAHAN GOLF RESIDENCE, RT.001 / RW.008",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 108.7,
+        "id_hidran_terdekat": "HDR-JB-124",
+        "status_jangkauan_hidran": "Batas Darurat (100-200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.73168093505528,
+          -6.18013929768941
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-197",
+        "periode_data": 202603,
+        "bulan": 2,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "KEMBANGAN UTARA",
+        "alamat": "JL. KYAI HASIM RT. 007 RW. 001",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 1010.4,
+        "id_hidran_terdekat": "HDR-JB-102",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80745501622091,
+          -6.136772312391699
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-198",
+        "periode_data": 202603,
+        "bulan": 2,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "PEKOJAN",
+        "alamat": "JLN. PEJAGALAN RAYA NO. 85 D, RT.9/RW.4",
+        "penyebab_bencana": "KELALAIAN MANUSIA",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 233.1,
+        "id_hidran_terdekat": "HDR-JB-006",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7591539114418,
+          -6.210315842208228
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-199",
+        "periode_data": 202603,
+        "bulan": 2,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "SRENGSENG",
+        "alamat": "JL. SRENGSENG RAYA, RT 03/06",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 824.0,
+        "id_hidran_terdekat": "HDR-JB-076",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7798688267597,
+          -6.183434479353344
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-200",
+        "periode_data": 202603,
+        "bulan": 2,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "DURI KEPA",
+        "alamat": "JL. GUJI BARU RT.004 RW.002",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 310.0,
+        "id_hidran_terdekat": "HDR-JB-141",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.77830406759544,
+          -6.164600490387431
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-201",
+        "periode_data": 202603,
+        "bulan": 2,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "DURI KEPA",
+        "alamat": "JL. DAAN MOGOT NO. 121N BLOK NM RT. 006 RW. 05",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 469.1,
+        "id_hidran_terdekat": "HDR-JB-114",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.74841029021066,
+          -6.180034266621413
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-202",
+        "periode_data": 202603,
+        "bulan": 2,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "KEMBANGAN SELATAN",
+        "alamat": "JL. BUGIS UTAMA, RT. 04 RW. 03",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 1198.8,
+        "id_hidran_terdekat": "HDR-JB-026",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.72424447923574,
+          -6.20099494045499
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-203",
+        "periode_data": 202603,
+        "bulan": 2,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "MERUYA UTARA",
+        "alamat": "JL. H. BRIT RT. 005 RW. 010",
+        "penyebab_bencana": "DIDUGA ADA KEBOCORAN GAS DARI MESIN PENGERING LAUNDRY",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 2742.9,
+        "id_hidran_terdekat": "HDR-JB-109",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7783353945795,
+          -6.180105893796009
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-204",
+        "periode_data": 202603,
+        "bulan": 2,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "DURI KEPA",
+        "alamat": "JL. PATRA TOMANG II NO. 35 RT.008 RW.008",
+        "penyebab_bencana": "GAS",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 674.8,
+        "id_hidran_terdekat": "HDR-JB-141",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80808697886027,
+          -6.178117679681337
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-205",
+        "periode_data": 202603,
+        "bulan": 1,
+        "kecamatan": "PALMERAH",
+        "kelurahan": "JATIPULO",
+        "alamat": "JL. TOMANG PULO GG 3 RT 016 RW 006",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 299.3,
+        "id_hidran_terdekat": "HDR-JB-068",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80008503554838,
+          -6.184792397233126
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-206",
+        "periode_data": 202603,
+        "bulan": 1,
+        "kecamatan": "PALMERAH",
+        "kelurahan": "KOTA BAMBU SELATAN",
+        "alamat": "JL. KOTA BAMBU SELATAN NO.1, RT.01/RW.08",
+        "penyebab_bencana": "GAS",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 34.5,
+        "id_hidran_terdekat": "HDR-JB-038",
+        "status_jangkauan_hidran": "Zona Aman (<=100m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.77649656698858,
+          -6.197822322090876
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-207",
+        "periode_data": 202603,
+        "bulan": 1,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "KEBON JERUK",
+        "alamat": "JL. H SALMAN RT. 02/RW. 03",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 951.4,
+        "id_hidran_terdekat": "HDR-JB-139",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.71954942281032,
+          -6.127607180787235
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-208",
+        "periode_data": 202603,
+        "bulan": 1,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "TEGAL ALUR",
+        "alamat": "JL. KOMP. KEBERSIHAN MENCENG DPU TEGAL ALUR RT.1 RW.4",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 1254.7,
+        "id_hidran_terdekat": "HDR-JB-124",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.77350641226596,
+          -6.196728238268478
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-209",
+        "periode_data": 202603,
+        "bulan": 1,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "KEBON JERUK",
+        "alamat": "JL. KEBON JERUK RAYA RT 04 RW 02",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 813.3,
+        "id_hidran_terdekat": "HDR-JB-139",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.75460769140456,
+          -6.174342268036619
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-210",
+        "periode_data": 202603,
+        "bulan": 1,
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "KEDOYA UTARA",
+        "alamat": "JL. PESING BENDUNGAN, RT.14 RW.06",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 1210.2,
+        "id_hidran_terdekat": "HDR-JB-015",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.78868229420192,
+          -6.155850283343162
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-211",
+        "periode_data": 202603,
+        "bulan": 1,
+        "kecamatan": "GROGOL PETAMBURAN",
+        "kelurahan": "JELAMBAR",
+        "alamat": "JLN JELAMBAR BARU III NO. 42 RT. 014 RW. 07",
+        "penyebab_bencana": "GAS",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 1040.2,
+        "id_hidran_terdekat": "HDR-JB-114",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.79998158156825,
+          -6.153324203908694
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-212",
+        "periode_data": 202603,
+        "bulan": 1,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "JEMBATAN BESI",
+        "alamat": "JL. DURI BANGKIT RT. 008 RW. 009",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 69.8,
+        "id_hidran_terdekat": "HDR-JB-004",
+        "status_jangkauan_hidran": "Zona Aman (<=100m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.73949815912394,
+          -6.140447340949278
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-213",
+        "periode_data": 202603,
+        "bulan": 1,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "CENGKARENG TIMUR",
+        "alamat": "JLN. PEDONGKELAN RT 003 RW 014",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 2,
+        "status_klaster": "Klaster Hotspot 3",
+        "jarak_hidran_terdekat_m": 455.0,
+        "id_hidran_terdekat": "HDR-JB-126",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.79931610162603,
+          -6.175961939743282
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-214",
+        "periode_data": 202603,
+        "bulan": 1,
+        "kecamatan": "GROGOL PETAMBURAN",
+        "kelurahan": "TOMANG",
+        "alamat": "JL. MANDALA RAYA NO.10 RT 001 RW 002",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 28.4,
+        "id_hidran_terdekat": "HDR-JB-119",
+        "status_jangkauan_hidran": "Zona Aman (<=100m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.70815577416168,
+          -6.131612018685759
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-215",
+        "periode_data": 202603,
+        "bulan": 1,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "PEGADUNGAN",
+        "alamat": "JL. 20 DESEMBER RT.002 RW.03",
+        "penyebab_bencana": "GAS",
+        "cluster_id": 3,
+        "status_klaster": "Klaster Hotspot 4",
+        "jarak_hidran_terdekat_m": 319.0,
+        "id_hidran_terdekat": "HDR-JB-090",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8005908048501,
+          -6.14025057045866
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-216",
+        "periode_data": 202603,
+        "bulan": 1,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "PEKOJAN",
+        "alamat": "JL. JEMBATAN ITEM PEKOJAN III RT.09/RW.07 NO.17",
+        "penyebab_bencana": "GAS",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 94.9,
+        "id_hidran_terdekat": "HDR-JB-011",
+        "status_jangkauan_hidran": "Zona Aman (<=100m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.72800477605551,
+          -6.212648886042125
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-217",
+        "periode_data": 202603,
+        "bulan": 1,
+        "kecamatan": "KEMBANGAN",
+        "kelurahan": "MERUYA SELATAN",
+        "alamat": "JL. BUNGA II NO. RT.3/RW.5, KEL. MERUYA SELATAN, KEC. KEMBANGAN, KOTA JAKARTA BARAT",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 0,
+        "status_klaster": "Klaster Hotspot 1",
+        "jarak_hidran_terdekat_m": 3364.5,
+        "id_hidran_terdekat": "HDR-JB-026",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80439066622334,
+          -6.145811453531844
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-218",
+        "periode_data": 202603,
+        "bulan": 1,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "JEMBATAN LIMA",
+        "alamat": "JL.SAWAH LIO, NO. 04, RT005/RW008",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 207.2,
+        "id_hidran_terdekat": "HDR-JB-014",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.802290228352,
+          -6.195576866580388
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-219",
+        "periode_data": 202603,
+        "bulan": 1,
+        "kecamatan": "PALMERAH",
+        "kelurahan": "KOTA BAMBU UTARA",
+        "alamat": "JL. KBU 2 GG. SENGGOL RT 11 RW 06",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 201.8,
+        "id_hidran_terdekat": "HDR-JB-056",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.79848647870864,
+          -6.164346958612013
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-220",
+        "periode_data": 202603,
+        "bulan": 1,
+        "kecamatan": "GROGOL PETAMBURAN",
+        "kelurahan": "GROGOL",
+        "alamat": "JLN. RAWA BAHAGIA VII, RT.08 / RW. 02",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 230.8,
+        "id_hidran_terdekat": "HDR-JB-121",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.80070507487372,
+          -6.150534113405474
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-221",
+        "periode_data": 202603,
+        "bulan": 3,
+        "kecamatan": "TAMBORA",
+        "kelurahan": "JEMBATAN BESI",
+        "alamat": "JLN. JEMBATAN BESI II, RT. 04 / RW.04",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 224.3,
+        "id_hidran_terdekat": "HDR-JB-002",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.78511562814067,
+          -6.157400311046922
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-222",
+        "periode_data": 202603,
+        "bulan": 3,
+        "kecamatan": "GROGOL PETAMBURAN",
+        "kelurahan": "JELAMBAR",
+        "alamat": "JL. JELAMBAR MADYA 1 RT.006 RW. 010",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": 1,
+        "status_klaster": "Klaster Hotspot 2",
+        "jarak_hidran_terdekat_m": 630.0,
+        "id_hidran_terdekat": "HDR-JB-114",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.73751801278988,
+          -6.128630440776411
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-223",
+        "periode_data": 202603,
+        "bulan": 3,
+        "kecamatan": "CENGKARENG",
+        "kelurahan": "CENGKARENG TIMUR",
+        "alamat": "JL. FELICIUM II NO. 1 RT. 014 RW. 014",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 348.4,
+        "id_hidran_terdekat": "HDR-JB-116",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.71034046676245,
+          -6.104973351739804
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-224",
+        "periode_data": 202603,
+        "bulan": 3,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "TEGAL ALUR",
+        "alamat": "JL. KAMAL RAYA GG. SADUN RT 013 RW 009",
+        "penyebab_bencana": "PEMBAKARAN SAMPAH",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 2975.3,
+        "id_hidran_terdekat": "HDR-JB-085",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.70348276515509,
+          -6.0992502710911065
+        ]
+      },
+      "properties": {
+        "id_kejadian": "HOTSPOT-JB-225",
+        "periode_data": 202603,
+        "bulan": 3,
+        "kecamatan": "KALIDERES",
+        "kelurahan": "KAMAL",
+        "alamat": "JL. KAMPUNG BELAKANG RT 010 RW 003",
+        "penyebab_bencana": "KORSLETING LISTRIK",
+        "cluster_id": -1,
+        "status_klaster": "Noise",
+        "jarak_hidran_terdekat_m": 3510.8,
+        "id_hidran_terdekat": "HDR-JB-080",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<script setup>
+import { inject } from 'vue';
+import DepositHistory from '../components/transactions/DepositHistory.vue';
+import { NASABAH_ACCOUNT_KEY } from '../composables/useNasabahAccount.js';
+
+const account = inject(NASABAH_ACCOUNT_KEY);
+</script>
+
+<template>
+  <div>
+    <div
+      v-if="account.state.transactionsLoading"
+      class="card px-6 py-8 text-center text-[12.5px] text-soft"
+    >
+      Memuat transaksi tabungan...
+    </div>
+    <div v-else-if="account.state.transactionsError" class="card px-6 py-8 text-center">
+      <p class="text-sm font-semibold text-navy-700">Transaksi gagal dimuat</p>
+      <p class="mt-1 text-[12.5px] text-soft">{{ account.state.transactionsError.message }}</p>
+      <button type="button" class="btn btn-secondary btn-sm mt-4" @click="account.loadTransactions">
+        Coba lagi
+      </button>
+    </div>
+    <DepositHistory
+      v-else
+      :deposits="account.state.deposits"
+      title="Riwayat setoran"
+      subtitle="Setoran sampah yang tercatat pada akun Anda."
+    />
+  </div>
+</template>

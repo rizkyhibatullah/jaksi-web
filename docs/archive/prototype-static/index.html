@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dashboard - PILAHIN JAKARTA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+<div id="root"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/maps.js"></script>
+<script>
+const content = `
+  <div class="page-head">
+    <div>
+      <h1 class="page-title">Dashboard</h1>
+      <p class="page-subtitle">Ringkasan aktivitas deteksi sampah, fasilitas pengolahan, dan harga referensi material di wilayah Jakarta Barat.</p>
+    </div>
+    <div class="flex gap-2">
+      <a href="deteksi.html" class="btn btn-secondary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/><circle cx="12" cy="13" r="3"/></svg>
+        Ambil Foto
+      </a>
+      <a href="rekomendasi.html" class="btn btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="3"/><circle cx="18" cy="5" r="3"/><path d="M6 16v-4a4 4 0 0 1 4-4h4"/></svg>
+        Cari Fasilitas
+      </a>
+    </div>
+  </div>
+
+  <div class="stat-grid mb-4">
+    <div class="stat-card">
+      <div class="stat-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>
+      </div>
+      <div class="stat-label">Fasilitas Terverifikasi</div>
+      <div class="stat-value">${FACILITIES.length}</div>
+      <div class="stat-meta">8 BSU &middot; 2 BSI &middot; 2 TPS3R <span class="pos">2 baru bulan ini</span></div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon eco">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg>
+      </div>
+      <div class="stat-label">Kelas Sampah YOLO</div>
+      <div class="stat-value">15 kelas</div>
+      <div class="stat-meta">Total anotasi dataset <span class="pos">${DATASET_STATS.total.toLocaleString('id-ID')}</span></div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon warn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+      </div>
+      <div class="stat-label">Harga Referensi Aktif</div>
+      <div class="stat-value">9 material</div>
+      <div class="stat-meta">Diperbarui terakhir: 8 Nov 2025</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon info">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+      </div>
+      <div class="stat-label">Deteksi Hari Ini</div>
+      <div class="stat-value">37 sesi</div>
+      <div class="stat-meta"><span class="pos">+12</span> dibanding kemarin</div>
+    </div>
+  </div>
+
+  <div class="grid grid-2-1 mb-4">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <div class="card-title">Persebaran Fasilitas Jakarta Barat</div>
+          <div class="card-sub">Biru: BSU &middot; Hijau: BSI &middot; Oranye: TPS3R</div>
+        </div>
+        <a href="peta.html" class="btn btn-ghost btn-sm">Buka peta penuh</a>
+      </div>
+      <div class="card-body" style="padding: 0;">
+        <div class="map-frame short" style="border: none; border-radius: 0;">
+          <div id="mapMini"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <div class="card-title">Aksi Cepat</div>
+          <div class="card-sub">Mulai dari langkah yang paling Anda butuhkan</div>
+        </div>
+      </div>
+      <div class="card-body">
+        <a href="deteksi.html" class="flex items-center justify-between" style="padding:12px; border:1px solid var(--color-border); border-radius:10px; margin-bottom:8px;">
+          <div>
+            <div style="font-weight:700; color: var(--color-text); font-size:13.5px;">Deteksi Sampah</div>
+            <div class="text-muted text-sm">Unggah foto atau gunakan kamera untuk mengenali jenis material</div>
+          </div>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary-600)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+        <a href="estimasi.html" class="flex items-center justify-between" style="padding:12px; border:1px solid var(--color-border); border-radius:10px; margin-bottom:8px;">
+          <div>
+            <div style="font-weight:700; color: var(--color-text); font-size:13.5px;">Estimasi Nilai Ekonomi</div>
+            <div class="text-muted text-sm">Hitung potensi nilai sampah berdasarkan berat dan harga referensi</div>
+          </div>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary-600)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+        <a href="rekomendasi.html" class="flex items-center justify-between" style="padding:12px; border:1px solid var(--color-border); border-radius:10px; margin-bottom:8px;">
+          <div>
+            <div style="font-weight:700; color: var(--color-text); font-size:13.5px;">Rekomendasi Fasilitas</div>
+            <div class="text-muted text-sm">Temukan bank sampah terdekat yang menerima material Anda</div>
+          </div>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary-600)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+        <a href="pemilahan.html" class="flex items-center justify-between" style="padding:12px; border:1px solid var(--color-border); border-radius:10px;">
+          <div>
+            <div style="font-weight:700; color: var(--color-text); font-size:13.5px;">Panduan Pemilahan</div>
+            <div class="text-muted text-sm">Cara mengelola 15 kelas sampah sesuai kategori operasional</div>
+          </div>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary-600)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid grid-2 mb-4">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <div class="card-title">Harga Referensi Material</div>
+          <div class="card-sub">Median harga dari fasilitas yang terverifikasi</div>
+        </div>
+        <a href="estimasi.html" class="btn btn-ghost btn-sm">Lihat semua</a>
+      </div>
+      <div class="card-body" style="padding:0;">
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr><th>Material</th><th>Harga</th><th>Tren</th><th>Verifikasi</th></tr>
+            </thead>
+            <tbody>
+              ${PRICE_OVERVIEW.map(p => `
+                <tr>
+                  <td><strong>${p.material}</strong></td>
+                  <td class="mono">${p.price} <span class="text-muted">${p.unit}</span></td>
+                  <td>${p.trend.startsWith('+') ? `<span class="text-pos">${p.trend}</span>` : `<span class="text-neg">${p.trend}</span>`}</td>
+                  <td><span class="badge eco">${p.verified} sumber</span></td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <div class="card-title">Aktivitas Deteksi Terbaru</div>
+          <div class="card-sub">6 sesi deteksi terakhir dari masyarakat</div>
+        </div>
+      </div>
+      <div class="card-body" style="padding:0;">
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr><th>ID</th><th>Pengguna</th><th>Kelas</th><th>Waktu</th></tr>
+            </thead>
+            <tbody>
+              ${RECENT_REPORTS.map(r => `
+                <tr>
+                  <td class="mono">${r.id}</td>
+                  <td>${r.user}</td>
+                  <td>${r.classes.map(c => `<span class="badge muted" style="font-size:10.5px;">${findClass(c)?.name || c}</span>`).join(' ')}</td>
+                  <td class="text-muted">${r.time}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <div>
+        <div class="card-title">Distribusi Dataset 15 Kelas YOLO</div>
+        <div class="card-sub">Berdasarkan jumlah anotasi pada dataset terbaru, total ${DATASET_STATS.total.toLocaleString('id-ID')} instance</div>
+      </div>
+      <span class="badge">Ketidakseimbangan terdeteksi</span>
+    </div>
+    <div class="card-body">
+      ${DATASET_STATS.distribution.map(d => {
+        const cls = findClass(d.code);
+        const pct = (d.count / DATASET_STATS.total * 100).toFixed(1);
+        const isTop = d.code === DATASET_STATS.top.name;
+        const isLow = d.code === DATASET_STATS.bottom.name;
+        const barClass = isTop ? 'warn' : isLow ? 'info' : '';
+        return `
+          <div style="display:flex; align-items:center; gap:12px; padding:6px 0;">
+            <div style="width:180px; font-size:12.5px;">
+              <span style="font-weight:600; color: var(--color-text);">${cls?.name || d.code}</span>
+              <span class="text-muted text-xs"> &middot; ${d.code}</span>
+            </div>
+            <div class="progress" style="flex:1;">
+              <div class="progress-bar ${barClass}" style="width: ${Math.min(pct * 3, 100)}%;"></div>
+            </div>
+            <div style="width:90px; text-align:right; font-family: var(--font-mono); font-size:12px; color: var(--color-text-2);">${d.count.toLocaleString('id-ID')}</div>
+            <div style="width:48px; text-align:right; font-size:11.5px; color: var(--color-text-muted);">${pct}%</div>
+          </div>
+        `;
+      }).join('')}
+      <div class="mt-3" style="padding:10px 12px; background: var(--color-warning-bg); border-radius:8px; font-size:12px; color: #92400E;">
+        <strong>Catatan:</strong> Kelas <span class="text-mono">hdpe_rigid</span> mendominasi dataset (${DATASET_STATS.top.count.toLocaleString('id-ID')} instance), sedangkan <span class="text-mono">paper_high_grade</span> hanya ${DATASET_STATS.bottom.count.toLocaleString('id-ID')} instance. Augmentasi terarah direkomendasikan untuk kelas minoritas.
+      </div>
+    </div>
+  </div>
+
+  <div class="foot-note">
+    <div>PILAHIN JAKARTA &middot; Sistem Pemilahan Sampah Berbasis YOLO dan GIS &middot; Jakarta Barat</div>
+    <div>Data per: 14 November 2025</div>
+  </div>
+`;
+
+document.getElementById('root').innerHTML = renderShell('dashboard', ['Beranda', 'Dashboard'], content);
+
+setTimeout(() => {
+  initMap('mapMini', { zoom: 12, showUser: true });
+}, 100);
+</script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+{
+  "name": "pilahin-jakarta-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test \"tests/**/*.test.js\"",
+    "db:migrate": "node src/database/migrate.js",
+    "db:seed-classes": "node src/database/import/seed-waste-classes.js",
+    "db:seed-admin": "node src/database/seed-admin.js",
+    "db:import:boundaries": "node src/database/import/import-boundaries.js",
+    "db:import:facilities": "node src/database/import/import-facilities.js",
+    "db:import:roads": "node src/database/import/import-roads.js",
+    "db:import:prices": "node src/database/import/import-prices.js",
+    "db:import": "npm run db:seed-classes && npm run db:import:boundaries && npm run db:import:facilities && npm run db:import:roads && npm run db:import:prices",
+    "db:verify": "node src/database/verify.js",
+    "db:cleanup": "node src/database/cleanup.js",
+    "db:send-emails": "node src/database/send-emails.js",
+    "db:reconcile-balances": "node src/database/reconcile-balances.js",
+    "db:kebakaran:create": "node scripts/create-database-kebakaran.js",
+    "db:kebakaran:migrate": "node src/database/kebakaran/migrate.js",
+    "db:kebakaran:import": "node src/database/kebakaran/import.js",
+    "db:kebakaran:verify": "node src/database/kebakaran/verify.js",
+    "db:kebakaran:setup": "npm run db:kebakaran:create && npm run db:kebakaran:migrate && npm run db:kebakaran:import && npm run db:kebakaran:verify"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-validator": "^7.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.1",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.1"
+  }
+}

@@ -1,0 +1,70 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+**/dist/
+build/
+**/build/
+
+# Environment files (keep only the examples)
+**/.env
+**/.env.*
+!**/.env.example
+
+# Runtime uploads and personal documents
+backend/storage/
+storage/
+
+# Test and coverage artifacts
+test-results/
+**/test-results/
+playwright-report/
+**/playwright-report/
+blob-report/
+**/blob-report/
+coverage/
+**/coverage/
+.pytest_cache/
+**/.pytest_cache/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+**/.venv/
+venv/
+**/venv/
+
+# Local MCP/browser artifacts
+.playwright-mcp/
+
+# Internal meeting notes
+docs/Notulensi*
+
+# Logs and OS metadata
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local database dumps
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+
+# Temporary files
+tmp/
+temp/
+*.tmp

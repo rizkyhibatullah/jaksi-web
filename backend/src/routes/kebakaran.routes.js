@@ -1,0 +1,53 @@
+import { Router } from 'express';
+import * as controller from '../controllers/kebakaran.controller.js';
+import {
+  analisisJarakRules,
+  createHidranRules,
+  hidranPresisiRules,
+  hidranRules,
+  hotspotRules,
+  posPemadamRules,
+  rekomendasiHidranRules,
+  risikoKelurahanRules,
+  updateHidranRules,
+} from '../validators/kebakaran.validator.js';
+import { validate } from '../middlewares/validate.js';
+import { requireAuth, requirePasswordChanged, requireRole } from '../middlewares/auth.js';
+import { ADMIN_ROLES } from '../constants/roles.js';
+
+const router = Router();
+
+router.get('/ringkasan-eksekutif', controller.ringkasanEksekutif);
+router.get('/risiko-kelurahan', risikoKelurahanRules, validate, controller.risikoKelurahan);
+router.get('/hotspot-stdbscan', hotspotRules, validate, controller.hotspot);
+router.get('/pos-pemadam', posPemadamRules, validate, controller.posPemadam);
+router.get('/hidran', hidranRules, validate, controller.hidran);
+router.get('/hidran-presisi', hidranPresisiRules, validate, controller.hidranPresisi);
+router.post(
+  '/hidran-presisi',
+  requireAuth,
+  requirePasswordChanged,
+  requireRole(...ADMIN_ROLES),
+  createHidranRules,
+  validate,
+  controller.createHidranPresisi,
+);
+router.patch(
+  '/hidran-presisi/:id_hidran',
+  requireAuth,
+  requirePasswordChanged,
+  requireRole(...ADMIN_ROLES),
+  updateHidranRules,
+  validate,
+  controller.updateHidranPresisi,
+);
+router.get(
+  '/rekomendasi-hidran-baru',
+  rekomendasiHidranRules,
+  validate,
+  controller.rekomendasiHidran,
+);
+router.get('/statistik-grafik', controller.statistikGrafik);
+router.get('/analisis-jarak-mitigasi', analisisJarakRules, validate, controller.analisisJarak);
+
+export default router;

@@ -1,0 +1,154 @@
+{
+  "st_dbscan": {
+    "jumlah_klaster": 4,
+    "jumlah_titik_valid": 225,
+    "jumlah_noise": 95,
+    "silhouette_coefficient": 0.5926
+  },
+  "random_forest_3kelas_jakbar": {
+    "precision_weighted": 0.535,
+    "recall_weighted": 0.5,
+    "f1_weighted": 0.4914,
+    "roc_auc_ovr_weighted": 0.7289,
+    "weighted_kappa": 0.4828
+  },
+  "random_forest_biner_tinggi_jakbar": {
+    "precision_weighted": 0.7812,
+    "recall_weighted": 0.75,
+    "f1_weighted": 0.7381,
+    "roc_auc": 0.7603,
+    "kappa": 0.4842
+  },
+  "feature_importance": {
+    "jumlah_penduduk_wni_wna": 0.3384,
+    "jumlah_kepadatan": 0.1211,
+    "luas_wilayah_km2": 0.2571,
+    "jumlah_hidran": 0.0785,
+    "jumlah_pos_damkar": 0.0331,
+    "indeks_beban_penduduk_hidran": 0.1719
+  },
+  "cakupan_hidran": {
+    "total_hidran_presisi": 141,
+    "hidran_non_rusak": 140,
+    "hidran_rusak": 1,
+    "hidran_rusak_daftar": [
+      {
+        "id_hidran": "HDR-JB-138",
+        "kecamatan": "KEBON JERUK",
+        "kelurahan": "KEBON JERUK",
+        "nama_lokasi": "Hidran Pilar Non-Aktif Depan Indomaret Jl. Rw. Belong",
+        "alamat": "Jl. Rw. Belong No.24, RT.1/RW.9, Kb. Jeruk, Kec. Kb. Jeruk, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11480",
+        "latitude": -6.199222,
+        "longitude": 106.782303
+      }
+    ],
+    "kejadian_aman_100m": 12,
+    "kejadian_darurat_200m": 13,
+    "kejadian_blind_spot_gt200m": 200,
+    "persen_blind_spot_gt200m": 88.89,
+    "median_jarak_hidran_m": 741.8,
+    "jumlah_usulan_hidran_baru": 20,
+    "titik_api_baru_tercakup_200m": 42,
+    "proyeksi_persen_tercakup_setelah_usulan": 29.78
+  },
+  "perbandingan_kecamatan": [
+    {
+      "kecamatan": "CENGKARENG",
+      "total_kebakaran": 46.0,
+      "total_korsleting": 32.0,
+      "hidran_rekap_2024": 14.0,
+      "hidran_presisi_terpetakan": 32,
+      "titik_api_blind_spot": 43,
+      "usulan_hidran_baru": 5
+    },
+    {
+      "kecamatan": "GROGOL PETAMBURAN",
+      "total_kebakaran": 19.0,
+      "total_korsleting": 12.0,
+      "hidran_rekap_2024": 26.0,
+      "hidran_presisi_terpetakan": 15,
+      "titik_api_blind_spot": 17,
+      "usulan_hidran_baru": 0
+    },
+    {
+      "kecamatan": "KALIDERES",
+      "total_kebakaran": 40.0,
+      "total_korsleting": 27.0,
+      "hidran_rekap_2024": 2.0,
+      "hidran_presisi_terpetakan": 14,
+      "titik_api_blind_spot": 38,
+      "usulan_hidran_baru": 8
+    },
+    {
+      "kecamatan": "KEBON JERUK",
+      "total_kebakaran": 29.0,
+      "total_korsleting": 22.0,
+      "hidran_rekap_2024": 17.0,
+      "hidran_presisi_terpetakan": 6,
+      "titik_api_blind_spot": 26,
+      "usulan_hidran_baru": 1
+    },
+    {
+      "kecamatan": "KEMBANGAN",
+      "total_kebakaran": 35.0,
+      "total_korsleting": 23.0,
+      "hidran_rekap_2024": 2.0,
+      "hidran_presisi_terpetakan": 3,
+      "titik_api_blind_spot": 35,
+      "usulan_hidran_baru": 3
+    },
+    {
+      "kecamatan": "PALMERAH",
+      "total_kebakaran": 14.0,
+      "total_korsleting": 11.0,
+      "hidran_rekap_2024": 15.0,
+      "hidran_presisi_terpetakan": 33,
+      "titik_api_blind_spot": 12,
+      "usulan_hidran_baru": 0
+    },
+    {
+      "kecamatan": "TAMAN SARI",
+      "total_kebakaran": 15.0,
+      "total_korsleting": 11.0,
+      "hidran_rekap_2024": 11.0,
+      "hidran_presisi_terpetakan": 6,
+      "titik_api_blind_spot": 13,
+      "usulan_hidran_baru": 2
+    },
+    {
+      "kecamatan": "TAMBORA",
+      "total_kebakaran": 28.0,
+      "total_korsleting": 17.0,
+      "hidran_rekap_2024": 4.0,
+      "hidran_presisi_terpetakan": 32,
+      "titik_api_blind_spot": 16,
+      "usulan_hidran_baru": 1
+    }
+  ],
+  "proporsi_penyebab_jakbar": [
+    {
+      "penyebab": "KORSLETING LISTRIK",
+      "jumlah": 153
+    },
+    {
+      "penyebab": "GAS",
+      "jumlah": 30
+    },
+    {
+      "penyebab": "PEMBAKARAN SAMPAH",
+      "jumlah": 4
+    },
+    {
+      "penyebab": "KOREK API",
+      "jumlah": 3
+    },
+    {
+      "penyebab": "KOMPOR",
+      "jumlah": 3
+    },
+    {
+      "penyebab": "KOMPOR GAS",
+      "jumlah": 3
+    }
+  ]
+}
