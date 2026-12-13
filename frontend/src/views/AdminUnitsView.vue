@@ -1,5 +1,5 @@
 <script setup>
-import { onMounted, reactive, ref } from 'vue';
+import { computed, onMounted, reactive, ref } from 'vue';
 import { useRouter } from 'vue-router';
 import PageHeader from '../components/ui/PageHeader.vue';
 import AppIcon from '../components/ui/AppIcon.vue';
@@ -8,10 +8,18 @@ import { formatNumber } from '../utils/format.js';
 import { useAuthStore } from '../stores/auth.js';
 import * as unitsApi from '../api/units.js';
 import { listUsers } from '../api/users.js';
+import { useRegionOptions } from '../composables/useRegionOptions.js';
 
 const auth = useAuthStore();
 const router = useRouter();
 
+const {
+  regions,
+  error: regionsError,
+  hasRegions,
+  loadRegions,
+  subdistrictsFor,
+} = useRegionOptions();
 const rows = ref([]);
 const managers = ref([]);
 const loading = ref(true);
@@ -32,6 +40,12 @@ const form = reactive({
   service_schedule: '',
 });
 
+const subdistrictOptions = computed(() => subdistrictsFor(form.district));
+
+function clearSubdistrict() {
+  form.subdistrict = '';
+}
+
 async function loadData() {
   loading.value = true;
   error.value = null;
@@ -39,6 +53,7 @@ async function loadData() {
     const [unitList, managerList] = await Promise.all([
       unitsApi.listUnits({ limit: 100 }),
       listUsers({ role: 'unit_manager', limit: 100 }),
+      loadRegions(),
     ]);
     rows.value = unitList.rows;
     managers.value = managerList.rows;
@@ -54,7 +69,7 @@ async function createUnit() {
   saving.value = true;
   try {
     await unitsApi.createUnit({
-      code: form.code.trim(),
+      code: form.code.trim() || null,
       name: form.name.trim(),
       district: form.district.trim(),
       subdistrict: form.subdistrict.trim(),
@@ -166,9 +181,23 @@ onMounted(loadData);
           class="grid gap-3 rounded-xl border border-line bg-canvas p-4 sm:grid-cols-2"
           @submit.prevent="createUnit"
         >
+          <p
+            v-if="regionsError"
+            class="rounded-xl border border-danger-100 bg-danger-100/60 p-3 text-[12px] text-danger-500 sm:col-span-2"
+          >
+            Daftar wilayah gagal dimuat ({{ regionsError }}). Kecamatan dan kelurahan diisi manual.
+          </p>
           <div>
-            <label for="u-code" class="label">Kode unit</label>
-            <input id="u-code" v-model="form.code" class="input" required />
+            <label for="u-code" class="label">Kode unit (opsional)</label>
+            <input
+              id="u-code"
+              v-model="form.code"
+              class="input"
+              placeholder="Otomatis, mis. JOGLO-RW05-RT03"
+            />
+            <p class="mt-1 text-[11px] text-soft">
+              Kosongkan agar sistem membuat kode dari kelurahan, RW, dan RT.
+            </p>
           </div>
           <div>
             <label for="u-name" class="label">Nama unit</label>
@@ -176,11 +205,41 @@ onMounted(loadData);
           </div>
           <div>
             <label for="u-district" class="label">Kecamatan</label>
-            <input id="u-district" v-model="form.district" class="input" required />
+            <select
+              v-if="hasRegions"
+              id="u-district"
+              v-model="form.district"
+              class="input"
+              required
+              @change="clearSubdistrict"
+            >
+              <option value="" disabled>Pilih kecamatan</option>
+              <option v-for="region in regions" :key="region.district" :value="region.district">
+                {{ region.district }}
+              </option>
+            </select>
+            <input v-else id="u-district" v-model="form.district" class="input" required />
           </div>
           <div>
             <label for="u-subdistrict" class="label">Kelurahan</label>
-            <input id="u-subdistrict" v-model="form.subdistrict" class="input" required />
+            <select
+              v-if="hasRegions"
+              id="u-subdistrict"
+              v-model="form.subdistrict"
+              class="input"
+              required
+              :disabled="!form.district"
+            >
+              <option value="" disabled>Pilih kelurahan</option>
+              <option
+                v-for="subdistrict in subdistrictOptions"
+                :key="subdistrict"
+                :value="subdistrict"
+              >
+                {{ subdistrict }}
+              </option>
+            </select>
+            <input v-else id="u-subdistrict" v-model="form.subdistrict" class="input" required />
           </div>
           <div>
             <label for="u-rw" class="label">RW</label>

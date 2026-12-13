@@ -7,6 +7,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import seaborn as sns
+from scipy.spatial import cKDTree
 from scipy.spatial.distance import cdist
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
@@ -33,6 +34,14 @@ def haversine_matrix_meter(lats1, lons1, lats2, lons2):
     dl = np.radians(np.asarray(lons2, dtype=float))[None, :] - np.radians(np.asarray(lons1, dtype=float))[:, None]
     a = np.sin(dp / 2.0) ** 2 + np.cos(p1) * np.cos(p2) * np.sin(dl / 2.0) ** 2
     return 2.0 * r_bumi * np.arctan2(np.sqrt(a), np.sqrt(np.clip(1.0 - a, 0.0, 1.0)))
+
+
+def latlon_ke_meter_lokal(lats, lons, lat_ref=-6.1683):
+    """Proyeksi equirectangular lokal (meter) untuk percepatan pencarian cKDTree di Jakarta Barat."""
+    r_bumi = 6371000.0
+    x = np.radians(np.asarray(lons, dtype=float)) * r_bumi * np.cos(np.radians(lat_ref))
+    y = np.radians(np.asarray(lats, dtype=float)) * r_bumi
+    return np.column_stack([x, y])
 
 
 # ==============================================================================
@@ -334,17 +343,77 @@ df_jb["jumlah_hidran_presisi_rusak"] = df_jb["jumlah_hidran_presisi_rusak"].fill
 
 
 # ==============================================================================
-# 4. ALGORITMA REKOMENDASI TITIK HIDRAN BARU (GREEDY SPATIAL COVERAGE / MCLP)
+# 4. ALGORITMA REKOMENDASI TITIK HIDRAN BARU (GREEDY MCLP v3.1.0)
+#    Pembaruan v3.1.0:
+#      (a) Bobot urgensi tambahan untuk kedekatan Objek Vital (<= 250 m)
+#      (b) Road-Snapping koordinat usulan ke tepi jaringan jalan raya utama OSM
+#      (c) Atribut jarak permukiman padat ke jalan raya utama (meter)
 # ==============================================================================
+objek_vital_path = os.path.join(postgis_dir, "objek_vital_jakbar.csv")
+jalan_titik_path = os.path.join(postgis_dir, "jalan_utama_jakbar_titik.csv")
+
+df_objek_vital = pd.read_csv(objek_vital_path).fillna("") if os.path.exists(objek_vital_path) else pd.DataFrame()
+df_jalan_titik = pd.read_csv(jalan_titik_path).fillna("") if os.path.exists(jalan_titik_path) else pd.DataFrame()
+
+has_objek_vital = len(df_objek_vital) > 0
+has_jalan_utama = len(df_jalan_titik) > 0
+
+road_tree = None
+road_lats = None
+road_lons = None
+if has_jalan_utama:
+    road_lats = df_jalan_titik["latitude"].astype(float).values
+    road_lons = df_jalan_titik["longitude"].astype(float).values
+    road_xy = latlon_ke_meter_lokal(road_lats, road_lons)
+    road_tree = cKDTree(road_xy)
+
+
+def snap_ke_jalan_utama(lat_asal, lon_asal):
+    """Menggeser (snap) koordinat ke titik terdekat pada jaringan jalan raya utama OSM."""
+    if not has_jalan_utama or road_tree is None:
+        return lat_asal, lon_asal, 0.0, "Belum Tersedia", "tidak_tercatat"
+    q_xy = latlon_ke_meter_lokal([lat_asal], [lon_asal])[0]
+    # Ambil 5 kandidat terdekat dari cKDTree lalu pilih jarak Haversine eksak terkecil
+    _, cand_idxs = road_tree.query(q_xy, k=min(5, len(road_lats)))
+    cand_idxs = np.atleast_1d(cand_idxs)
+    dists = haversine_matrix_meter([lat_asal], [lon_asal], road_lats[cand_idxs], road_lons[cand_idxs])[0]
+    best_local = int(np.argmin(dists))
+    best_idx = int(cand_idxs[best_local])
+    return (
+        float(road_lats[best_idx]),
+        float(road_lons[best_idx]),
+        float(dists[best_local]),
+        str(df_jalan_titik.iloc[best_idx]["nama_jalan"]),
+        str(df_jalan_titik.iloc[best_idx]["kelas_jalan"]),
+    )
+
+
 kel_risk_lookup = df_jb.set_index(["kecamatan", "kelurahan"])[
     ["prediksi_kelas_rf", "probabilitas_risiko_tinggi", "jumlah_hidran", "jumlah_kepadatan"]
 ].to_dict(orient="index")
 
 df_uncov = df_st[df_st["jarak_hidran_terdekat_m"] > 200.0].copy().reset_index(drop=True)
 
+# Pre-komputasi jarak setiap titik api blind spot ke Objek Vital (Gedung Pemerintahan & Cagar Budaya)
+RADIUS_BOBOT_OBJEK_VITAL_M = 250.0
+if has_objek_vital:
+    ov_lats = df_objek_vital["latitude"].astype(float).values
+    ov_lons = df_objek_vital["longitude"].astype(float).values
+    d_uncov_ov = haversine_matrix_meter(
+        df_uncov["latitude"].values, df_uncov["longitude"].values,
+        ov_lats, ov_lons
+    )
+    uncov_min_ov_m = d_uncov_ov.min(axis=1)
+    uncov_nearest_ov_idx = d_uncov_ov.argmin(axis=1)
+    uncov_nearest_ov_kat = df_objek_vital.iloc[uncov_nearest_ov_idx]["kategori_objek"].values
+else:
+    uncov_min_ov_m = np.full(len(df_uncov), 99999.0)
+    uncov_nearest_ov_kat = np.array([""] * len(df_uncov))
+
 # Hitung bobot urgensi per titik api blind spot
 weights = []
-for _, r in df_uncov.iterrows():
+n_blindspot_dekat_ov = 0
+for i_u, r in df_uncov.iterrows():
     kinfo = kel_risk_lookup.get((r["kecamatan"], r["kelurahan"]), {})
     w = 1.0
     if int(r["cluster_st_dbscan"]) != -1:
@@ -359,6 +428,13 @@ for _, r in df_uncov.iterrows():
         w += 0.35  # Kelurahan belum punya hidran resmi 2024 sama sekali
     if float(r["jarak_hidran_terdekat_m"]) >= 1000.0:
         w += 0.30  # Sangat jauh dari hidran eksisting (>= 1 km)
+    # Revisi 2: Tambahan bobot kedekatan Objek Vital (<= 250 m)
+    if uncov_min_ov_m[i_u] <= RADIUS_BOBOT_OBJEK_VITAL_M:
+        n_blindspot_dekat_ov += 1
+        if "Cagar Budaya" in str(uncov_nearest_ov_kat[i_u]):
+            w += 0.40  # Prioritas tinggi perlindungan bangunan cagar budaya / bersejarah
+        else:
+            w += 0.30  # Prioritas perlindungan gedung pemerintahan
     weights.append(w)
 
 df_uncov["bobot_urgensi"] = np.array(weights, dtype=float)
@@ -383,7 +459,7 @@ for rank in range(1, MAX_REKOMENDASI + 1):
 
     best_score = -1.0
     best_group = None
-    best_cand_coord = None
+    best_cand_info = None
 
     for idx_i in rem_indices:
         in_rad = rem_indices[d_uncov_pair[idx_i, rem_indices] <= RADIUS_LAYANAN_M]
@@ -394,17 +470,23 @@ for rank in range(1, MAX_REKOMENDASI + 1):
         c_lat = float(np.sum(uncov_lats[in_rad] * w_grp) / np.sum(w_grp))
         c_lon = float(np.sum(uncov_lons[in_rad] * w_grp) / np.sum(w_grp))
 
-        d_ex = haversine_matrix_meter([c_lat], [c_lon], df_hidran_aktif["latitude"].values, df_hidran_aktif["longitude"].values).min()
+        # Road-snapping ke tepi jalan raya utama yang dapat dilalui truk damkar
+        snap_lat, snap_lon, dist_ke_jalan_m, nama_jalan, kelas_jalan = snap_ke_jalan_utama(c_lat, c_lon)
+
+        d_ex = haversine_matrix_meter(
+            [snap_lat], [snap_lon],
+            df_hidran_aktif["latitude"].values, df_hidran_aktif["longitude"].values
+        ).min()
         if d_ex < 200.0:
             continue
         if selected_coords:
             sel_arr = np.array(selected_coords)
-            d_prev = haversine_matrix_meter([c_lat], [c_lon], sel_arr[:, 0], sel_arr[:, 1]).min()
+            d_prev = haversine_matrix_meter([snap_lat], [snap_lon], sel_arr[:, 0], sel_arr[:, 1]).min()
             if d_prev < MIN_JARAK_ANTAR_USULAN_M:
                 continue
 
-        d_to_c = haversine_matrix_meter([c_lat], [c_lon], uncov_lats[rem_indices], uncov_lons[rem_indices])[0]
-        cov_grp = rem_indices[d_to_c <= RADIUS_LAYANAN_M]
+        d_to_snap = haversine_matrix_meter([snap_lat], [snap_lon], uncov_lats[rem_indices], uncov_lons[rem_indices])[0]
+        cov_grp = rem_indices[d_to_snap <= RADIUS_LAYANAN_M]
         if len(cov_grp) == 0:
             continue
 
@@ -412,25 +494,39 @@ for rank in range(1, MAX_REKOMENDASI + 1):
         if score > best_score:
             best_score = score
             best_group = cov_grp
-            best_cand_coord = (c_lat, c_lon)
+            best_cand_info = (c_lat, c_lon, snap_lat, snap_lon, dist_ke_jalan_m, nama_jalan, kelas_jalan)
 
     if best_group is None:
         break
 
-    c_lat, c_lon = best_cand_coord
-    selected_coords.append([c_lat, c_lon])
+    c_lat, c_lon, snap_lat, snap_lon, dist_ke_jalan_m, nama_jalan, kelas_jalan = best_cand_info
+    selected_coords.append([snap_lat, snap_lon])
     remaining_mask[best_group] = False
 
-    d_grp_to_c = haversine_matrix_meter([c_lat], [c_lon], uncov_lats[best_group], uncov_lons[best_group])[0]
+    d_grp_to_snap = haversine_matrix_meter([snap_lat], [snap_lon], uncov_lats[best_group], uncov_lons[best_group])[0]
     n_cov_200 = int(len(best_group))
-    n_cov_100 = int((d_grp_to_c <= 100.0).sum())
-    rep_idx = best_group[int(np.argmin(d_grp_to_c))]
+    n_cov_100 = int((d_grp_to_snap <= 100.0).sum())
+    rep_idx = best_group[int(np.argmin(d_grp_to_snap))]
     rep_row = df_uncov.iloc[rep_idx]
 
     d_ex_min = float(haversine_matrix_meter(
-        [c_lat], [c_lon],
+        [snap_lat], [snap_lon],
         df_hidran_aktif["latitude"].values, df_hidran_aktif["longitude"].values
     ).min())
+
+    # Analisis kedekatan titik usulan terhadap Objek Vital
+    if has_objek_vital:
+        d_snap_ov = haversine_matrix_meter([snap_lat], [snap_lon], ov_lats, ov_lons)[0]
+        idx_ov_near = int(np.argmin(d_snap_ov))
+        jarak_ov_m = round(float(d_snap_ov[idx_ov_near]), 1)
+        nama_ov_near = str(df_objek_vital.iloc[idx_ov_near]["nama_objek"])
+        kat_ov_near = str(df_objek_vital.iloc[idx_ov_near]["kategori_objek"])
+        jml_ov_300m = int((d_snap_ov <= 300.0).sum())
+    else:
+        jarak_ov_m = 0.0
+        nama_ov_near = "-"
+        kat_ov_near = "-"
+        jml_ov_300m = 0
 
     kec_r = str(rep_row["kecamatan"])
     kel_r = str(rep_row["kelurahan"])
@@ -440,8 +536,11 @@ for rank in range(1, MAX_REKOMENDASI + 1):
 
     alasan_parts = [
         f"Mencakup {n_cov_200} titik kebakaran 2025-2026 di luar radius 200 m",
+        f"di-snap ke tepi {nama_jalan} ({kelas_jalan}, {dist_ke_jalan_m:.1f} m dari pusat titik api permukiman)",
         f"jarak hidran aktif terdekat {d_ex_min:.0f} m"
     ]
+    if jml_ov_300m > 0:
+        alasan_parts.append(f"melindungi {jml_ov_300m} objek vital dalam radius 300 m (terdekat: {nama_ov_near}, {jarak_ov_m:.0f} m)")
     if cluster_vals:
         alasan_parts.append(f"berada pada {klaster_label}")
     if float(kinfo.get("jumlah_hidran", 0)) == 0:
@@ -452,12 +551,21 @@ for rank in range(1, MAX_REKOMENDASI + 1):
         "peringkat_prioritas": rank,
         "kecamatan": kec_r,
         "kelurahan": kel_r,
-        "latitude": round(c_lat, 6),
-        "longitude": round(c_lon, 6),
+        "latitude": round(snap_lat, 6),
+        "longitude": round(snap_lon, 6),
+        "latitude_pusat_permukiman": round(c_lat, 6),
+        "longitude_pusat_permukiman": round(c_lon, 6),
+        "nama_jalan_utama": nama_jalan,
+        "kelas_jalan_utama": kelas_jalan,
+        "jarak_permukiman_ke_jalan_m": round(dist_ke_jalan_m, 1),
         "alamat_referensi": str(rep_row["alamat"]),
         "titik_api_tercakup_200m": n_cov_200,
         "titik_api_tercakup_100m": n_cov_100,
         "jarak_hidran_eksisting_m": round(d_ex_min, 1),
+        "objek_vital_terdekat": nama_ov_near,
+        "kategori_objek_vital_terdekat": kat_ov_near,
+        "jarak_objek_vital_m": jarak_ov_m,
+        "jumlah_objek_vital_300m": jml_ov_300m,
         "klaster_st_dbscan": klaster_label,
         "kelas_risiko_kelurahan": str(kinfo.get("prediksi_kelas_rf", "Sedang")),
         "jumlah_hidran_rekap_2024": int(kinfo.get("jumlah_hidran", 0)),
@@ -491,9 +599,17 @@ with open(os.path.join(out_dir, "rekomendasi_titik_hidran_baru.geojson"), "w", e
 
 total_baru_tercakup = int(df_rekom["titik_api_tercakup_200m"].sum()) if len(df_rekom) > 0 else 0
 cakupan_setelah = n_aman_100 + n_darurat_200 + total_baru_tercakup
-print(f"[4. Rekomendasi Titik Hidran Baru (Greedy MCLP 200m)]")
-print(f"    Usulan terpilih: {len(df_rekom)} titik | Menutup {total_baru_tercakup} titik api blind spot")
-print(f"    Proyeksi cakupan <=200m naik: {(n_aman_100+n_darurat_200)/n_total_fire*100:.2f}% -> {cakupan_setelah/n_total_fire*100:.2f}%")
+rata_snap_m = round(float(df_rekom["jarak_permukiman_ke_jalan_m"].mean()), 1) if len(df_rekom) > 0 else 0.0
+max_snap_m = round(float(df_rekom["jarak_permukiman_ke_jalan_m"].max()), 1) if len(df_rekom) > 0 else 0.0
+usulan_dekat_ov = int((df_rekom["jumlah_objek_vital_300m"] > 0).sum()) if len(df_rekom) > 0 else 0
+
+print(f"[4. Rekomendasi Titik Hidran Baru (Greedy MCLP v3.1.0 + Road-Snapping + Objek Vital)]")
+print(f"    Objek vital dimuat  : {len(df_objek_vital)} lokasi ({n_blindspot_dekat_ov} titik api blind spot <=250m objek vital)")
+print(f"    Titik jalan utama   : {len(df_jalan_titik)} simpul jalan akses damkar")
+print(f"    Usulan terpilih     : {len(df_rekom)} titik | Menutup {total_baru_tercakup} titik api blind spot")
+print(f"    Proyeksi cakupan    : {(n_aman_100+n_darurat_200)/n_total_fire*100:.2f}% -> {cakupan_setelah/n_total_fire*100:.2f}%")
+print(f"    Road-Snapping       : rata-rata {rata_snap_m} m (maks {max_snap_m} m) dari pusat titik api permukiman ke tepi jalan")
+print(f"    Proteksi Objek Vital: {usulan_dekat_ov}/{len(df_rekom)} usulan mencakup objek vital dalam radius 300 m")
 
 
 # ==============================================================================
@@ -539,7 +655,7 @@ for idx, row in df_jb.iterrows():
             "latitude": round(float(row["lat_centroid"]), 6),
             "longitude": round(float(row["lon_centroid"]), 6)
         },
-        "waktu": "2026-03",
+        "waktu": "2026-12",
         "skor": {
             "probabilitas_risiko_tinggi": float(row["probabilitas_risiko_tinggi"]),
             "skor_risiko_komposit": float(row["skor_risiko_komposit"]),
@@ -554,8 +670,8 @@ for idx, row in df_jb.iterrows():
             "usulan_hidran_baru": int(row["jumlah_usulan_hidran_baru"])
         },
         "rekomendasi_pencegahan": row["rekomendasi_pencegahan"].split("; "),
-        "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-        "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+        "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+        "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
     })
 
 with open(os.path.join(out_dir, "skema_risiko_kebakaran_standar_api.json"), "w", encoding="utf-8") as f:
@@ -572,7 +688,10 @@ kec_stats = df_jb.groupby("kecamatan").agg(
 ).reset_index()
 
 penyebab_counts = df_st["penyebab_bencana"].fillna("LAINNYA").value_counts().head(6)
+ov_kat_counts = df_objek_vital["kategori_objek"].value_counts().to_dict() if has_objek_vital else {}
+
 ringkasan_evaluasi = {
+    "versi_program": "3.1.0",
     "st_dbscan": {
         "jumlah_klaster": int(len(set(labels[valid_mask]))),
         "jumlah_titik_valid": int(n_total_fire),
@@ -584,6 +703,16 @@ ringkasan_evaluasi = {
     "feature_importance": {
         feat: round(float(imp), 4)
         for feat, imp in zip(feature_cols, rf_clf.feature_importances_)
+    },
+    "objek_vital_dan_road_snapping": {
+        "total_objek_vital": int(len(df_objek_vital)),
+        "gedung_pemerintahan": int(ov_kat_counts.get("Gedung Pemerintahan", 0)),
+        "cagar_budaya_bersejarah": int(ov_kat_counts.get("Cagar Budaya / Bersejarah", 0)),
+        "total_simpul_jalan_utama": int(len(df_jalan_titik)),
+        "blind_spot_dekat_objek_vital_250m": int(n_blindspot_dekat_ov),
+        "usulan_mencakup_objek_vital_300m": int(usulan_dekat_ov),
+        "rata_jarak_permukiman_ke_jalan_m": rata_snap_m,
+        "maks_jarak_permukiman_ke_jalan_m": max_snap_m
     },
     "cakupan_hidran": {
         "total_hidran_presisi": int(len(df_hidran_pts)),
@@ -631,9 +760,9 @@ plt.savefig(os.path.join(out_dir, "grafik_evaluasi_random_forest_jakbar.png"), d
 plt.close()
 
 print("=" * 72)
-print("Tahap 2A Selesai! File baru di folder 04_models_and_reports:")
-print("  - rekomendasi_titik_hidran_baru.csv & .geojson")
+print("Pemodelan v3.1.0 Selesai! File diperbarui di folder 04_models_and_reports:")
+print("  - rekomendasi_titik_hidran_baru.csv & .geojson (road-snapped + objek vital)")
 print("  - ringkasan_evaluasi_dan_grafik.json")
-print("  - dataset_rf_jakbar_56_kelurahan_zscore_hasil.csv (diperbarui)")
-print("  - hotspot_clusters_jakbar.geojson (diperkaya jarak hidran)")
-print("  - grafik_evaluasi_random_forest_jakbar.png (diperbarui)")
+print("  - dataset_rf_jakbar_56_kelurahan_zscore_hasil.csv")
+print("  - hotspot_clusters_jakbar.geojson")
+print("  - grafik_evaluasi_random_forest_jakbar.png")

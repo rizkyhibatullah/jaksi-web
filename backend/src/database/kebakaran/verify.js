@@ -19,6 +19,9 @@ const EXPECTED = {
   hidranPresisiRusak: 1,
   rekomendasi: 20,
   pos: 21,
+  objekVital: 497,
+  objekVitalPemerintahan: 477,
+  objekVitalCagarBudaya: 20,
 };
 
 async function count(query, params = []) {
@@ -109,6 +112,41 @@ async function main() {
     await count('SELECT count(*) FROM tb_rekomendasi_hidran_baru'),
     EXPECTED.rekomendasi,
   ]);
+  checks.push([
+    'Rekomendasi tanpa atribut road-snapping',
+    await count(
+      `SELECT count(*) FROM tb_rekomendasi_hidran_baru
+       WHERE latitude_pusat_permukiman IS NULL
+          OR longitude_pusat_permukiman IS NULL
+          OR nama_jalan_utama IS NULL
+          OR kelas_jalan_utama IS NULL
+          OR jarak_permukiman_ke_jalan_m IS NULL
+          OR objek_vital_terdekat IS NULL
+          OR kategori_objek_vital_terdekat IS NULL
+          OR jarak_objek_vital_m IS NULL
+          OR jumlah_objek_vital_300m IS NULL`,
+    ),
+    0,
+  ]);
+  checks.push([
+    'Objek vital',
+    await count('SELECT count(*) FROM tb_objek_vital_jakbar'),
+    EXPECTED.objekVital,
+  ]);
+  checks.push([
+    'Objek vital gedung pemerintahan',
+    await count(
+      "SELECT count(*) FROM tb_objek_vital_jakbar WHERE kategori_objek = 'Gedung Pemerintahan'",
+    ),
+    EXPECTED.objekVitalPemerintahan,
+  ]);
+  checks.push([
+    'Objek vital cagar budaya',
+    await count(
+      "SELECT count(*) FROM tb_objek_vital_jakbar WHERE kategori_objek = 'Cagar Budaya / Bersejarah'",
+    ),
+    EXPECTED.objekVitalCagarBudaya,
+  ]);
   checks.push(['Pos pemadam', await count('SELECT count(*) FROM tb_pos_pemadam_aktif'), EXPECTED.pos]);
   checks.push([
     'Pos dengan koordinat perkiraan',
@@ -158,7 +196,8 @@ async function main() {
        + (SELECT count(*) FROM tb_hotspot_stdbscan WHERE geom IS NULL OR ST_IsEmpty(geom))
        + (SELECT count(*) FROM tb_pos_pemadam_aktif WHERE geom IS NOT NULL AND ST_IsEmpty(geom))
        + (SELECT count(*) FROM tb_titik_hidran_presisi WHERE geom IS NULL OR ST_IsEmpty(geom))
-       + (SELECT count(*) FROM tb_rekomendasi_hidran_baru WHERE geom IS NULL OR ST_IsEmpty(geom))`,
+       + (SELECT count(*) FROM tb_rekomendasi_hidran_baru WHERE geom IS NULL OR ST_IsEmpty(geom))
+       + (SELECT count(*) FROM tb_objek_vital_jakbar WHERE geom IS NULL OR ST_IsEmpty(geom))`,
     ),
     0,
   ]);

@@ -1,4 +1,5 @@
 {
+  "versi_program": "3.1.0",
   "st_dbscan": {
     "jumlah_klaster": 4,
     "jumlah_titik_valid": 225,
@@ -27,6 +28,16 @@
     "jumlah_pos_damkar": 0.0331,
     "indeks_beban_penduduk_hidran": 0.1719
   },
+  "objek_vital_dan_road_snapping": {
+    "total_objek_vital": 497,
+    "gedung_pemerintahan": 477,
+    "cagar_budaya_bersejarah": 20,
+    "total_simpul_jalan_utama": 95481,
+    "blind_spot_dekat_objek_vital_250m": 99,
+    "usulan_mencakup_objek_vital_300m": 11,
+    "rata_jarak_permukiman_ke_jalan_m": 54.4,
+    "maks_jarak_permukiman_ke_jalan_m": 185.1
+  },
   "cakupan_hidran": {
     "total_hidran_presisi": 141,
     "hidran_non_rusak": 140,
@@ -48,8 +59,8 @@
     "persen_blind_spot_gt200m": 88.89,
     "median_jarak_hidran_m": 741.8,
     "jumlah_usulan_hidran_baru": 20,
-    "titik_api_baru_tercakup_200m": 42,
-    "proyeksi_persen_tercakup_setelah_usulan": 29.78
+    "titik_api_baru_tercakup_200m": 43,
+    "proyeksi_persen_tercakup_setelah_usulan": 30.22
   },
   "perbandingan_kecamatan": [
     {
@@ -59,7 +70,7 @@
       "hidran_rekap_2024": 14.0,
       "hidran_presisi_terpetakan": 32,
       "titik_api_blind_spot": 43,
-      "usulan_hidran_baru": 5
+      "usulan_hidran_baru": 6
     },
     {
       "kecamatan": "GROGOL PETAMBURAN",
@@ -77,7 +88,7 @@
       "hidran_rekap_2024": 2.0,
       "hidran_presisi_terpetakan": 14,
       "titik_api_blind_spot": 38,
-      "usulan_hidran_baru": 8
+      "usulan_hidran_baru": 7
     },
     {
       "kecamatan": "KEBON JERUK",
@@ -86,7 +97,7 @@
       "hidran_rekap_2024": 17.0,
       "hidran_presisi_terpetakan": 6,
       "titik_api_blind_spot": 26,
-      "usulan_hidran_baru": 1
+      "usulan_hidran_baru": 0
     },
     {
       "kecamatan": "KEMBANGAN",
@@ -95,7 +106,7 @@
       "hidran_rekap_2024": 2.0,
       "hidran_presisi_terpetakan": 3,
       "titik_api_blind_spot": 35,
-      "usulan_hidran_baru": 3
+      "usulan_hidran_baru": 4
     },
     {
       "kecamatan": "PALMERAH",

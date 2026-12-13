@@ -124,6 +124,16 @@ function buildRekomendasiRecords(rows) {
       alamat_referensi: String(row.alamat_referensi ?? '').trim() || null,
       latitude,
       longitude,
+      latitude_pusat_permukiman: toNumber(row.latitude_pusat_permukiman),
+      longitude_pusat_permukiman: toNumber(row.longitude_pusat_permukiman),
+      nama_jalan_utama: String(row.nama_jalan_utama ?? '').trim() || null,
+      kelas_jalan_utama: String(row.kelas_jalan_utama ?? '').trim() || null,
+      jarak_permukiman_ke_jalan_m: toNumber(row.jarak_permukiman_ke_jalan_m),
+      objek_vital_terdekat: String(row.objek_vital_terdekat ?? '').trim() || null,
+      kategori_objek_vital_terdekat:
+        String(row.kategori_objek_vital_terdekat ?? '').trim() || null,
+      jarak_objek_vital_m: toNumber(row.jarak_objek_vital_m),
+      jumlah_objek_vital_300m: toInt(row.jumlah_objek_vital_300m),
       titik_api_tercakup_200m: toInt(row.titik_api_tercakup_200m) ?? 0,
       titik_api_tercakup_100m: toInt(row.titik_api_tercakup_100m) ?? 0,
       jarak_hidran_eksisting_m: toNumber(row.jarak_hidran_eksisting_m),
@@ -137,6 +147,33 @@ function buildRekomendasiRecords(rows) {
   });
 }
 
+function buildObjekVitalRecords(rows) {
+  return rows.map((row) => {
+    const latitude = toNumber(row.latitude);
+    const longitude = toNumber(row.longitude);
+    if (latitude === null || longitude === null) {
+      throw new Error(`Koordinat objek vital ${row.id_objek} tidak valid.`);
+    }
+    const idObjek = String(row.id_objek ?? '').trim();
+    if (!idObjek) {
+      throw new Error('Objek vital tanpa id_objek ditemukan.');
+    }
+    return {
+      id_objek: idObjek,
+      kecamatan: String(row.kecamatan ?? '').trim().toUpperCase(),
+      kelurahan: String(row.kelurahan ?? '').trim().toUpperCase(),
+      nama_objek: String(row.nama_objek ?? '').trim(),
+      kategori_objek: String(row.kategori_objek ?? '').trim(),
+      subkategori_osm: String(row.subkategori_osm ?? '').trim() || null,
+      alamat: String(row.alamat ?? '').trim() || null,
+      latitude,
+      longitude,
+      sumber_data: String(row.sumber_data ?? '').trim() || null,
+      osm_id: String(row.osm_id ?? '').trim() || null,
+    };
+  });
+}
+
 async function main() {
   const risiko = readJson('skema_risiko_kebakaran_standar_api.json');
   const hotspot = readJson('hotspot_clusters_jakbar.geojson');
@@ -145,6 +182,7 @@ async function main() {
   const hidranRows = readCsvObjects(path.join(DATA_DIR, 'rekap_hidran_jakbar_2024.csv'));
   const hidranPresisiRows = readCsvObjects(path.join(DATA_DIR, 'titik_hidran_jakbar_presisi.csv'));
   const rekomendasiRows = readCsvObjects(path.join(DATA_DIR, 'rekomendasi_titik_hidran_baru.csv'));
+  const objekVitalRows = readCsvObjects(path.join(DATA_DIR, 'objek_vital_jakbar.csv'));
 
   const centroidByWilayah = new Map();
   const risikoRecords = risiko.map((item) => {
@@ -210,6 +248,7 @@ async function main() {
 
   const hidranPresisiRecords = buildHidranPresisiRecords(hidranPresisiRows);
   const rekomendasiRecords = buildRekomendasiRecords(rekomendasiRows);
+  const objekVitalRecords = buildObjekVitalRecords(objekVitalRows);
   const posRecords = buildPosRecords(posRows, centroidByWilayah);
 
   const totalHidran = hidranRecords.reduce((sum, row) => sum + row.jumlah_unit, 0);
@@ -240,7 +279,7 @@ async function main() {
         jumlah_noise: noiseCount,
         silhouette_coefficient: stEval.silhouette_coefficient ?? 0.5926,
       },
-      sumber: 'Laporan ST-DBSCAN modul kebakaran Jakarta Barat v3',
+      sumber: 'Laporan ST-DBSCAN modul kebakaran Jakarta Barat v3.1',
     },
     {
       kunci: 'evaluasi_random_forest',
@@ -258,7 +297,12 @@ async function main() {
         },
         metodologi: '5-Fold Stratified CV Pipeline Bebas Target Leakage',
       },
-      sumber: 'Laporan evaluasi Random Forest modul kebakaran Jakarta Barat v3',
+      sumber: 'Laporan evaluasi Random Forest modul kebakaran Jakarta Barat v3.1',
+    },
+    {
+      kunci: 'objek_vital_dan_road_snapping',
+      nilai: evaluasi.objek_vital_dan_road_snapping ?? {},
+      sumber: 'Ekstraksi objek vital OSM dan road-snapping usulan hidran modul kebakaran Jakarta Barat v3.1',
     },
     {
       kunci: 'infrastruktur_mitigasi',
@@ -270,18 +314,19 @@ async function main() {
         hidran_presisi_belum_verifikasi: hidranPresisiPerluVerifikasi,
         usulan_hidran_baru_mclp: rekomendasiRecords.length,
         pos_pemadam_aktif: posRecords.length,
+        total_objek_vital_terpetakan: objekVitalRecords.length,
       },
-      sumber: 'Rekap hidran 2024, hidran presisi OSM/Street View, usulan MCLP, dan inventaris pos pemadam',
+      sumber: 'Rekap hidran 2024, hidran presisi OSM/Street View, usulan MCLP, objek vital OSM, dan inventaris pos pemadam',
     },
     {
       kunci: 'cakupan_radius_hidran',
       nilai: cakupan,
-      sumber: 'Analisis radius hidran aktif 100 m dan 200 m modul kebakaran Jakarta Barat v3',
+      sumber: 'Analisis radius hidran aktif 100 m dan 200 m modul kebakaran Jakarta Barat v3.1',
     },
     {
       kunci: 'evaluasi_grafik',
       nilai: evaluasi,
-      sumber: 'ringkasan_evaluasi_dan_grafik.json modul kebakaran Jakarta Barat v3',
+      sumber: 'ringkasan_evaluasi_dan_grafik.json modul kebakaran Jakarta Barat v3.1',
     },
     {
       kunci: 'provenance',
@@ -292,8 +337,11 @@ async function main() {
           'Koordinat pos pemadam adalah perkiraan berbasis centroid kelurahan, bukan lokasi asli dari sumber.',
         catatan_hidran_presisi:
           '141 titik hidran presisi berasal dari OSM dan verifikasi Street View; 53 titik masih perlu verifikasi, 1 titik rusak.',
+        catatan_objek_vital:
+          `${objekVitalRecords.length} objek vital berasal dari OpenStreetMap (Overpass API); objek terdekat dipakai sebagai bobot usulan hidran.`,
         standar_radius_hidran_m: { zona_aman: 100, batas_darurat: 200 },
-        metode_rekomendasi: 'Greedy Spatial Coverage / MCLP radius 200 m',
+        metode_rekomendasi:
+          'Greedy Spatial Coverage / MCLP v3.1.0 radius 200 m dengan road-snapping dan bobot objek vital',
       },
       sumber: 'data-gis/kebakaran/README.md',
     },
@@ -305,7 +353,7 @@ async function main() {
     await client.query(
       `TRUNCATE tb_kebakaran_metadata, tb_risiko_kelurahan_rf, tb_hotspot_stdbscan,
          tb_rekap_hidran_2024, tb_pos_pemadam_aktif, tb_titik_hidran_presisi,
-         tb_rekomendasi_hidran_baru RESTART IDENTITY`,
+         tb_rekomendasi_hidran_baru, tb_objek_vital_jakbar RESTART IDENTITY`,
     );
 
     await runStatements(
@@ -483,8 +531,44 @@ async function main() {
           'skor_urgensi_mentah',
           'skor_urgensi_100',
           'alasan_rekomendasi',
+          'latitude_pusat_permukiman',
+          'longitude_pusat_permukiman',
+          'nama_jalan_utama',
+          'kelas_jalan_utama',
+          'jarak_permukiman_ke_jalan_m',
+          'objek_vital_terdekat',
+          'kategori_objek_vital_terdekat',
+          'jarak_objek_vital_m',
+          'jumlah_objek_vital_300m',
         ],
         rekomendasiRecords,
+      ),
+    );
+
+    await runStatements(
+      client,
+      buildBatches(
+        'tb_objek_vital_jakbar',
+        [
+          'id_objek',
+          'kecamatan',
+          'kelurahan',
+          'nama_objek',
+          'kategori_objek',
+          'subkategori_osm',
+          'alamat',
+          'latitude',
+          'longitude',
+          {
+            column: 'geom',
+            params: (row) => [row.longitude, row.latitude],
+            expr: ([longitude, latitude]) =>
+              `ST_SetSRID(ST_MakePoint(${longitude}, ${latitude}), 4326)`,
+          },
+          'sumber_data',
+          'osm_id',
+        ],
+        objekVitalRecords,
       ),
     );
 
@@ -524,7 +608,8 @@ async function main() {
     console.log(`- ${hotspotRecords.length} titik hotspot (${clusterCount} klaster, ${noiseCount} noise)`);
     console.log(`- ${hidranRecords.length} baris rekap hidran (${totalHidran} unit)`);
     console.log(`- ${hidranPresisiRecords.length} titik hidran presisi`);
-    console.log(`- ${rekomendasiRecords.length} usulan hidran baru`);
+    console.log(`- ${rekomendasiRecords.length} usulan hidran baru (road-snapped)`);
+    console.log(`- ${objekVitalRecords.length} objek vital`);
     console.log(`- ${posRecords.length} pos pemadam aktif`);
     const approx = posRecords.filter((row) => row.koordinat_status === 'approx_centroid').length;
     console.log(`- ${approx} pos memakai koordinat perkiraan, ${posRecords.length - approx} tanpa koordinat`);

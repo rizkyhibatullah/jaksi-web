@@ -4,6 +4,10 @@ function buildFilter(conditions) {
   return conditions.length > 0 ? `WHERE ${conditions.join(' AND ')}` : '';
 }
 
+function countMap(rows) {
+  return Object.fromEntries(rows.map((row) => [row.label, row.jumlah]));
+}
+
 const HIDRAN_SELECT = `
   SELECT id_hidran, kecamatan, kelurahan, nama_lokasi, alamat, tipe_hidran,
          kategori_akses, latitude, longitude, kondisi, sumber_data,
@@ -16,8 +20,17 @@ const REKOMENDASI_SELECT = `
          alamat_referensi, latitude, longitude, titik_api_tercakup_200m,
          titik_api_tercakup_100m, jarak_hidran_eksisting_m, klaster_st_dbscan,
          kelas_risiko_kelurahan, jumlah_hidran_rekap_2024, skor_urgensi_mentah,
-         skor_urgensi_100, alasan_rekomendasi
+         skor_urgensi_100, alasan_rekomendasi, latitude_pusat_permukiman,
+         longitude_pusat_permukiman, nama_jalan_utama, kelas_jalan_utama,
+         jarak_permukiman_ke_jalan_m, objek_vital_terdekat,
+         kategori_objek_vital_terdekat, jarak_objek_vital_m, jumlah_objek_vital_300m
   FROM tb_rekomendasi_hidran_baru
+`;
+
+const OBJEK_VITAL_SELECT = `
+  SELECT id_objek, kecamatan, kelurahan, nama_objek, kategori_objek,
+         subkategori_osm, alamat, latitude, longitude, sumber_data, osm_id
+  FROM tb_objek_vital_jakbar
 `;
 
 export async function getMetadata() {
@@ -354,6 +367,50 @@ export async function findRekomendasiHidran({ kecamatan, topN = 20 }) {
     params,
   );
   return rows;
+}
+
+export async function findObjekVital({ kecamatan, kategoriObjek }) {
+  const conditions = [];
+  const params = [];
+  if (kecamatan) {
+    params.push(kecamatan);
+    conditions.push(`kecamatan = $${params.length}`);
+  }
+  if (kategoriObjek) {
+    params.push(`%${kategoriObjek}%`);
+    conditions.push(`kategori_objek ILIKE $${params.length}`);
+  }
+
+  const { rows } = await kebakaranPool.query(
+    `${OBJEK_VITAL_SELECT}
+     ${buildFilter(conditions)}
+     ORDER BY kecamatan, kelurahan, nama_objek`,
+    params,
+  );
+  return rows;
+}
+
+export async function getDistribusiObjekVital() {
+  const [total, kategori, kecamatan] = await Promise.all([
+    kebakaranPool.query('SELECT count(*)::int AS total FROM tb_objek_vital_jakbar'),
+    kebakaranPool.query(
+      `SELECT kategori_objek AS label, count(*)::int AS jumlah
+       FROM tb_objek_vital_jakbar
+       GROUP BY kategori_objek
+       ORDER BY kategori_objek`,
+    ),
+    kebakaranPool.query(
+      `SELECT kecamatan AS label, count(*)::int AS jumlah
+       FROM tb_objek_vital_jakbar
+       GROUP BY kecamatan
+       ORDER BY kecamatan`,
+    ),
+  ]);
+  return {
+    total: total.rows[0].total,
+    per_kategori: countMap(kategori.rows),
+    per_kecamatan: countMap(kecamatan.rows),
+  };
 }
 
 export async function getDistribusiHidranPresisi() {

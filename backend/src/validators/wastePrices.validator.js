@@ -14,6 +14,14 @@ const dateRule = (field) =>
 
 export const priceDateQueryRules = [dateRule('date')];
 
+export const newsQueryRules = [
+  query('limit')
+    .optional()
+    .isInt({ min: 1 })
+    .withMessage('limit harus bilangan bulat positif.')
+    .toInt(),
+];
+
 export const marginQueryRules = [dateRule('date'), dateRule('date_from'), dateRule('date_to')];
 
 export const priceHistoryRules = [

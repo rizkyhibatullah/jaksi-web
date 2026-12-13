@@ -13,6 +13,16 @@ function geometryExpression(column, simplifyPlaceholder) {
   )::jsonb`;
 }
 
+export async function listRegions() {
+  const { rows } = await pool.query(
+    `SELECT district, name
+     FROM administrative_boundaries
+     WHERE administrative_level = 'kelurahan'
+     ORDER BY district, name`,
+  );
+  return rows;
+}
+
 export async function boundariesGeoJson(simplify) {
   const { rows } = await pool.query(
     `SELECT jsonb_build_object(

@@ -1,5 +1,6 @@
 import { HttpError, notFoundError, validationError } from '../utils/httpError.js';
 import * as repository from '../repositories/adminVerification.repository.js';
+import { resolveRegion } from './region.service.js';
 
 function missingField(field) {
   return validationError([{ field, message: 'Isi minimal satu field untuk diperbarui.' }]);
@@ -44,13 +45,18 @@ export async function createFacility({
     ]);
   }
 
+  const region = await resolveRegion(
+    normalizeOptionalText(district),
+    normalizeOptionalText(subdistrict),
+  );
+
   return repository.createFacility({
     facilityCode: normalizedCode,
     name: String(name).trim(),
     facilityType,
     address: normalizeOptionalText(address),
-    district: normalizeOptionalText(district),
-    subdistrict: normalizeOptionalText(subdistrict),
+    district: region.district,
+    subdistrict: region.subdistrict,
     latitude: hasLatitude ? Number(latitude) : null,
     longitude: hasLongitude ? Number(longitude) : null,
     operationalStatus: operationalStatus ?? 'active',
@@ -103,15 +109,21 @@ export async function updateFacility(id, changes) {
     }
   }
 
+  const nextDistrict =
+    changes.district === undefined ? existing.district : normalizeOptionalText(changes.district);
+  const nextSubdistrict =
+    changes.subdistrict === undefined
+      ? existing.subdistrict
+      : normalizeOptionalText(changes.subdistrict);
+  const region = await resolveRegion(nextDistrict, nextSubdistrict);
+
   const facility = await repository.updateFacilityDetails(id, {
     name: changes.name === undefined ? undefined : String(changes.name).trim(),
     facility_type: changes.facilityType,
     address:
       changes.address === undefined ? undefined : normalizeOptionalText(changes.address),
-    district:
-      changes.district === undefined ? undefined : normalizeOptionalText(changes.district),
-    subdistrict:
-      changes.subdistrict === undefined ? undefined : normalizeOptionalText(changes.subdistrict),
+    district: region.district,
+    subdistrict: region.subdistrict,
     operational_status: changes.operationalStatus,
     price_data_status: changes.priceDataStatus,
     latitude:

@@ -15,6 +15,7 @@ import {
   getAnalisisJarakMitigasi,
   getHidranPresisi,
   getHotspotStdbscan,
+  getObjekVital,
   getPosPemadam,
   getRekomendasiHidranBaru,
   getRingkasanKebakaran,
@@ -43,6 +44,7 @@ const {
     boundaries,
     hidranPresisi,
     rekomendasi,
+    objekVital,
     statistik,
   ] = await Promise.all([
     getRingkasanKebakaran(),
@@ -53,6 +55,7 @@ const {
     getBoundaries({ simplify: 30 }),
     getHidranPresisi(),
     getRekomendasiHidranBaru({ top_n: 20 }),
+    getObjekVital(),
     getStatistikKebakaran(),
   ]);
   return {
@@ -64,6 +67,7 @@ const {
     boundaries,
     hidranPresisi,
     rekomendasi,
+    objekVital,
     statistik,
   };
 });
@@ -77,6 +81,7 @@ const showHotspots = ref(true);
 const showPos = ref(true);
 const showHidran = ref(true);
 const showRekomendasi = ref(true);
+const showObjekVital = ref(true);
 const showRadius = ref(false);
 const selectedId = ref(null);
 const selectedHidranId = ref(null);
@@ -88,6 +93,7 @@ const allPos = computed(() => data.value?.pos ?? []);
 const allAnalisis = computed(() => data.value?.analisis ?? []);
 const allHidran = computed(() => data.value?.hidranPresisi ?? []);
 const allRekomendasi = computed(() => data.value?.rekomendasi ?? []);
+const allObjekVital = computed(() => data.value?.objekVital ?? []);
 const stats = computed(() => data.value?.overview?.ringkasan ?? null);
 
 const kecamatanOptions = computed(() => {
@@ -137,6 +143,10 @@ const filteredHidran = computed(() =>
 
 const filteredRekomendasi = computed(() =>
   allRekomendasi.value.filter((row) => kecamatan.value === 'ALL' || row.kecamatan === kecamatan.value),
+);
+
+const filteredObjekVital = computed(() =>
+  allObjekVital.value.filter((row) => kecamatan.value === 'ALL' || row.kecamatan === kecamatan.value),
 );
 
 const filteredAnalisis = computed(() =>
@@ -214,6 +224,7 @@ function resetFilters() {
   showPos.value = true;
   showHidran.value = true;
   showRekomendasi.value = true;
+  showObjekVital.value = true;
   showRadius.value = false;
   clearSelection();
 }
@@ -259,7 +270,7 @@ onMounted(load);
   <div>
     <PageHeader
       title="Pencegahan Kebakaran"
-      subtitle="Peta risiko kebakaran kelurahan, klaster hotspot ST-DBSCAN, pos pemadam, hidran presisi, dan usulan hidran baru Jakarta Barat."
+      subtitle="Peta risiko kebakaran kelurahan, klaster hotspot ST-DBSCAN, pos pemadam, hidran presisi, objek vital, dan usulan hidran baru Jakarta Barat."
     >
       <template #actions>
         <StatusPill tone="muted">Data precomputed</StatusPill>
@@ -370,6 +381,10 @@ onMounted(load);
                 Usulan
               </label>
               <label class="flex cursor-pointer items-center gap-2 text-[12px] font-medium text-navy-700">
+                <input v-model="showObjekVital" type="checkbox" class="h-4 w-4 rounded border-line text-brand-500 focus:ring-brand-400" />
+                Objek vital
+              </label>
+              <label class="flex cursor-pointer items-center gap-2 text-[12px] font-medium text-navy-700">
                 <input v-model="showRadius" type="checkbox" class="h-4 w-4 rounded border-line text-brand-500 focus:ring-brand-400" />
                 Radius
               </label>
@@ -404,7 +419,8 @@ onMounted(load);
                   {{ formatNumber(filteredPos.length) }} pos pemadam.
                 </p>
                 <p class="card-sub">
-                  {{ formatNumber(filteredHidran.length) }} hidran presisi dan
+                  {{ formatNumber(filteredHidran.length) }} hidran presisi,
+                  {{ formatNumber(filteredObjekVital.length) }} objek vital, dan
                   {{ formatNumber(filteredRekomendasi.length) }} usulan hidran baru.
                 </p>
               </div>
@@ -418,11 +434,13 @@ onMounted(load);
                 :pos="filteredPos"
                 :hidran-presisi="filteredHidran"
                 :rekomendasi-hidran="filteredRekomendasi"
+                :objek-vital="filteredObjekVital"
                 :show-boundaries="showBoundaries"
                 :show-hotspots="showHotspots"
                 :show-pos="showPos"
                 :show-hidran="showHidran"
                 :show-rekomendasi="showRekomendasi"
+                :show-objek-vital="showObjekVital"
                 :show-radius="showRadius"
                 :selected-id="selectedId"
                 :selected-hidran-id="selectedHidranId"
@@ -516,7 +534,8 @@ onMounted(load);
             Data risiko berasal dari pemodelan Random Forest bebas target leakage dan klaster hotspot ST-DBSCAN yang sudah dihitung sebelumnya.
             141 hidran presisi berasal dari OSM dan verifikasi Street View; 53 titik masih perlu verifikasi lapangan dan 1 titik rusak.
             Jarak pada modul ini bukan jarak tempuh; posisi pos merupakan perkiraan dari centroid kelurahan.
-            Radius 100 m/200 m juga dihitung sebagai jarak garis lurus. Usulan hidran baru berasal dari Greedy MCLP radius 200 m.
+            Radius 100 m/200 m juga dihitung sebagai jarak garis lurus. Usulan hidran baru v3.1 berasal dari Greedy MCLP radius 200 m
+            yang di-snap ke jalan utama dan diberi bobot kedekatan objek vital (497 objek OSM).
           </p>
         </div>
       </div>

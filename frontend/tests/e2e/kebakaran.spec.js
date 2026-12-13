@@ -50,11 +50,16 @@ test.describe('pencegahan kebakaran', () => {
     await expect(page.getByText('Grafik dan analisis kebijakan')).toBeVisible();
     await expect(page.getByText('Intensitas kebakaran vs ketersediaan hidran')).toBeVisible();
     await expect(page.getByText('Cakupan jangkauan hidran')).toBeVisible();
+    await expect(page.getByLabel('Objek vital')).toBeChecked();
+    await expect(page.getByText(/497 objek vital/)).toBeVisible();
 
     await page.getByRole('button', { name: 'Usulan hidran' }).click();
     await expect(page.getByText('#1 PEGADUNGAN')).toBeVisible();
     await page.getByRole('button', { name: /#1 PEGADUNGAN/ }).click();
     await expect(page.getByRole('heading', { name: 'Usulan Hidran #1' })).toBeVisible();
+    await expect(page.getByText('Snap jalan utama')).toBeVisible();
+    await expect(page.getByText('Jalan Permata Taman Palem').first()).toBeVisible();
+    await expect(page.getByText('Objek vital terdekat', { exact: true })).toBeVisible();
     await page.getByRole('button', { name: 'Tutup detail' }).click();
     await expect(page.getByRole('heading', { name: 'Usulan Hidran #1' })).toHaveCount(0);
 

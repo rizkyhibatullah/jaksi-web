@@ -116,6 +116,7 @@ export async function getRingkasanEksekutif() {
     metadata,
     statistik_kejadian: metadata.statistik_kejadian?.nilai ?? null,
     evaluasi_random_forest: metadata.evaluasi_random_forest?.nilai ?? null,
+    objek_vital_dan_road_snapping: metadata.objek_vital_dan_road_snapping?.nilai ?? null,
     infrastruktur_mitigasi: metadata.infrastruktur_mitigasi?.nilai ?? null,
     cakupan_radius_hidran: cakupan,
     ringkasan: {
@@ -135,6 +136,8 @@ export async function getRingkasanEksekutif() {
       hidran_presisi_rusak: ringkasan.hidranPresisi.rusak,
       hidran_presisi_perlu_verifikasi: ringkasan.hidranPresisi.perlu_verifikasi,
       total_usulan_hidran_baru: ringkasan.rekomendasi.total,
+      total_objek_vital:
+        metadata.infrastruktur_mitigasi?.nilai?.total_objek_vital_terpetakan ?? null,
       total_blind_spot_200m: ringkasan.hotspot.blind_spot,
       persen_blind_spot_200m: cakupan.persen_blind_spot_gt200m,
       median_jarak_hidran_m: cakupan.median_jarak_hidran_m,
@@ -225,18 +228,44 @@ export async function getRekomendasiHidran(filters) {
     meta: {
       total: rows.length,
       top_n: topN,
-      metode: 'Greedy Spatial Coverage / MCLP radius 200 m',
+      metode:
+        'Greedy Spatial Coverage / MCLP v3.1.0 radius 200 m (road-snapped + bobot objek vital)',
+    },
+  };
+}
+
+export async function getObjekVital(filters) {
+  const rows = await kebakaranRepository.findObjekVital({
+    kecamatan: normalizeWilayah(filters.kecamatan),
+    kategoriObjek: filters.kategoriObjek ? String(filters.kategoriObjek).trim() : null,
+  });
+
+  const ringkasanKategori = {};
+  const ringkasanKecamatan = {};
+  for (const row of rows) {
+    ringkasanKategori[row.kategori_objek] = (ringkasanKategori[row.kategori_objek] ?? 0) + 1;
+    ringkasanKecamatan[row.kecamatan] = (ringkasanKecamatan[row.kecamatan] ?? 0) + 1;
+  }
+
+  return {
+    rows,
+    meta: {
+      total: rows.length,
+      ringkasan_kategori: ringkasanKategori,
+      ringkasan_kecamatan: ringkasanKecamatan,
     },
   };
 }
 
 export async function getStatistikGrafik() {
-  const [metadataRows, distribusi, topBlindSpot, cakupanRow] = await Promise.all([
-    kebakaranRepository.getMetadata(),
-    kebakaranRepository.getDistribusiHidranPresisi(),
-    kebakaranRepository.getTopBlindSpot(10),
-    kebakaranRepository.getCakupanHidran(),
-  ]);
+  const [metadataRows, distribusi, distribusiObjekVital, topBlindSpot, cakupanRow] =
+    await Promise.all([
+      kebakaranRepository.getMetadata(),
+      kebakaranRepository.getDistribusiHidranPresisi(),
+      kebakaranRepository.getDistribusiObjekVital(),
+      kebakaranRepository.getTopBlindSpot(10),
+      kebakaranRepository.getCakupanHidran(),
+    ]);
 
   const metadata = metadataMap(metadataRows);
   const evaluasi = metadata.evaluasi_grafik?.nilai ?? {};
@@ -253,6 +282,7 @@ export async function getStatistikGrafik() {
       per_kondisi: counts.kondisi,
       per_akses: counts.akses,
     },
+    distribusi_objek_vital: distribusiObjekVital,
     top_10_kelurahan_blind_spot: topBlindSpot,
     cakupan_hidran: cakupan,
   };

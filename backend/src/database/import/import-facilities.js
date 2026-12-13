@@ -45,7 +45,9 @@ async function main() {
   const client = await pool.connect();
   try {
     await client.query('BEGIN');
-    await client.query('TRUNCATE facilities RESTART IDENTITY CASCADE');
+    // Jangan TRUNCATE ... CASCADE: cascade menjalar ke waste_units lalu
+    // balance_entries yang bersifat append-only dan menolak TRUNCATE.
+    await client.query('DELETE FROM facilities');
     const statements = buildBatches(
       'facilities',
       [

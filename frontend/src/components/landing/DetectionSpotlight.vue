@@ -59,7 +59,7 @@ const groups = computed(() => {
   <section class="border-b border-line bg-paper">
     <div class="mx-auto grid max-w-[1200px] gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[0.85fr_1.15fr] lg:items-center lg:gap-16 lg:px-8 lg:py-20">
       <div v-reveal>
-        <LandingSectionLabel index="03" label="Deteksi sampah" />
+        <LandingSectionLabel index="04" label="Deteksi sampah" />
         <h2 class="mt-2 max-w-md font-serif text-[31px] leading-tight tracking-tight text-navy-700 sm:text-[38px]">
           Satu foto, lima belas kelas.
         </h2>

@@ -1,7 +1,8 @@
 <script setup>
-import { computed, reactive, ref, watch } from 'vue';
+import { computed, onMounted, reactive, ref, watch } from 'vue';
 import AppIcon from '../ui/AppIcon.vue';
 import { createFacility, updateFacility } from '../../api/admin.js';
+import { useRegionOptions } from '../../composables/useRegionOptions.js';
 
 const props = defineProps({
   facility: { type: Object, default: null },
@@ -28,6 +29,34 @@ const form = reactive({
 
 const isEdit = computed(() => props.mode === 'edit');
 
+const {
+  regions,
+  error: regionsError,
+  hasRegions,
+  loadRegions,
+  subdistrictsFor,
+} = useRegionOptions();
+
+const districtOptions = computed(() => {
+  const values = regions.value.map((region) => region.district);
+  if (form.district && !values.includes(form.district)) {
+    values.push(form.district);
+  }
+  return values;
+});
+
+const subdistrictOptions = computed(() => {
+  const values = subdistrictsFor(form.district);
+  if (form.subdistrict && !values.includes(form.subdistrict)) {
+    return [...values, form.subdistrict];
+  }
+  return values;
+});
+
+function clearSubdistrict() {
+  form.subdistrict = '';
+}
+
 function fillForm(facility) {
   form.facility_code = facility?.facility_code ?? '';
   form.name = facility?.name ?? '';
@@ -49,6 +78,8 @@ watch(
   },
   { immediate: true },
 );
+
+onMounted(loadRegions);
 
 function optionalText(value) {
   const trimmed = String(value ?? '').trim();
@@ -192,11 +223,56 @@ async function submit() {
           </div>
           <div>
             <label for="facility-district" class="label">Kecamatan</label>
-            <input id="facility-district" v-model="form.district" type="text" maxlength="64" class="input" />
+            <select
+              v-if="hasRegions"
+              id="facility-district"
+              v-model="form.district"
+              class="input"
+              @change="clearSubdistrict"
+            >
+              <option value="">Pilih kecamatan</option>
+              <option v-for="district in districtOptions" :key="district" :value="district">
+                {{ district }}
+              </option>
+            </select>
+            <input
+              v-else
+              id="facility-district"
+              v-model="form.district"
+              type="text"
+              maxlength="64"
+              class="input"
+            />
+            <p v-if="regionsError" class="mt-1 text-[11px] text-danger-500">
+              Daftar wilayah gagal dimuat; isi manual.
+            </p>
           </div>
           <div>
             <label for="facility-subdistrict" class="label">Kelurahan</label>
-            <input id="facility-subdistrict" v-model="form.subdistrict" type="text" maxlength="64" class="input" />
+            <select
+              v-if="hasRegions"
+              id="facility-subdistrict"
+              v-model="form.subdistrict"
+              class="input"
+              :disabled="!form.district"
+            >
+              <option value="">Pilih kelurahan</option>
+              <option
+                v-for="subdistrict in subdistrictOptions"
+                :key="subdistrict"
+                :value="subdistrict"
+              >
+                {{ subdistrict }}
+              </option>
+            </select>
+            <input
+              v-else
+              id="facility-subdistrict"
+              v-model="form.subdistrict"
+              type="text"
+              maxlength="64"
+              class="input"
+            />
           </div>
           <div class="sm:col-span-2">
             <label for="facility-address" class="label">Alamat</label>

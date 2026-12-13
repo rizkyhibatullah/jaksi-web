@@ -2,6 +2,10 @@ import * as gisService from '../services/gis.service.js';
 import { queryValue } from '../middlewares/validate.js';
 import { sendData } from '../utils/response.js';
 
+export async function regions(req, res) {
+  return sendData(res, await gisService.getRegions());
+}
+
 export async function boundaries(req, res) {
   return sendData(res, await gisService.getBoundaries({ simplify: queryValue(req, 'simplify', 0) }));
 }

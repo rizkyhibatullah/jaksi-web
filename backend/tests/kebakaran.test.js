@@ -21,7 +21,11 @@ test('ringkasan eksekutif mengembalikan agregat database kebakaran', async () =>
   assert.equal(data.ringkasan.hidran_presisi_rusak, 1);
   assert.equal(data.ringkasan.hidran_presisi_perlu_verifikasi, 53);
   assert.equal(data.ringkasan.total_usulan_hidran_baru, 20);
+  assert.equal(data.ringkasan.total_objek_vital, 497);
   assert.equal(data.ringkasan.total_blind_spot_200m, 200);
+  assert.equal(data.objek_vital_dan_road_snapping.total_objek_vital, 497);
+  assert.equal(data.objek_vital_dan_road_snapping.usulan_mencakup_objek_vital_300m, 11);
+  assert.equal(data.infrastruktur_mitigasi.total_objek_vital_terpetakan, 497);
   assert.equal(data.ringkasan.distribusi_kategori.Tinggi, 20);
   assert.equal(data.ringkasan.distribusi_kategori.Sedang, 12);
   assert.equal(data.ringkasan.distribusi_kategori.Rendah, 24);
@@ -104,6 +108,36 @@ test('pos pemadam dan hidran mengembalikan data hasil import', async () => {
     hidran.body.data.reduce((sum, row) => sum + row.jumlah_unit, 0),
     91,
   );
+});
+
+test('objek vital dapat difilter dan dikembalikan sebagai GeoJSON', async () => {
+  const all = await request(app).get('/api/v1/kebakaran/objek-vital').expect(200);
+  assert.equal(all.body.meta.total, 497);
+  assert.equal(all.body.meta.ringkasan_kategori['Gedung Pemerintahan'], 477);
+  assert.equal(all.body.meta.ringkasan_kategori['Cagar Budaya / Bersejarah'], 20);
+  assert.equal(all.body.data.length, 497);
+  assert.ok(all.body.data.every((row) => Number.isFinite(row.latitude)));
+  assert.ok(all.body.data.every((row) => row.id_objek && row.nama_objek));
+
+  const cagarBudaya = await request(app)
+    .get('/api/v1/kebakaran/objek-vital?kategori_objek=cagar%20budaya')
+    .expect(200);
+  assert.equal(cagarBudaya.body.meta.total, 20);
+  assert.ok(
+    cagarBudaya.body.data.every((row) => row.kategori_objek === 'Cagar Budaya / Bersejarah'),
+  );
+
+  const tambora = await request(app)
+    .get('/api/v1/kebakaran/objek-vital?kecamatan=tambora')
+    .expect(200);
+  assert.equal(tambora.body.meta.total, 91);
+  assert.ok(tambora.body.data.every((row) => row.kecamatan === 'TAMBORA'));
+
+  const geojson = await request(app)
+    .get('/api/v1/kebakaran/objek-vital?format_geojson=true')
+    .expect(200);
+  assert.equal(geojson.body.data.type, 'FeatureCollection');
+  assert.equal(geojson.body.data.features.length, 497);
 });
 
 test('analisis jarak mitigasi mengembalikan jarak garis lurus', async () => {

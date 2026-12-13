@@ -17,6 +17,7 @@ import * as adminRepository from '../repositories/admin.repository.js';
 import * as nasabahRepository from '../repositories/nasabah.repository.js';
 import * as wasteUnitsRepository from '../repositories/wasteUnits.repository.js';
 import * as auditRepository from '../repositories/audit.repository.js';
+import { resolveRegion } from './region.service.js';
 
 const TOKEN_ALGORITHM = 'HS256';
 const BCRYPT_ROUNDS = 12;
@@ -167,6 +168,10 @@ export async function registerNasabah({
 
   const nikHash = hashNik(normalizedNik);
   const passwordHash = await bcrypt.hash(password, BCRYPT_ROUNDS);
+  const region = await resolveRegion(
+    district ?? unit?.district ?? null,
+    subdistrict ?? unit?.subdistrict ?? null,
+  );
 
   const user = await withTransaction(async (client) => {
     await assertUniqueIdentity({ email, phone, nikHash }, client);
@@ -190,8 +195,8 @@ export async function registerNasabah({
         userId: created.id,
         unitId: unit?.id ?? null,
         address,
-        district: district ?? unit?.district ?? null,
-        subdistrict: subdistrict ?? unit?.subdistrict ?? null,
+        district: region.district,
+        subdistrict: region.subdistrict,
         rw: rw ?? unit?.rw ?? null,
         rt: rt ?? unit?.rt ?? null,
         status: NASABAH_STATUS.PENDING,
@@ -241,6 +246,11 @@ export async function updateOwnProfile(userId, payload) {
     throw new HttpError(404, 'NOT_FOUND', 'Akun tidak ditemukan.');
   }
 
+  const region =
+    payload.district !== undefined && payload.subdistrict !== undefined
+      ? await resolveRegion(payload.district, payload.subdistrict)
+      : { district: payload.district, subdistrict: payload.subdistrict };
+
   await withTransaction(async (client) => {
     if (payload.email !== undefined && payload.email !== user.email) {
       const existing = await adminRepository.findByEmail(payload.email, client);
@@ -271,8 +281,8 @@ export async function updateOwnProfile(userId, payload) {
         userId,
         {
           address: payload.address,
-          district: payload.district,
-          subdistrict: payload.subdistrict,
+          district: region.district,
+          subdistrict: region.subdistrict,
           rw: payload.rw,
           rt: payload.rt,
         },

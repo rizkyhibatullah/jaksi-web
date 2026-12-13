@@ -5,6 +5,7 @@ import { validate } from '../middlewares/validate.js';
 
 const router = Router();
 
+router.get('/regions', controller.regions);
 router.get('/boundaries', boundariesRules, validate, controller.boundaries);
 router.get('/facilities', gisFacilitiesRules, validate, controller.facilities);
 router.get('/roads', roadsRules, validate, controller.roads);

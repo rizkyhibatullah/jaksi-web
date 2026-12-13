@@ -33,6 +33,10 @@ export function getRekomendasiHidranBaru(params) {
   return fetchData('/kebakaran/rekomendasi-hidran-baru', params);
 }
 
+export function getObjekVital(params) {
+  return fetchData('/kebakaran/objek-vital', params);
+}
+
 export function getStatistikKebakaran() {
   return fetchData('/kebakaran/statistik-grafik');
 }

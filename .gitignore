@@ -68,3 +68,8 @@ desktop.ini
 tmp/
 temp/
 *.tmp
+
+# Internal documents (not part of the application)
+/docs/
+/PRD-PILAH SAMPAH.md
+/AGENTS.md

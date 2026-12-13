@@ -41,7 +41,7 @@ const faqs = [
     <div class="mx-auto max-w-[1200px] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
       <div class="grid gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
         <div v-reveal class="lg:sticky lg:top-28 lg:self-start">
-          <LandingSectionLabel index="06" label="Tanya jawab" />
+          <LandingSectionLabel index="07" label="Tanya jawab" />
           <h2 class="mt-2 max-w-xs font-serif text-[31px] leading-tight tracking-tight text-navy-700 sm:text-[38px]">
             Hal yang sering ditanyakan.
           </h2>

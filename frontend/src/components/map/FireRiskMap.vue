@@ -14,11 +14,13 @@ const props = defineProps({
   pos: { type: Array, default: () => [] },
   hidranPresisi: { type: Array, default: () => [] },
   rekomendasiHidran: { type: Array, default: () => [] },
+  objekVital: { type: Array, default: () => [] },
   showBoundaries: { type: Boolean, default: true },
   showHotspots: { type: Boolean, default: true },
   showPos: { type: Boolean, default: true },
   showHidran: { type: Boolean, default: true },
   showRekomendasi: { type: Boolean, default: true },
+  showObjekVital: { type: Boolean, default: false },
   showRadius: { type: Boolean, default: false },
   selectedId: { type: String, default: null },
   selectedHidranId: { type: String, default: null },
@@ -36,6 +38,7 @@ let riskLayer = null;
 let posLayer = null;
 let hidranLayer = null;
 let rekomendasiLayer = null;
+let objekVitalLayer = null;
 let radiusLayer = null;
 let resizeObserver = null;
 let hasFitted = false;
@@ -297,6 +300,55 @@ function renderHidran() {
   }
 }
 
+function objekVitalColor(row) {
+  return String(row.kategori_objek ?? '').toLowerCase().includes('cagar')
+    ? '#b1792d'
+    : '#2563eb';
+}
+
+function objekVitalPopup(row) {
+  return `
+    <div class="pop-title">${escapeHtml(row.nama_objek ?? 'Objek vital')}</div>
+    <div class="pop-row">${escapeHtml(row.kategori_objek ?? '-')}</div>
+    <div class="pop-row">${escapeHtml([row.kelurahan, row.kecamatan].filter(Boolean).join(', '))}</div>
+    ${row.alamat ? `<div class="pop-row">${escapeHtml(row.alamat)}</div>` : ''}
+    ${row.subkategori_osm ? `<div class="pop-row">OSM: ${escapeHtml(row.subkategori_osm)}</div>` : ''}
+  `;
+}
+
+function renderObjekVital() {
+  if (!map) {
+    return;
+  }
+  if (objekVitalLayer) {
+    objekVitalLayer.remove();
+    objekVitalLayer = null;
+  }
+  if (!props.showObjekVital || props.objekVital.length === 0) {
+    return;
+  }
+
+  objekVitalLayer = L.layerGroup().addTo(map);
+  for (const row of props.objekVital) {
+    const point = validPoint(row);
+    if (!point) {
+      continue;
+    }
+    const color = objekVitalColor(row);
+    L.marker(point, {
+      icon: L.divIcon({
+        className: 'border-0 bg-transparent',
+        html: `<div style="width:14px;height:14px;border-radius:3px;background:${color};border:2px solid #ffffff;box-shadow:0 1px 4px rgba(15,23,42,.35)"></div>`,
+        iconSize: [14, 14],
+        iconAnchor: [7, 7],
+        popupAnchor: [0, -7],
+      }),
+    })
+      .bindPopup(objekVitalPopup(row))
+      .addTo(objekVitalLayer);
+  }
+}
+
 function rekomendasiIcon(rank) {
   return L.divIcon({
     className: 'border-0 bg-transparent',
@@ -314,6 +366,9 @@ function rekomendasiPopup(row) {
     <div class="pop-row">Menutup ${escapeHtml(row.titik_api_tercakup_200m ?? 0)} titik api dalam radius 200 m</div>
     <div class="pop-row">Jarak hidran eksisting: ${escapeHtml(row.jarak_hidran_eksisting_m ?? '-')} m</div>
     <div class="pop-row">Skor urgensi: ${escapeHtml(row.skor_urgensi_100 ?? '-')}/100</div>
+    ${row.nama_jalan_utama ? `<div class="pop-row">Snap jalan: ${escapeHtml(row.nama_jalan_utama)} (${escapeHtml(row.kelas_jalan_utama ?? '-')})</div>` : ''}
+    ${row.objek_vital_terdekat ? `<div class="pop-row">Objek vital terdekat: ${escapeHtml(row.objek_vital_terdekat)} (${escapeHtml(row.jarak_objek_vital_m ?? '-')} m)</div>` : ''}
+    ${row.jumlah_objek_vital_300m !== null && row.jumlah_objek_vital_300m !== undefined ? `<div class="pop-row">${escapeHtml(row.jumlah_objek_vital_300m)} objek vital dalam 300 m</div>` : ''}
     ${row.alasan_rekomendasi ? `<div class="pop-row">${escapeHtml(row.alasan_rekomendasi)}</div>` : ''}
   `;
 }
@@ -463,6 +518,7 @@ onMounted(() => {
   renderHotspots();
   renderRisiko();
   renderPos();
+  renderObjekVital();
   renderHidran();
   renderRekomendasi();
   renderRadius();
@@ -488,6 +544,8 @@ watch(() => props.rekomendasiHidran, () => {
 }, { deep: true });
 watch(() => props.showHidran, renderHidran);
 watch(() => props.showRekomendasi, renderRekomendasi);
+watch(() => props.objekVital, renderObjekVital, { deep: true });
+watch(() => props.showObjekVital, renderObjekVital);
 watch(() => props.showRadius, renderRadius);
 watch(() => props.selectedId, (id) => {
   if (id) {
@@ -530,6 +588,8 @@ onBeforeUnmount(() => {
         <span class="flex items-center gap-1"><span class="h-2.5 w-2.5 rounded-full bg-warn-500 ring-1 ring-white"></span>Perlu verifikasi</span>
         <span class="flex items-center gap-1"><span class="h-2.5 w-2.5 rounded-full bg-danger-500 ring-1 ring-white"></span>Hidran rusak</span>
         <span class="flex items-center gap-1"><span class="h-2 w-2 rotate-45 bg-brand-500"></span>Usulan hidran</span>
+        <span class="flex items-center gap-1"><span class="h-2.5 w-2.5 rounded-[2px] bg-info-500 ring-1 ring-white"></span>Gedung pemerintah</span>
+        <span class="flex items-center gap-1"><span class="h-2.5 w-2.5 rounded-[2px] bg-warn-500 ring-1 ring-white"></span>Cagar budaya</span>
       </div>
     </div>
   </div>

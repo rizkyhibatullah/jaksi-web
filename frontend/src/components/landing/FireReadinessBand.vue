@@ -42,7 +42,7 @@ const hasData = computed(() => Boolean(ringkasan.value) && totalKelurahan.value 
   <section class="border-b border-brand-500/40 bg-brand-600">
     <div class="mx-auto grid max-w-[1200px] gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:gap-16 lg:px-8 lg:py-20">
       <div v-reveal>
-        <LandingSectionLabel index="04" label="Kesiapsiagaan kebakaran" tone="dark" />
+        <LandingSectionLabel index="05" label="Kesiapsiagaan kebakaran" tone="dark" />
         <h2 class="mt-3 max-w-md font-serif text-[31px] leading-tight tracking-tight text-white sm:text-[38px]">
           Risiko kebakaran, per kelurahan.
         </h2>

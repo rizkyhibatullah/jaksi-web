@@ -292,6 +292,7 @@ Status verifikasi terakhir, jumlah tes, dan kegagalan yang diketahui dicatat di 
 ## Dokumentasi
 
 - [`docs/HANDOFF.md`](docs/HANDOFF.md) — status proyek, arsitektur, dan catatan pengembangan.
+- [`docs/SRS.md`](docs/SRS.md) — spesifikasi kebutuhan perangkat lunak seluruh modul.
 - [`docs/api.md`](docs/api.md) — endpoint REST API dan format respons.
 - [`docs/database.md`](docs/database.md) — skema, migrasi, impor, dan verifikasi database.
 - [`docs/gis.md`](docs/gis.md) — pengolahan data GIS dan peta.

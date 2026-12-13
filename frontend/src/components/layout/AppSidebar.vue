@@ -170,9 +170,6 @@ async function handleLogout() {
       :class="collapsed ? 'lg:flex-col lg:gap-2 lg:py-3' : ''"
     >
       <BrandMark :compact="collapsed" />
-      <div class="min-w-0 flex-1" :class="collapsed ? 'lg:hidden' : ''">
-        <div class="text-[10px] font-semibold uppercase leading-none tracking-[0.18em] text-[#b7c6ba]">Jakarta Siaga</div>
-      </div>
       <button
         class="hidden h-8 w-8 shrink-0 items-center justify-center rounded-md text-[#b7c6ba] transition hover:bg-white/10 hover:text-white lg:inline-flex"
         :class="collapsed ? '' : 'ml-auto'"

@@ -5,9 +5,12 @@ import * as wasteUnitsRepository from '../repositories/wasteUnits.repository.js'
 import * as adminRepository from '../repositories/admin.repository.js';
 import * as nasabahRepository from '../repositories/nasabah.repository.js';
 import * as auditRepository from '../repositories/audit.repository.js';
+import { resolveRegion } from './region.service.js';
 
 const DEFAULT_PAGE_SIZE = 20;
 const MAX_PAGE_SIZE = 100;
+const UNIT_CODE_MAX_LENGTH = 32;
+const UNIT_CODE_MAX_ATTEMPTS = 50;
 
 function pagination(page, limit) {
   const safePage = Math.max(1, Number(page) || 1);
@@ -26,6 +29,53 @@ async function assertManagerCandidate(managerUserId, client) {
   if (user.role !== ROLES.UNIT_MANAGER) {
     throw new HttpError(400, 'VALIDATION_ERROR', 'Pengguna yang dipilih bukan pengelola unit.');
   }
+}
+
+function slugify(value) {
+  return String(value ?? '')
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toUpperCase()
+    .replace(/[^A-Z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+function buildUnitCodeBase({ subdistrict, rw, rt }) {
+  const parts = [slugify(subdistrict) || 'UNIT'];
+  const rwPart = slugify(rw);
+  const rtPart = slugify(rt);
+  if (rwPart) {
+    parts.push(`RW${rwPart}`);
+  }
+  if (rtPart) {
+    parts.push(`RT${rtPart}`);
+  }
+  return parts
+    .join('-')
+    .replace(/-+/g, '-')
+    .slice(0, UNIT_CODE_MAX_LENGTH)
+    .replace(/-+$/g, '');
+}
+
+function withCodeSuffix(base, suffix) {
+  const tail = `-${suffix}`;
+  return `${base.slice(0, UNIT_CODE_MAX_LENGTH - tail.length).replace(/-+$/g, '')}${tail}`;
+}
+
+async function generateUnitCode({ subdistrict, rw, rt }) {
+  const base = buildUnitCodeBase({ subdistrict, rw, rt });
+  for (let suffix = 1; suffix <= UNIT_CODE_MAX_ATTEMPTS; suffix += 1) {
+    const candidate = suffix === 1 ? base : withCodeSuffix(base, suffix);
+    const existing = await wasteUnitsRepository.findByCode(candidate);
+    if (!existing) {
+      return candidate;
+    }
+  }
+  throw new HttpError(
+    409,
+    'CONFLICT',
+    'Kode unit otomatis tidak tersedia. Isi kode unit secara manual.',
+  );
 }
 
 export async function listUnits(filters) {
@@ -88,46 +138,73 @@ export async function getManagerStats(actor) {
 }
 
 export async function createUnit(actor, payload) {
-  const existing = await wasteUnitsRepository.findByCode(payload.code);
-  if (existing) {
-    throw new HttpError(409, 'CONFLICT', 'Kode unit sudah digunakan.');
-  }
   await assertManagerCandidate(payload.manager_user_id);
 
-  const unit = await withTransaction(async (client) => {
-    if (payload.manager_user_id) {
-      await wasteUnitsRepository.clearManagerFromOtherUnits(payload.manager_user_id, null, client);
+  const region = await resolveRegion(payload.district, payload.subdistrict);
+  const explicitCode = payload.code ? payload.code.trim() : null;
+  if (explicitCode) {
+    const existing = await wasteUnitsRepository.findByCode(explicitCode);
+    if (existing) {
+      throw new HttpError(409, 'CONFLICT', 'Kode unit sudah digunakan.');
     }
-    const created = await wasteUnitsRepository.createUnit(
-      {
-        code: payload.code,
-        name: payload.name,
-        district: payload.district,
-        subdistrict: payload.subdistrict,
-        rw: payload.rw ?? null,
-        rt: payload.rt ?? null,
-        managerUserId: payload.manager_user_id ?? null,
-        facilityId: payload.facility_id ?? null,
-        phone: payload.phone ?? null,
-        serviceSchedule: payload.service_schedule ?? null,
-        isActive: payload.is_active ?? true,
-      },
-      client,
-    );
-    await auditRepository.record(
-      {
-        actorUserId: actor.id,
-        action: 'unit_created',
-        entityType: 'waste_unit',
-        entityId: created.id,
-        details: { code: created.code, manager_user_id: created.manager_user_id },
-      },
-      client,
-    );
-    return created;
-  });
+  }
 
-  return unit;
+  const maxAttempts = explicitCode ? 1 : UNIT_CODE_MAX_ATTEMPTS;
+  for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
+    const code =
+      explicitCode ?? (await generateUnitCode({ ...region, rw: payload.rw, rt: payload.rt }));
+    try {
+      return await withTransaction(async (client) => {
+        if (payload.manager_user_id) {
+          await wasteUnitsRepository.clearManagerFromOtherUnits(
+            payload.manager_user_id,
+            null,
+            client,
+          );
+        }
+        const created = await wasteUnitsRepository.createUnit(
+          {
+            code,
+            name: payload.name,
+            district: region.district,
+            subdistrict: region.subdistrict,
+            rw: payload.rw ?? null,
+            rt: payload.rt ?? null,
+            managerUserId: payload.manager_user_id ?? null,
+            facilityId: payload.facility_id ?? null,
+            phone: payload.phone ?? null,
+            serviceSchedule: payload.service_schedule ?? null,
+            isActive: payload.is_active ?? true,
+          },
+          client,
+        );
+        await auditRepository.record(
+          {
+            actorUserId: actor.id,
+            action: 'unit_created',
+            entityType: 'waste_unit',
+            entityId: created.id,
+            details: { code: created.code, manager_user_id: created.manager_user_id },
+          },
+          client,
+        );
+        return created;
+      });
+    } catch (error) {
+      if (error?.code !== '23505') {
+        throw error;
+      }
+      if (explicitCode) {
+        throw new HttpError(409, 'CONFLICT', 'Kode unit sudah digunakan.');
+      }
+    }
+  }
+
+  throw new HttpError(
+    409,
+    'CONFLICT',
+    'Kode unit otomatis tidak tersedia. Isi kode unit secara manual.',
+  );
 }
 
 export async function updateUnit(actor, id, payload) {
@@ -138,6 +215,10 @@ export async function updateUnit(actor, id, payload) {
   if (payload.manager_user_id !== undefined) {
     await assertManagerCandidate(payload.manager_user_id);
   }
+  const region =
+    payload.district !== undefined && payload.subdistrict !== undefined
+      ? await resolveRegion(payload.district, payload.subdistrict)
+      : { district: payload.district, subdistrict: payload.subdistrict };
 
   const unit = await withTransaction(async (client) => {
     if (payload.manager_user_id) {
@@ -147,8 +228,8 @@ export async function updateUnit(actor, id, payload) {
       id,
       {
         name: payload.name,
-        district: payload.district,
-        subdistrict: payload.subdistrict,
+        district: region.district,
+        subdistrict: region.subdistrict,
         rw: payload.rw,
         rt: payload.rt,
         managerUserId: payload.manager_user_id,

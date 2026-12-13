@@ -35,8 +35,9 @@ const optionalText = (field, { max, label }) =>
 
 export const createUnitRules = [
   body('code')
+    .optional({ values: 'falsy' })
     .isString()
-    .withMessage('Kode unit wajib diisi.')
+    .withMessage('Kode unit harus berupa teks.')
     .trim()
     .matches(/^[A-Za-z0-9._-]{2,32}$/)
     .withMessage('Kode unit harus 2 sampai 32 karakter alfanumerik.'),

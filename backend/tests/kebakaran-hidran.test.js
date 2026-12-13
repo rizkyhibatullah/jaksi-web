@@ -91,6 +91,18 @@ test('hidran presisi, rekomendasi, dan statistik grafik tersedia', async () => {
     .get('/api/v1/kebakaran/rekomendasi-hidran-baru?top_n=5')
     .expect(200);
   assert.equal(topLima.body.meta.total, 5);
+  assert.ok(
+    rekomendasi.body.data.every(
+      (row) =>
+        row.nama_jalan_utama &&
+        row.kelas_jalan_utama &&
+        Number.isFinite(row.jarak_permukiman_ke_jalan_m) &&
+        row.objek_vital_terdekat &&
+        Number.isFinite(row.jarak_objek_vital_m) &&
+        Number.isInteger(row.jumlah_objek_vital_300m),
+    ),
+  );
+  assert.ok(rekomendasi.body.meta.metode.includes('road-snapped'));
 
   await request(app)
     .get('/api/v1/kebakaran/rekomendasi-hidran-baru?top_n=0')

@@ -17,9 +17,10 @@ npm run db:kebakaran:setup
 | `pos_pemadam_aktif_jakbar_21_lokasi.csv` | Inventaris pos pemadam aktif Jakarta Barat | 21 pos |
 | `rekap_hidran_jakbar_2024.csv` | Rekap jumlah unit hidran per kelurahan tahun 2024 | 34 baris |
 | `titik_hidran_jakbar_presisi.csv` | Titik hidran presisi hasil OSM dan verifikasi Street View | 141 titik |
-| `rekomendasi_titik_hidran_baru.csv` | Usulan titik hidran baru hasil Greedy MCLP radius 200 m | 20 titik |
-| `ringkasan_evaluasi_dan_grafik.json` | Metrik ST-DBSCAN, Random Forest, cakupan hidran, perbandingan kecamatan, dan feature importance | 1 berkas |
+| `rekomendasi_titik_hidran_baru.csv` | Usulan titik hidran baru hasil Greedy MCLP v3.1 radius 200 m dengan road-snapping dan bobot objek vital | 20 titik |
+| `ringkasan_evaluasi_dan_grafik.json` | Metrik ST-DBSCAN, Random Forest, cakupan hidran, objek vital/road-snapping, perbandingan kecamatan, dan feature importance | 1 berkas |
 | `batas_administrasi_jakbar.geojson` | Batas luar Kota Administrasi Jakarta Barat | 1 poligon |
+| `objek_vital_jakbar.csv` | Objek vital OSM (gedung pemerintahan dan cagar budaya) untuk bobot usulan hidran | 497 objek |
 
 ## Catatan Kualitas Data
 
@@ -28,7 +29,8 @@ npm run db:kebakaran:setup
 - Jarak kelurahan ke pos terdekat dihitung dari titik centroid/pos perkiraan, sehingga hanya cocok untuk indikasi awal, bukan jarak tempuh.
 - **Hidran presisi:** 141 titik terdiri dari 87 aktif, 53 perlu verifikasi, dan 1 rusak (`HDR-JB-138`). Sebanyak 53 titik masih berasal dari OSM dan belum diverifikasi lapangan.
 - **Cakupan radius:** 12 titik kejadian berada dalam radius aman <=100 m, 13 titik pada batas darurat 100-200 m, dan 200 titik di luar 200 m. Perhitungan memakai hidran non-rusak dan jarak garis lurus, bukan jarak tempuh.
-- **Rekomendasi hidran baru:** 20 titik hasil Greedy MCLP radius 200 m; 42 titik blind spot diproyeksikan tercakup sehingga cakupan naik dari 11,11% menjadi 29,78%.
+- **Rekomendasi hidran baru v3.1:** 20 titik hasil Greedy MCLP radius 200 m yang di-snap ke jalan utama terdekat dan diberi bobot objek vital; 43 titik blind spot diproyeksikan tercakup sehingga cakupan naik dari 11,11% menjadi 30,22%.
+- **Objek vital:** 497 objek dari OpenStreetMap (477 gedung pemerintahan, 20 cagar budaya/bersejarah) dipakai sebagai bobot kedekatan pada usulan hidran v3.1.
 - Metrik evaluasi Random Forest dan ST-DBSCAN berasal dari laporan sumber dan disimpan sebagai metadata; nilainya tidak dihitung ulang saat runtime. Evaluasi RF memakai 5-Fold Stratified CV Pipeline tanpa target leakage.
 - Perubahan admin pada hidran disimpan di database. Menjalankan ulang `db:kebakaran:import` akan mengembalikan tabel hidran ke snapshot berkas CSV ini.
 - Data mentah tidak diubah. Berkas ini adalah salinan dari folder `modul_kebakaran_clean` milik modul kebakaran.

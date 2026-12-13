@@ -6,7 +6,7 @@ function paramValue(req, field) {
   return req.validatedParams?.[field] ?? req.params[field];
 }
 
-function hidranFeatureCollection(rows) {
+function pointFeatureCollection(rows) {
   return {
     type: 'FeatureCollection',
     features: rows.map((row) => ({
@@ -65,7 +65,7 @@ export async function hidranPresisi(req, res) {
     search: queryValue(req, 'search'),
   });
   if (queryValue(req, 'format_geojson', false) === true) {
-    return sendData(res, hidranFeatureCollection(rows), meta);
+    return sendData(res, pointFeatureCollection(rows), meta);
   }
   return sendData(res, rows, meta);
 }
@@ -76,7 +76,18 @@ export async function rekomendasiHidran(req, res) {
     topN: queryValue(req, 'top_n', 20),
   });
   if (queryValue(req, 'format_geojson', false) === true) {
-    return sendData(res, hidranFeatureCollection(rows), meta);
+    return sendData(res, pointFeatureCollection(rows), meta);
+  }
+  return sendData(res, rows, meta);
+}
+
+export async function objekVital(req, res) {
+  const { rows, meta } = await kebakaranService.getObjekVital({
+    kecamatan: queryValue(req, 'kecamatan'),
+    kategoriObjek: queryValue(req, 'kategori_objek'),
+  });
+  if (queryValue(req, 'format_geojson', false) === true) {
+    return sendData(res, pointFeatureCollection(rows), meta);
   }
   return sendData(res, rows, meta);
 }

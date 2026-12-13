@@ -16,6 +16,7 @@ import * as nasabahRepository from '../repositories/nasabah.repository.js';
 import * as wasteUnitsRepository from '../repositories/wasteUnits.repository.js';
 import * as auditRepository from '../repositories/audit.repository.js';
 import { assertUniqueIdentity, summarizeUser, MIN_PASSWORD_LENGTH } from './auth.service.js';
+import { resolveRegion } from './region.service.js';
 
 const BCRYPT_ROUNDS = 12;
 const DEFAULT_PAGE_SIZE = 20;
@@ -221,6 +222,10 @@ export async function createNasabah(actor, payload) {
 
   const unitId = resolveUnitId(actor, payload.unit_id);
   const unit = await requireUnit(unitId);
+  const region = await resolveRegion(
+    payload.district ?? unit.district,
+    payload.subdistrict ?? unit.subdistrict,
+  );
   const temporaryPassword = resolveTemporaryPassword(payload.temporary_password);
   const passwordHash = await bcrypt.hash(temporaryPassword, BCRYPT_ROUNDS);
   const nikHash = hashNik(normalizedNik);
@@ -251,8 +256,8 @@ export async function createNasabah(actor, payload) {
         userId: created.id,
         unitId: unit.id,
         address: payload.address ?? null,
-        district: payload.district ?? unit.district,
-        subdistrict: payload.subdistrict ?? unit.subdistrict,
+        district: region.district,
+        subdistrict: region.subdistrict,
         rw: payload.rw ?? unit.rw,
         rt: payload.rt ?? unit.rt,
         status: NASABAH_STATUS.ACTIVE,

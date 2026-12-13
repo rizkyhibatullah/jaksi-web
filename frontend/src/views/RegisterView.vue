@@ -1,10 +1,18 @@
 <script setup>
-import { onMounted, reactive, ref } from 'vue';
+import { computed, onMounted, reactive, ref } from 'vue';
 import AppIcon from '../components/ui/AppIcon.vue';
 import { listPublicUnits } from '../api/units.js';
+import { useRegionOptions } from '../composables/useRegionOptions.js';
 import { useAuthStore } from '../stores/auth.js';
 
 const auth = useAuthStore();
+const {
+  regions,
+  error: regionsError,
+  hasRegions,
+  loadRegions,
+  subdistrictsFor,
+} = useRegionOptions();
 
 const units = ref([]);
 const unitError = ref('');
@@ -23,6 +31,12 @@ const form = reactive({
   rt: '',
   unit_id: '',
 });
+
+const subdistrictOptions = computed(() => subdistrictsFor(form.district));
+
+function clearSubdistrict() {
+  form.subdistrict = '';
+}
 
 async function loadUnits() {
   try {
@@ -55,7 +69,11 @@ async function submit() {
   }
 }
 
-onMounted(loadUnits);
+async function loadInitial() {
+  await Promise.all([loadUnits(), loadRegions()]);
+}
+
+onMounted(loadInitial);
 </script>
 
 <template>
@@ -130,11 +148,42 @@ onMounted(loadUnits);
         </div>
         <div>
           <label for="district" class="label">Kecamatan</label>
-          <input id="district" v-model="form.district" class="input" />
+          <select
+            v-if="hasRegions"
+            id="district"
+            v-model="form.district"
+            class="input"
+            @change="clearSubdistrict"
+          >
+            <option value="">Pilih kecamatan</option>
+            <option v-for="region in regions" :key="region.district" :value="region.district">
+              {{ region.district }}
+            </option>
+          </select>
+          <input v-else id="district" v-model="form.district" class="input" />
         </div>
         <div>
           <label for="subdistrict" class="label">Kelurahan</label>
-          <input id="subdistrict" v-model="form.subdistrict" class="input" />
+          <select
+            v-if="hasRegions"
+            id="subdistrict"
+            v-model="form.subdistrict"
+            class="input"
+            :disabled="!form.district"
+          >
+            <option value="">Pilih kelurahan</option>
+            <option
+              v-for="subdistrict in subdistrictOptions"
+              :key="subdistrict"
+              :value="subdistrict"
+            >
+              {{ subdistrict }}
+            </option>
+          </select>
+          <input v-else id="subdistrict" v-model="form.subdistrict" class="input" />
+          <p v-if="regionsError" class="mt-1 text-[11.5px] text-danger-500">
+            Daftar wilayah gagal dimuat; isi manual.
+          </p>
         </div>
         <div>
           <label for="rw" class="label">RW</label>

@@ -1,27 +1,23 @@
 <script setup>
 import { computed } from 'vue';
 import AppIcon from '../ui/AppIcon.vue';
-import LeafletMap from '../map/LeafletMap.vue';
+import LandingVectorMap from './LandingVectorMap.vue';
 
 const props = defineProps({
   facilities: { type: Array, default: () => [] },
   boundaries: { type: Object, default: null },
   loading: { type: Boolean, default: false },
   error: { type: Object, default: null },
+  boundariesLoading: { type: Boolean, default: false },
+  boundariesError: { type: Object, default: null },
 });
 
 defineEmits(['retry']);
 
 const hasPoints = computed(() => props.facilities.length > 0);
-const showMap = computed(() => !props.loading && !props.error && hasPoints.value);
-
-const boundaryStyle = {
-  color: '#2f5540',
-  weight: 1.2,
-  opacity: 0.5,
-  fillColor: '#3f7a52',
-  fillOpacity: 0.07,
-};
+const hasBoundaries = computed(() => (props.boundaries?.features?.length ?? 0) > 0);
+const isLoading = computed(() => props.loading || props.boundariesLoading);
+const showMap = computed(() => !isLoading.value && !props.error && !props.boundariesError && hasPoints.value && hasBoundaries.value);
 
 const legend = [
   { label: 'BSU', dot: 'bg-brand-500' },
@@ -60,9 +56,9 @@ const legend = [
         </div>
       </div>
 
-      <div class="hero-map relative z-0 isolate">
+      <div class="hero-map relative z-0 isolate" data-testid="hero-map">
         <div
-          v-if="loading"
+          v-if="isLoading"
           class="flex h-[360px] items-center justify-center rounded-card border border-line bg-canvas sm:h-[400px]"
           aria-hidden="true"
         >
@@ -79,27 +75,16 @@ const legend = [
           </p>
           <div class="flex flex-wrap justify-center gap-2">
             <RouterLink :to="{ name: 'peta' }" class="btn btn-secondary btn-sm">Buka peta</RouterLink>
-            <button v-if="error" type="button" class="btn btn-ghost btn-sm" @click="$emit('retry')">Coba lagi</button>
+            <button v-if="error || boundariesError" type="button" class="btn btn-ghost btn-sm" @click="$emit('retry')">Coba lagi</button>
           </div>
         </div>
 
         <template v-else>
-          <LeafletMap
+          <LandingVectorMap
             :facilities="facilities"
             :boundaries="boundaries"
-            :boundary-style="boundaryStyle"
-            :center="[-6.17, 106.75]"
-            :zoom="11"
-            :fit-facilities="false"
-            :interactive="false"
-            dot-markers
             height-class="h-[360px] sm:h-[400px]"
           />
-
-          <span
-            class="pointer-events-none absolute inset-0 z-[850] rounded-card shadow-[inset_0_0_80px_rgba(32,57,43,0.12)]"
-            aria-hidden="true"
-          ></span>
 
           <span class="pointer-events-none absolute left-3 top-3 z-[900] inline-flex items-center gap-1.5 rounded-md border border-line bg-paper/95 px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-muted shadow-soft">
             <span class="h-1.5 w-1.5 rounded-full bg-eco-500" aria-hidden="true"></span>
@@ -125,9 +110,3 @@ const legend = [
     </div>
   </section>
 </template>
-
-<style scoped>
-.hero-map :deep(.leaflet-tile) {
-  filter: grayscale(0.5) sepia(0.15) saturate(0.75) brightness(1.02) contrast(0.98);
-}
-</style>

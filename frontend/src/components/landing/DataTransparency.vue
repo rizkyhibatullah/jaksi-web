@@ -26,7 +26,7 @@ const notes = [
     <div class="mx-auto max-w-[1200px] px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
       <div class="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
         <div>
-          <LandingSectionLabel index="05" label="Tentang data" />
+          <LandingSectionLabel index="06" label="Tentang data" />
           <h2 class="mt-2 font-serif text-[31px] leading-tight tracking-tight text-navy-700 sm:text-[38px]">
             Apa adanya, dengan batasnya.
           </h2>

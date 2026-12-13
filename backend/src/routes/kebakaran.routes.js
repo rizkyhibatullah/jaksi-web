@@ -6,6 +6,7 @@ import {
   hidranPresisiRules,
   hidranRules,
   hotspotRules,
+  objekVitalRules,
   posPemadamRules,
   rekomendasiHidranRules,
   risikoKelurahanRules,
@@ -47,6 +48,7 @@ router.get(
   validate,
   controller.rekomendasiHidran,
 );
+router.get('/objek-vital', objekVitalRules, validate, controller.objekVital);
 router.get('/statistik-grafik', controller.statistikGrafik);
 router.get('/analisis-jarak-mitigasi', analisisJarakRules, validate, controller.analisisJarak);
 

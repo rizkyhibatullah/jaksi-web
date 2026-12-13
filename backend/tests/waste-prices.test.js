@@ -214,6 +214,18 @@ test('harga acuan global, riwayat versi, dan snapshot setoran', async (t) => {
       assert.equal(newsItem.effective_from, '2026-11-01');
       assert.equal(newsItem.previous_effective_from, '2020-01-01');
 
+      const defaultNews = await request(app)
+        .get('/api/v1/waste-prices/news')
+        .expect(200);
+      assert.ok(defaultNews.body.data.news.length > 1);
+      const defaultNewsIds = defaultNews.body.data.news.map((row) =>
+        Number(row.price_reference_id),
+      );
+      assert.ok(defaultNewsIds.includes(Number(firstPriceId)));
+      assert.ok(defaultNewsIds.includes(Number(secondPriceId)));
+
+      await request(app).get('/api/v1/waste-prices/news?limit=abc').expect(400);
+
       const history = await adminAgent
         .get(
           `/api/v1/admin/waste-prices/history?waste_class_id=${wasteClass.id}&condition=contaminated`,

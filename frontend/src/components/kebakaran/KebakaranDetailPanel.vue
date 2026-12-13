@@ -115,6 +115,28 @@ function mapsUrl(row) {
           <p class="mt-1 text-[13px] font-semibold text-navy-700">{{ rekomendasi.klaster_st_dbscan ?? '-' }}</p>
         </div>
       </div>
+      <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4">
+        <div class="rounded-xl bg-canvas p-3.5">
+          <p class="text-[10.5px] font-semibold uppercase tracking-wide text-muted">Snap jalan utama</p>
+          <p class="mt-1 text-[13px] font-semibold text-navy-700">{{ rekomendasi.nama_jalan_utama ?? '-' }}</p>
+          <p class="mt-1 text-[11px] text-soft">{{ rekomendasi.kelas_jalan_utama ?? 'Kelas jalan belum tersedia' }}</p>
+        </div>
+        <div class="rounded-xl bg-canvas p-3.5">
+          <p class="text-[10.5px] font-semibold uppercase tracking-wide text-muted">Permukiman ke jalan</p>
+          <p class="mt-1 text-[14px] font-semibold text-navy-700">{{ formatDistance(rekomendasi.jarak_permukiman_ke_jalan_m) }}</p>
+          <p class="mt-1 text-[11px] text-soft">Jarak garis lurus</p>
+        </div>
+        <div class="rounded-xl bg-canvas p-3.5">
+          <p class="text-[10.5px] font-semibold uppercase tracking-wide text-muted">Objek vital terdekat</p>
+          <p class="mt-1 text-[13px] font-semibold text-navy-700">{{ rekomendasi.objek_vital_terdekat ?? '-' }}</p>
+          <p class="mt-1 text-[11px] text-soft">{{ formatDistance(rekomendasi.jarak_objek_vital_m) }} - {{ rekomendasi.kategori_objek_vital_terdekat ?? '-' }}</p>
+        </div>
+        <div class="rounded-xl bg-canvas p-3.5">
+          <p class="text-[10.5px] font-semibold uppercase tracking-wide text-muted">Objek vital <=300 m</p>
+          <p class="mt-1 text-[20px] font-semibold leading-none text-navy-700">{{ formatNumber(rekomendasi.jumlah_objek_vital_300m) }}</p>
+          <p class="mt-1 text-[11px] text-soft">Dalam radius 300 m</p>
+        </div>
+      </div>
       <div class="rounded-xl border border-line p-4">
         <p class="text-[12px] font-semibold text-navy-700">Alasan rekomendasi</p>
         <p class="mt-1 text-[12.5px] leading-relaxed text-soft">{{ rekomendasi.alasan_rekomendasi ?? 'Belum tersedia' }}</p>

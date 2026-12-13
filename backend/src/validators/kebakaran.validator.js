@@ -83,6 +83,17 @@ export const rekomendasiHidranRules = [
   formatGeoJsonRule,
 ];
 
+export const objekVitalRules = [
+  kecamatanRule,
+  query('kategori_objek')
+    .optional()
+    .isString()
+    .trim()
+    .isLength({ min: 1, max: 80 })
+    .withMessage('kategori_objek maksimal 80 karakter'),
+  formatGeoJsonRule,
+];
+
 export const createHidranRules = [
   body('kecamatan')
     .isString()

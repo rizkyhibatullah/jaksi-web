@@ -40,7 +40,10 @@ test('menu landing mobile dapat dibuka dan ditutup dengan Escape', async ({ page
 test('landing menampilkan peta hero dan daftar layanan', async ({ page }) => {
   await page.goto('/');
 
-  await expect(page.locator('.leaflet-container')).toBeVisible();
+  const map = page.getByTestId('hero-map');
+  await expect(map).toBeVisible();
+  await expect(map.locator('.hero-boundary')).toHaveCount(56);
+  await expect.poll(() => map.locator('.hero-facility').count()).toBeGreaterThan(0);
   await expect(page.getByRole('heading', { name: 'Yang bisa Anda lakukan.' })).toBeVisible();
   await expect(page.locator('#layanan').getByRole('link', { name: /Banjir Berulang/ })).toBeVisible();
   await expect(page.locator('footer').getByRole('link', { name: 'Banjir Berulang' })).toBeVisible();
@@ -54,33 +57,20 @@ test('landing menampilkan sorotan deteksi dan kesiapsiagaan kebakaran', async ({
   await expect(page.getByRole('link', { name: /Lihat peta risiko/ })).toBeVisible();
 });
 
-test('popup peta hero dapat ditutup lewat tombol X dan klik di luar', async ({ page }) => {
+test('peta hero menampilkan tooltip fasilitas dan kelurahan', async ({ page }) => {
   await page.goto('/');
 
-  const map = page.locator('.leaflet-container');
-  await expect(map).toBeVisible();
+  const map = page.getByTestId('hero-map');
+  const facility = map.locator('.hero-facility').first();
+  await expect(facility).toBeVisible();
 
-  const point = await page.evaluate(() => {
-    const box = document.querySelector('.leaflet-container').getBoundingClientRect();
-    const marker = [...document.querySelectorAll('.leaflet-marker-icon')].find((element) => {
-      const rect = element.getBoundingClientRect();
-      return rect.width > 0 && rect.left >= box.left && rect.right <= box.right && rect.top >= box.top && rect.bottom <= box.bottom;
-    });
-    const rect = marker.getBoundingClientRect();
-    return { x: rect.left + rect.width / 2, y: rect.top + rect.height / 2 };
-  });
+  await facility.dispatchEvent('mousemove');
+  const tooltip = map.getByRole('tooltip');
+  await expect(tooltip).toBeVisible();
+  await expect(tooltip).toContainText(/Bank Sampah|TPS3R/);
 
-  await page.mouse.click(point.x, point.y);
-  await expect(page.locator('.leaflet-popup')).toBeVisible();
-
-  await page.locator('.leaflet-popup-close-button').click();
-  await expect(page.locator('.leaflet-popup')).toHaveCount(0);
-
-  await page.mouse.click(point.x, point.y);
-  await expect(page.locator('.leaflet-popup')).toBeVisible();
-
-  await page.getByRole('heading', { level: 1 }).click();
-  await expect(page.locator('.leaflet-popup')).toHaveCount(0);
+  await facility.dispatchEvent('mouseleave');
+  await expect(tooltip).toBeHidden();
 });
 
 test('label peta hero tidak menutupi navbar saat halaman di-scroll', async ({ page }) => {
@@ -106,7 +96,7 @@ test('landing tetap rapi di layar kecil', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
 
-  await expect(page.locator('.leaflet-container')).toBeVisible();
+  await expect(page.getByTestId('hero-map')).toBeVisible();
   const layout = await page.evaluate(() => ({
     pageWidth: document.documentElement.scrollWidth,
     viewportWidth: window.innerWidth,
@@ -167,4 +157,84 @@ test('landing menampilkan fallback saat ringkasan kebakaran gagal', async ({ pag
 
   await expect(page.getByRole('heading', { name: 'Risiko kebakaran, per kelurahan.' })).toBeVisible();
   await expect(page.getByText('Ringkasan risiko belum dapat dimuat.')).toBeVisible();
+});
+
+test('landing menampilkan papan harga acuan terbaru', async ({ page }) => {
+  await page.route('**/api/v1/waste-prices/news*', (route) =>
+    route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify({
+        data: {
+          news: [
+            {
+              price_reference_id: 101,
+              waste_class_id: 9,
+              class_code: 'HDPE',
+              display_name: 'HDPE',
+              category: 'Plastik',
+              condition: 'clean',
+              unit: 'kg',
+              price: 4500,
+              effective_from: '2026-12-01',
+              notes: null,
+              created_at: '2026-12-01T10:00:00.000Z',
+              created_by_name: 'Pengelola Unit',
+              previous_price: 4000,
+              previous_effective_from: '2026-11-01',
+              change_amount: 500,
+              change_percentage: 12.5,
+            },
+            {
+              price_reference_id: 102,
+              waste_class_id: 10,
+              class_code: 'PET',
+              display_name: 'PET',
+              category: 'Plastik',
+              condition: 'mixed',
+              unit: 'kg',
+              price: 3200,
+              effective_from: '2026-12-01',
+              notes: null,
+              created_at: '2026-12-01T09:00:00.000Z',
+              created_by_name: 'Pengelola Unit',
+              previous_price: 3400,
+              previous_effective_from: '2026-11-01',
+              change_amount: -200,
+              change_percentage: -5.88,
+            },
+          ],
+        },
+      }),
+    }),
+  );
+
+  await page.goto('/');
+  const section = page.locator('#harga');
+  await section.scrollIntoViewIfNeeded();
+
+  await expect(
+    section.getByRole('heading', { name: 'Harga acuan, dari catatan pengelola.' }),
+  ).toBeVisible();
+  await expect(section.getByText('HDPE', { exact: true }).first()).toBeVisible();
+  await expect(section.getByText('PET', { exact: true }).first()).toBeVisible();
+  await expect(section.getByRole('link', { name: /Lihat semua info harga/ })).toBeVisible();
+  await expect(section.getByRole('button', { name: 'Jeda ticker harga' })).toBeVisible();
+});
+
+test('landing menampilkan fallback saat harga acuan gagal', async ({ page }) => {
+  await page.route('**/api/v1/waste-prices/news*', (route) =>
+    route.fulfill({
+      status: 500,
+      contentType: 'application/json',
+      body: JSON.stringify({ error: { code: 'TEST_ERROR', message: 'Gagal memuat harga uji.' } }),
+    }),
+  );
+
+  await page.goto('/');
+  const section = page.locator('#harga');
+  await section.scrollIntoViewIfNeeded();
+
+  await expect(section.getByText('Harga acuan belum dapat dimuat.')).toBeVisible();
+  await expect(section.getByRole('button', { name: 'Coba lagi' })).toBeVisible();
 });

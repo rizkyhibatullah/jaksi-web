@@ -102,6 +102,9 @@ const mode = ref('risiko');
             <span>{{ formatNumber(row.titik_api_tercakup_200m) }} titik api</span>
             <span>Jarak hidran {{ formatNumber(row.jarak_hidran_eksisting_m) }} m</span>
           </div>
+          <p v-if="row.nama_jalan_utama" class="mt-1 truncate text-[10.5px] text-muted">
+            {{ row.nama_jalan_utama }} - {{ formatNumber(row.jumlah_objek_vital_300m) }} objek vital <=300 m
+          </p>
         </button>
       </template>
     </div>

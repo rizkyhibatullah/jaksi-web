@@ -4,6 +4,7 @@ import LandingHero from '../components/landing/LandingHero.vue';
 import LandingStats from '../components/landing/LandingStats.vue';
 import ServiceGrid from '../components/landing/ServiceGrid.vue';
 import WasteBankBand from '../components/landing/WasteBankBand.vue';
+import PriceBoard from '../components/landing/PriceBoard.vue';
 import DetectionSpotlight from '../components/landing/DetectionSpotlight.vue';
 import FireReadinessBand from '../components/landing/FireReadinessBand.vue';
 import DataTransparency from '../components/landing/DataTransparency.vue';
@@ -13,6 +14,7 @@ import { useAsync } from '../composables/useAsync.js';
 import { getOverview } from '../api/stats.js';
 import { getBoundaries, getFacilitiesGeoJson } from '../api/gis.js';
 import { listWasteClasses } from '../api/wasteClasses.js';
+import { listWastePriceNews } from '../api/wastePrices.js';
 import { getRingkasanKebakaran } from '../api/kebakaran.js';
 
 const {
@@ -39,9 +41,17 @@ const {
   };
 });
 
-const { data: boundaries, run: loadBoundaries } = useAsync(() =>
-  getBoundaries({ simplify: 40 }),
-);
+const {
+  data: boundaries,
+  error: boundariesError,
+  loading: boundariesLoading,
+  run: loadBoundaries,
+} = useAsync(() => getBoundaries({ simplify: 40 }));
+
+function reloadHero() {
+  loadGeo();
+  loadBoundaries();
+}
 
 const {
   data: wasteClasses,
@@ -57,12 +67,20 @@ const {
   run: loadFireSummary,
 } = useAsync(getRingkasanKebakaran);
 
+const {
+  data: priceNews,
+  error: priceNewsError,
+  loading: priceNewsLoading,
+  run: loadPriceNews,
+} = useAsync(() => listWastePriceNews({ limit: 20 }));
+
 onMounted(() => {
   loadOverview();
   loadGeo();
   loadBoundaries();
   loadWasteClasses();
   loadFireSummary();
+  loadPriceNews();
 });
 </script>
 
@@ -73,7 +91,9 @@ onMounted(() => {
       :boundaries="boundaries"
       :loading="geoLoading"
       :error="geoError"
-      @retry="loadGeo"
+      :boundaries-loading="boundariesLoading"
+      :boundaries-error="boundariesError"
+      @retry="reloadHero"
     />
 
     <LandingStats
@@ -86,6 +106,13 @@ onMounted(() => {
     <ServiceGrid />
 
     <WasteBankBand />
+
+    <PriceBoard
+      :items="priceNews ?? []"
+      :loading="priceNewsLoading"
+      :error="priceNewsError"
+      @retry="loadPriceNews"
+    />
 
     <DetectionSpotlight
       :classes="wasteClasses ?? []"

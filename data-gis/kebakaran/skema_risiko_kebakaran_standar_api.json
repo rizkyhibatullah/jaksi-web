@@ -10,7 +10,7 @@
       "latitude": -6.137034,
       "longitude": 106.725125
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.9058,
       "skor_risiko_komposit": 0.9442,
@@ -29,8 +29,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-002",
@@ -43,7 +43,7 @@
       "latitude": -6.16472,
       "longitude": 106.720266
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.9408,
       "skor_risiko_komposit": 0.9639,
@@ -62,8 +62,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-003",
@@ -76,7 +76,7 @@
       "latitude": -6.161824,
       "longitude": 106.740724
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.8339,
       "skor_risiko_komposit": 0.9084,
@@ -88,15 +88,15 @@
       "jumlah_hidran_presisi_terpetakan": 6,
       "titik_api_di_luar_radius_200m": 8,
       "rata_jarak_hidran_m": 703.5,
-      "usulan_hidran_baru": 0
+      "usulan_hidran_baru": 2
     },
     "rekomendasi_pencegahan": [
-      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Pemasangan 2 Titik Hidran Baru (Coverage Gap >200m)",
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-004",
@@ -109,7 +109,7 @@
       "latitude": -6.155754,
       "longitude": 106.76179
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.3908,
       "skor_risiko_komposit": 0.5307,
@@ -127,8 +127,8 @@
       "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-005",
@@ -141,7 +141,7 @@
       "latitude": -6.141763,
       "longitude": 106.751889
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.8364,
       "skor_risiko_komposit": 0.8923,
@@ -160,8 +160,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-006",
@@ -174,7 +174,7 @@
       "latitude": -6.133572,
       "longitude": 106.735675
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.8923,
       "skor_risiko_komposit": 0.9366,
@@ -186,15 +186,15 @@
       "jumlah_hidran_presisi_terpetakan": 6,
       "titik_api_di_luar_radius_200m": 8,
       "rata_jarak_hidran_m": 556.4,
-      "usulan_hidran_baru": 2
+      "usulan_hidran_baru": 1
     },
     "rekomendasi_pencegahan": [
-      "Prioritas Pemasangan 2 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-007",
@@ -207,7 +207,7 @@
       "latitude": -6.162866,
       "longitude": 106.796765
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.0826,
       "skor_risiko_komposit": 0.1944,
@@ -224,8 +224,8 @@
     "rekomendasi_pencegahan": [
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-008",
@@ -238,7 +238,7 @@
       "latitude": -6.169711,
       "longitude": 106.785582
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.122,
       "skor_risiko_komposit": 0.3281,
@@ -256,8 +256,8 @@
       "Prioritas Penambahan & Pemeriksaan Hidran",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-009",
@@ -270,7 +270,7 @@
       "latitude": -6.175962,
       "longitude": 106.799316
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.3016,
       "skor_risiko_komposit": 0.459,
@@ -287,8 +287,8 @@
     "rekomendasi_pencegahan": [
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-010",
@@ -301,7 +301,7 @@
       "latitude": -6.158001,
       "longitude": 106.787638
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.1235,
       "skor_risiko_komposit": 0.3075,
@@ -319,8 +319,8 @@
       "Prioritas Penambahan & Pemeriksaan Hidran",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-011",
@@ -333,7 +333,7 @@
       "latitude": -6.179214,
       "longitude": 106.785917
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.1305,
       "skor_risiko_komposit": 0.337,
@@ -350,8 +350,8 @@
     "rekomendasi_pencegahan": [
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-012",
@@ -364,7 +364,7 @@
       "latitude": -6.150503,
       "longitude": 106.786638
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.179,
       "skor_risiko_komposit": 0.4158,
@@ -382,8 +382,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-013",
@@ -396,7 +396,7 @@
       "latitude": -6.156208,
       "longitude": 106.7754
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.2086,
       "skor_risiko_komposit": 0.4729,
@@ -415,8 +415,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-014",
@@ -429,7 +429,7 @@
       "latitude": -6.152925,
       "longitude": 106.825142
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.1353,
       "skor_risiko_komposit": 0.3407,
@@ -448,8 +448,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-015",
@@ -462,7 +462,7 @@
       "latitude": -6.154011,
       "longitude": 106.813301
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.1059,
       "skor_risiko_komposit": 0.2808,
@@ -481,8 +481,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-016",
@@ -495,7 +495,7 @@
       "latitude": -6.1485,
       "longitude": 106.8198
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.0929,
       "skor_risiko_komposit": 0.2966,
@@ -513,8 +513,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-017",
@@ -527,7 +527,7 @@
       "latitude": -6.145466,
       "longitude": 106.822773
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.1084,
       "skor_risiko_komposit": 0.2901,
@@ -546,8 +546,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-018",
@@ -560,7 +560,7 @@
       "latitude": -6.144121,
       "longitude": 106.818323
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.0881,
       "skor_risiko_komposit": 0.2343,
@@ -578,8 +578,8 @@
       "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-019",
@@ -592,7 +592,7 @@
       "latitude": -6.146038,
       "longitude": 106.8142
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.1424,
       "skor_risiko_komposit": 0.2981,
@@ -611,8 +611,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-020",
@@ -625,7 +625,7 @@
       "latitude": -6.143285,
       "longitude": 106.815023
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.0997,
       "skor_risiko_komposit": 0.2918,
@@ -643,8 +643,8 @@
       "Prioritas Penambahan & Pemeriksaan Hidran",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-021",
@@ -657,7 +657,7 @@
       "latitude": -6.136423,
       "longitude": 106.818132
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.0701,
       "skor_risiko_komposit": 0.3708,
@@ -676,8 +676,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-022",
@@ -690,7 +690,7 @@
       "latitude": -6.14085,
       "longitude": 106.808086
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.1424,
       "skor_risiko_komposit": 0.2972,
@@ -709,8 +709,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-023",
@@ -723,7 +723,7 @@
       "latitude": -6.1508,
       "longitude": 106.8015
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.149,
       "skor_risiko_komposit": 0.4004,
@@ -742,8 +742,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-024",
@@ -756,7 +756,7 @@
       "latitude": -6.152433,
       "longitude": 106.805503
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.1382,
       "skor_risiko_komposit": 0.3112,
@@ -774,8 +774,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-025",
@@ -788,7 +788,7 @@
       "latitude": -6.155295,
       "longitude": 106.8102
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.2312,
       "skor_risiko_komposit": 0.4591,
@@ -807,8 +807,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-026",
@@ -821,7 +821,7 @@
       "latitude": -6.149085,
       "longitude": 106.805438
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.2098,
       "skor_risiko_komposit": 0.4013,
@@ -840,8 +840,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-027",
@@ -854,7 +854,7 @@
       "latitude": -6.151556,
       "longitude": 106.798206
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.228,
       "skor_risiko_komposit": 0.4291,
@@ -873,8 +873,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-028",
@@ -887,7 +887,7 @@
       "latitude": -6.140625,
       "longitude": 106.793152
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.3696,
       "skor_risiko_komposit": 0.51,
@@ -906,8 +906,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-029",
@@ -920,7 +920,7 @@
       "latitude": -6.144521,
       "longitude": 106.79613
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.1925,
       "skor_risiko_komposit": 0.4092,
@@ -939,8 +939,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-030",
@@ -953,7 +953,7 @@
       "latitude": -6.137399,
       "longitude": 106.80495
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.2239,
       "skor_risiko_komposit": 0.4005,
@@ -972,8 +972,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-031",
@@ -986,7 +986,7 @@
       "latitude": -6.138344,
       "longitude": 106.808492
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.1525,
       "skor_risiko_komposit": 0.3137,
@@ -1004,8 +1004,8 @@
       "Prioritas Penambahan & Pemeriksaan Hidran",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-032",
@@ -1018,7 +1018,7 @@
       "latitude": -6.160344,
       "longitude": 106.804569
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.1256,
       "skor_risiko_komposit": 0.3013,
@@ -1037,8 +1037,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-033",
@@ -1051,7 +1051,7 @@
       "latitude": -6.1948,
       "longitude": 106.777405
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.793,
       "skor_risiko_komposit": 0.8806,
@@ -1071,8 +1071,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-034",
@@ -1085,7 +1085,7 @@
       "latitude": -6.209628,
       "longitude": 106.778212
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.1468,
       "skor_risiko_komposit": 0.365,
@@ -1104,8 +1104,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-035",
@@ -1118,7 +1118,7 @@
       "latitude": -6.219444,
       "longitude": 106.771502
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.1704,
       "skor_risiko_komposit": 0.3425,
@@ -1136,8 +1136,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-036",
@@ -1150,7 +1150,7 @@
       "latitude": -6.204057,
       "longitude": 106.769358
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.1812,
       "skor_risiko_komposit": 0.3687,
@@ -1168,8 +1168,8 @@
       "Prioritas Penambahan & Pemeriksaan Hidran",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-037",
@@ -1182,7 +1182,7 @@
       "latitude": -6.174718,
       "longitude": 106.776162
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.7296,
       "skor_risiko_komposit": 0.8298,
@@ -1201,8 +1201,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-038",
@@ -1215,7 +1215,7 @@
       "latitude": -6.168192,
       "longitude": 106.761341
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.1996,
       "skor_risiko_komposit": 0.4448,
@@ -1234,8 +1234,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-039",
@@ -1248,7 +1248,7 @@
       "latitude": -6.17555,
       "longitude": 106.759649
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.2473,
       "skor_risiko_komposit": 0.4768,
@@ -1260,15 +1260,15 @@
       "jumlah_hidran_presisi_terpetakan": 1,
       "titik_api_di_luar_radius_200m": 4,
       "rata_jarak_hidran_m": 1042.8,
-      "usulan_hidran_baru": 1
+      "usulan_hidran_baru": 0
     },
     "rekomendasi_pencegahan": [
-      "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Penambahan & Pemeriksaan Hidran",
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-040",
@@ -1281,7 +1281,7 @@
       "latitude": -6.146963,
       "longitude": 106.695764
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.9339,
       "skor_risiko_komposit": 0.9605,
@@ -1300,8 +1300,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-041",
@@ -1314,7 +1314,7 @@
       "latitude": -6.163757,
       "longitude": 106.710201
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.8244,
       "skor_risiko_komposit": 0.8821,
@@ -1333,8 +1333,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-042",
@@ -1347,7 +1347,7 @@
       "latitude": -6.117228,
       "longitude": 106.715382
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.8245,
       "skor_risiko_komposit": 0.896,
@@ -1359,15 +1359,15 @@
       "jumlah_hidran_presisi_terpetakan": 0,
       "titik_api_di_luar_radius_200m": 11,
       "rata_jarak_hidran_m": 1951.0,
-      "usulan_hidran_baru": 3
+      "usulan_hidran_baru": 2
     },
     "rekomendasi_pencegahan": [
-      "Prioritas Pemasangan 3 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Pemasangan 2 Titik Hidran Baru (Coverage Gap >200m)",
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-043",
@@ -1380,7 +1380,7 @@
       "latitude": -6.107711,
       "longitude": 106.705219
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.5742,
       "skor_risiko_komposit": 0.6978,
@@ -1399,8 +1399,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-044",
@@ -1413,7 +1413,7 @@
       "latitude": -6.13238,
       "longitude": 106.705119
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.8801,
       "skor_risiko_komposit": 0.9278,
@@ -1432,8 +1432,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-045",
@@ -1446,7 +1446,7 @@
       "latitude": -6.200936,
       "longitude": 106.789039
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.5826,
       "skor_risiko_komposit": 0.6857,
@@ -1465,8 +1465,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-046",
@@ -1479,7 +1479,7 @@
       "latitude": -6.188816,
       "longitude": 106.80286
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.1383,
       "skor_risiko_komposit": 0.3332,
@@ -1496,8 +1496,8 @@
     "rekomendasi_pencegahan": [
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-047",
@@ -1510,7 +1510,7 @@
       "latitude": -6.188506,
       "longitude": 106.801082
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.227,
       "skor_risiko_komposit": 0.3764,
@@ -1529,8 +1529,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-048",
@@ -1543,7 +1543,7 @@
       "latitude": -6.17556,
       "longitude": 106.809369
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.1529,
       "skor_risiko_komposit": 0.3281,
@@ -1561,8 +1561,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-049",
@@ -1575,7 +1575,7 @@
       "latitude": -6.189429,
       "longitude": 106.78961
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.1185,
       "skor_risiko_komposit": 0.3752,
@@ -1594,8 +1594,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-050",
@@ -1608,7 +1608,7 @@
       "latitude": -6.186332,
       "longitude": 106.804036
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.115,
       "skor_risiko_komposit": 0.3045,
@@ -1626,8 +1626,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-051",
@@ -1640,7 +1640,7 @@
       "latitude": -6.175789,
       "longitude": 106.739796
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.8554,
       "skor_risiko_komposit": 0.9007,
@@ -1659,8 +1659,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-052",
@@ -1673,7 +1673,7 @@
       "latitude": -6.190616,
       "longitude": 106.734471
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.4956,
       "skor_risiko_komposit": 0.6797,
@@ -1692,8 +1692,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-053",
@@ -1706,7 +1706,7 @@
       "latitude": -6.205245,
       "longitude": 106.733286
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.3385,
       "skor_risiko_komposit": 0.5187,
@@ -1725,8 +1725,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-054",
@@ -1739,7 +1739,7 @@
       "latitude": -6.203835,
       "longitude": 106.755181
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.5866,
       "skor_risiko_komposit": 0.7331,
@@ -1758,8 +1758,8 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-055",
@@ -1772,7 +1772,7 @@
       "latitude": -6.214571,
       "longitude": 106.735499
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.4271,
       "skor_risiko_komposit": 0.6328,
@@ -1790,8 +1790,8 @@
       "Prioritas Penambahan & Pemeriksaan Hidran",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
     "id": "PREVENT-JB-056",
@@ -1804,7 +1804,7 @@
       "latitude": -6.187709,
       "longitude": 106.745232
     },
-    "waktu": "2026-03",
+    "waktu": "2026-12",
     "skor": {
       "probabilitas_risiko_tinggi": 0.4454,
       "skor_risiko_komposit": 0.6414,
@@ -1816,14 +1816,14 @@
       "jumlah_hidran_presisi_terpetakan": 3,
       "titik_api_di_luar_radius_200m": 3,
       "rata_jarak_hidran_m": 813.4,
-      "usulan_hidran_baru": 1
+      "usulan_hidran_baru": 2
     },
     "rekomendasi_pencegahan": [
-      "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Pemasangan 2 Titik Hidran Baru (Coverage Gap >200m)",
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - Data 2024-2026)",
-    "batasan": "Sistem pendukung keputusan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   }
 ]

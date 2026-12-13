@@ -163,7 +163,8 @@ export async function listUnitPrices(date) {
 }
 
 export async function listPriceNews(limit) {
-  const parsedLimit = Number(limit);
+  const parsedLimit =
+    limit === null || limit === undefined || limit === '' ? NaN : Number(limit);
   const safeLimit = Number.isInteger(parsedLimit)
     ? Math.min(MAX_NEWS_LIMIT, Math.max(1, parsedLimit))
     : DEFAULT_NEWS_LIMIT;

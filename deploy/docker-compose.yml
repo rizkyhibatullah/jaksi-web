@@ -1,0 +1,94 @@
+name: jaksi
+
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME:-pilahin_jakarta}
+      POSTGRES_USER: ${DB_USER:-pilahin}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U ${DB_USER:-pilahin} -d ${DB_NAME:-pilahin_jakarta}']
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  backend:
+    build:
+      context: ..
+      dockerfile: backend/Dockerfile
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      NODE_ENV: production
+      TRUST_PROXY: 'true'
+      DB_HOST: db
+      DB_PORT: '5432'
+      KEBAKARAN_DB_HOST: db
+      KEBAKARAN_DB_PORT: '5432'
+      AI_SERVICE_URL: http://ai:8000
+      DATA_GIS_DIR: /app/data-gis
+      DETECTION_STORAGE_DIR: storage/detections
+      WITHDRAWAL_STORAGE_DIR: storage/withdrawals
+    volumes:
+      - ../data-gis:/app/data-gis:ro
+      - backend_storage:/app/backend/storage
+    depends_on:
+      db:
+        condition: service_healthy
+      ai:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:3000/api/v1/health/live').then((r) => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"
+      interval: 10s
+      timeout: 5s
+      retries: 12
+
+  ai:
+    build:
+      context: ..
+      dockerfile: ai-service/Dockerfile
+    restart: unless-stopped
+    expose:
+      - '8000'
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5)"
+      interval: 15s
+      timeout: 10s
+      retries: 20
+      start_period: 30s
+
+  web:
+    build:
+      context: ..
+      dockerfile: frontend/Dockerfile
+    restart: unless-stopped
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS}
+    ports:
+      - '80:80'
+      - '443:443'
+      - '443:443/udp'
+    volumes:
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  db_data:
+  backend_storage:
+  caddy_data:
+  caddy_config:
