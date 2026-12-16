@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test';
 test('landing page publik tampil tanpa sidebar', async ({ page }) => {
   await page.goto('/');
 
-  await expect(page.getByRole('heading', { level: 1, name: /Kenali sampah Anda/i })).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1, name: /Kenali lingkungan/i })).toBeVisible();
   await expect(page.locator('aside')).toHaveCount(0);
   await expect(page.getByRole('link', { name: 'Buka Aplikasi', exact: true })).toBeVisible();
   await expect(page.getByText('Fasilitas tercatat', { exact: true })).toBeVisible();
@@ -37,66 +37,43 @@ test('menu landing mobile dapat dibuka dan ditutup dengan Escape', async ({ page
   await expect(page.getByRole('link', { name: 'Layanan', exact: true })).toBeHidden();
 });
 
-test('landing menampilkan peta hero dan daftar layanan', async ({ page }) => {
+test('landing menampilkan ringkasan modul dan daftar layanan', async ({ page }) => {
   await page.goto('/');
 
-  const map = page.getByTestId('hero-map');
-  await expect(map).toBeVisible();
-  await expect(map.locator('.hero-boundary')).toHaveCount(56);
-  await expect.poll(() => map.locator('.hero-facility').count()).toBeGreaterThan(0);
+  const modules = page.getByTestId('hero-modules');
+  await expect(modules).toBeVisible();
+  await expect(modules.getByRole('link', { name: /Sampah/ })).toContainText('Fasilitas');
+  await expect(modules.getByRole('link', { name: /Kebakaran/ })).toContainText('Hotspot');
+  await expect(modules.getByRole('link', { name: /Banjir/ })).toContainText('Kelurahan kronis');
   await expect(page.getByRole('heading', { name: 'Yang bisa Anda lakukan.' })).toBeVisible();
   await expect(page.locator('#layanan').getByRole('link', { name: /Banjir Berulang/ })).toBeVisible();
+  await expect(page.locator('#layanan').getByRole('link', { name: /Pencegahan Kebakaran/ })).toBeVisible();
   await expect(page.locator('footer').getByRole('link', { name: 'Banjir Berulang' })).toBeVisible();
 });
 
-test('landing menampilkan sorotan deteksi dan kesiapsiagaan kebakaran', async ({ page }) => {
+test('landing menampilkan sorotan deteksi dan kesiapsiagaan lingkungan', async ({ page }) => {
   await page.goto('/');
 
   await expect(page.getByRole('heading', { name: 'Satu foto, lima belas kelas.' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Risiko kebakaran, per kelurahan.' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Banjir berulang, per kelurahan.' })).toBeVisible();
   await expect(page.getByRole('link', { name: /Lihat peta risiko/ })).toBeVisible();
+  await expect(page.getByRole('link', { name: /Lihat peta banjir/ })).toBeVisible();
 });
 
-test('peta hero menampilkan tooltip fasilitas dan kelurahan', async ({ page }) => {
+test('kartu modul hero membuka halaman kebakaran', async ({ page }) => {
   await page.goto('/');
+  await page.getByTestId('hero-modules').getByRole('link', { name: /Kebakaran/ }).click();
 
-  const map = page.getByTestId('hero-map');
-  const facility = map.locator('.hero-facility').first();
-  await expect(facility).toBeVisible();
-
-  await facility.dispatchEvent('mousemove');
-  const tooltip = map.getByRole('tooltip');
-  await expect(tooltip).toBeVisible();
-  await expect(tooltip).toContainText(/Bank Sampah|TPS3R/);
-
-  await facility.dispatchEvent('mouseleave');
-  await expect(tooltip).toBeHidden();
-});
-
-test('label peta hero tidak menutupi navbar saat halaman di-scroll', async ({ page }) => {
-  await page.goto('/');
-
-  const chip = page.locator('.hero-map span', { hasText: 'Peta fasilitas' }).first();
-  await expect(chip).toBeVisible();
-
-  const chipTop = await chip.evaluate((element) => element.getBoundingClientRect().top + window.scrollY);
-  await page.evaluate((top) => window.scrollTo(0, Math.max(0, top - 30)), chipTop);
-  await page.waitForTimeout(200);
-
-  const coveredByHeader = await chip.evaluate((element) => {
-    const rect = element.getBoundingClientRect();
-    const hit = document.elementFromPoint(rect.left + rect.width / 2, Math.max(rect.top + rect.height / 2, 1));
-    return Boolean(hit?.closest('header'));
-  });
-
-  expect(coveredByHeader).toBe(true);
+  await expect(page).toHaveURL(/\/kebakaran$/);
+  await expect(page.getByRole('heading', { name: 'Pencegahan Kebakaran' })).toBeVisible();
 });
 
 test('landing tetap rapi di layar kecil', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
 
-  await expect(page.getByTestId('hero-map')).toBeVisible();
+  await expect(page.getByTestId('hero-modules')).toBeVisible();
   const layout = await page.evaluate(() => ({
     pageWidth: document.documentElement.scrollWidth,
     viewportWidth: window.innerWidth,

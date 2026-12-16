@@ -4,6 +4,8 @@ import { formatNumber } from '../../utils/format.js';
 
 const props = defineProps({
   overview: { type: Object, default: null },
+  fireSummary: { type: Object, default: null },
+  floodSummary: { type: Object, default: null },
   loading: { type: Boolean, default: false },
   error: { type: Object, default: null },
 });
@@ -15,16 +17,11 @@ const stats = computed(() => {
     return [];
   }
 
-  return [
+  const items = [
     {
       key: 'facilities',
       label: 'Fasilitas tercatat',
       value: formatNumber(props.overview.facilities.total),
-    },
-    {
-      key: 'mapped',
-      label: 'Titik terpetakan',
-      value: formatNumber(props.overview.facilities.with_coordinates),
     },
     {
       key: 'classes',
@@ -32,6 +29,25 @@ const stats = computed(() => {
       value: formatNumber(props.overview.waste_classes.total),
     },
   ];
+
+  const fire = props.fireSummary?.ringkasan;
+  if (fire) {
+    items.push({
+      key: 'fire',
+      label: 'Hotspot kebakaran',
+      value: formatNumber(fire.total_hotspot ?? 0),
+    });
+  }
+
+  if (props.floodSummary) {
+    items.push({
+      key: 'flood',
+      label: 'Kelurahan kronis banjir',
+      value: formatNumber(props.floodSummary.chronic ?? 0),
+    });
+  }
+
+  return items;
 });
 
 const totalFacilities = computed(() => props.overview?.facilities?.total ?? 0);
@@ -68,8 +84,8 @@ const mappedPercent = computed(() => {
       </div>
 
       <div v-if="loading" class="mt-4 grid gap-6 lg:grid-cols-[1fr_340px] lg:items-end">
-        <div class="grid grid-cols-3 gap-6" aria-live="polite">
-          <div v-for="index in 3" :key="index">
+        <div class="grid grid-cols-2 gap-5 sm:grid-cols-4" aria-live="polite">
+          <div v-for="index in 4" :key="index">
             <span class="block h-2.5 w-20 animate-pulse rounded bg-line"></span>
             <span class="mt-3 block h-6 w-16 animate-pulse rounded bg-line"></span>
           </div>
@@ -89,7 +105,7 @@ const mappedPercent = computed(() => {
       </div>
 
       <div v-else-if="stats.length" class="mt-4 grid gap-6 lg:grid-cols-[1fr_340px] lg:items-end">
-        <dl class="grid grid-cols-3 gap-6">
+        <dl class="grid grid-cols-2 gap-5 sm:grid-cols-4">
           <div v-for="stat in stats" :key="stat.key">
             <dt class="text-[11px] font-semibold uppercase tracking-[0.1em] text-muted">{{ stat.label }}</dt>
             <dd class="mt-1.5 font-mono text-[26px] font-semibold leading-none tracking-tight text-navy-700">

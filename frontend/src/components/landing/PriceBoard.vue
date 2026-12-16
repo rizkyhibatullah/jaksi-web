@@ -169,7 +169,7 @@ onBeforeUnmount(() => {
     <div class="mx-auto max-w-[1200px] px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
       <div class="grid gap-8 lg:grid-cols-[0.72fr_1.28fr] lg:items-start lg:gap-14">
         <div v-reveal class="lg:pt-1">
-          <LandingSectionLabel index="03" label="Info harga" />
+          <LandingSectionLabel index="04" label="Info harga" />
           <h2 class="mt-2 max-w-sm font-serif text-[31px] leading-tight tracking-tight text-navy-700 sm:text-[38px]">
             Harga acuan, dari catatan pengelola.
           </h2>

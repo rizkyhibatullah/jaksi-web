@@ -1,29 +1,68 @@
 <script setup>
 import { computed } from 'vue';
 import AppIcon from '../ui/AppIcon.vue';
-import LandingVectorMap from './LandingVectorMap.vue';
+import { formatNumber } from '../../utils/format.js';
 
 const props = defineProps({
-  facilities: { type: Array, default: () => [] },
-  boundaries: { type: Object, default: null },
-  loading: { type: Boolean, default: false },
-  error: { type: Object, default: null },
-  boundariesLoading: { type: Boolean, default: false },
-  boundariesError: { type: Object, default: null },
+  overview: { type: Object, default: null },
+  overviewLoading: { type: Boolean, default: false },
+  overviewError: { type: Object, default: null },
+  fireSummary: { type: Object, default: null },
+  fireLoading: { type: Boolean, default: false },
+  fireError: { type: Object, default: null },
+  floodSummary: { type: Object, default: null },
 });
 
-defineEmits(['retry']);
+function statValue(value) {
+  return value === null || value === undefined ? '–' : formatNumber(value);
+}
 
-const hasPoints = computed(() => props.facilities.length > 0);
-const hasBoundaries = computed(() => (props.boundaries?.features?.length ?? 0) > 0);
-const isLoading = computed(() => props.loading || props.boundariesLoading);
-const showMap = computed(() => !isLoading.value && !props.error && !props.boundariesError && hasPoints.value && hasBoundaries.value);
+const fire = computed(() => props.fireSummary?.ringkasan ?? null);
 
-const legend = [
-  { label: 'BSU', dot: 'bg-brand-500' },
-  { label: 'BSI', dot: 'bg-eco-500' },
-  { label: 'TPS3R', dot: 'bg-warn-500' },
-];
+const modules = computed(() => [
+  {
+    key: 'sampah',
+    title: 'Sampah',
+    caption: 'Deteksi foto, pemilahan, fasilitas.',
+    icon: 'leaf',
+    tone: 'bg-brand-50 text-brand-500',
+    to: { name: 'deteksi' },
+    loading: props.overviewLoading || (!props.overview && !props.overviewError),
+    error: Boolean(props.overviewError),
+    stats: [
+      { label: 'Fasilitas', value: statValue(props.overview?.facilities?.total) },
+      { label: 'Kelas sampah', value: statValue(props.overview?.waste_classes?.total) },
+    ],
+  },
+  {
+    key: 'kebakaran',
+    title: 'Kebakaran',
+    caption: 'Risiko, hotspot, pos pemadam, hidran.',
+    icon: 'flame',
+    tone: 'bg-danger-100 text-danger-500',
+    to: { name: 'kebakaran' },
+    loading: props.fireLoading || (!fire.value && !props.fireError),
+    error: Boolean(props.fireError),
+    stats: [
+      { label: 'Hotspot', value: statValue(fire.value?.total_hotspot) },
+      { label: 'Hidran', value: statValue(fire.value?.total_hidran_unit) },
+    ],
+  },
+  {
+    key: 'banjir',
+    title: 'Banjir',
+    caption: 'Kekambuhan banjir per kelurahan.',
+    icon: 'droplet',
+    tone: 'bg-info-50 text-info-500',
+    to: { name: 'banjir' },
+    loading: false,
+    error: !props.floodSummary,
+    stats: [
+      { label: 'Kelurahan kronis', value: statValue(props.floodSummary?.chronic) },
+      { label: 'Klaster rawan', value: statValue(props.floodSummary?.hotspots) },
+    ],
+  },
+]);
 </script>
 
 <template>
@@ -36,8 +75,8 @@ const legend = [
         </p>
 
         <h1 class="mt-5 font-serif text-[34px] leading-[1.04] tracking-tight text-navy-700 sm:text-[46px] lg:text-[54px]">
-          <span class="block">Kenali sampah Anda.</span>
-          <span class="block text-brand-500">Temukan fasilitasnya.</span>
+          <span class="block">Kenali lingkungan</span>
+          <span class="block text-brand-500">Jakarta Barat.</span>
         </h1>
 
         <p class="mt-5 max-w-lg text-[14px] leading-relaxed text-soft sm:text-[15px]">
@@ -49,63 +88,47 @@ const legend = [
             <AppIcon name="camera" :size="16" />
             Mulai deteksi
           </RouterLink>
-          <RouterLink :to="{ name: 'peta' }" class="btn btn-secondary">
-            <AppIcon name="map" :size="16" />
-            Jelajahi peta
+          <RouterLink :to="{ name: 'landing', hash: '#layanan' }" class="btn btn-secondary">
+            <AppIcon name="layers" :size="16" />
+            Jelajahi layanan
           </RouterLink>
         </div>
       </div>
 
-      <div class="hero-map relative z-0 isolate" data-testid="hero-map">
-        <div
-          v-if="isLoading"
-          class="flex h-[360px] items-center justify-center rounded-card border border-line bg-canvas sm:h-[400px]"
-          aria-hidden="true"
+      <div class="grid gap-3" data-testid="hero-modules">
+        <RouterLink
+          v-for="module in modules"
+          :key="module.key"
+          :to="module.to"
+          class="group flex items-center gap-4 rounded-card border border-line bg-paper px-4 py-4 transition hover:border-brand-300 hover:shadow-soft sm:px-5"
         >
-          <span class="h-7 w-7 animate-spin rounded-full border-[3px] border-line border-t-brand-400"></span>
-        </div>
-
-        <div
-          v-else-if="!showMap"
-          class="flex h-[360px] flex-col items-center justify-center gap-3 rounded-card border border-line bg-canvas px-6 text-center sm:h-[400px]"
-        >
-          <AppIcon name="map" :size="22" class="text-muted" />
-          <p class="max-w-xs text-[12.5px] leading-relaxed text-soft">
-            Pratinjau peta belum tersedia. Anda tetap bisa membuka peta fasilitas.
-          </p>
-          <div class="flex flex-wrap justify-center gap-2">
-            <RouterLink :to="{ name: 'peta' }" class="btn btn-secondary btn-sm">Buka peta</RouterLink>
-            <button v-if="error || boundariesError" type="button" class="btn btn-ghost btn-sm" @click="$emit('retry')">Coba lagi</button>
-          </div>
-        </div>
-
-        <template v-else>
-          <LandingVectorMap
-            :facilities="facilities"
-            :boundaries="boundaries"
-            height-class="h-[360px] sm:h-[400px]"
-          />
-
-          <span class="pointer-events-none absolute left-3 top-3 z-[900] inline-flex items-center gap-1.5 rounded-md border border-line bg-paper/95 px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-muted shadow-soft">
-            <span class="h-1.5 w-1.5 rounded-full bg-eco-500" aria-hidden="true"></span>
-            Peta fasilitas
+          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg ring-1 ring-line" :class="module.tone">
+            <AppIcon :name="module.icon" :size="19" />
           </span>
-
-          <div class="pointer-events-none absolute bottom-3 left-3 z-[900] flex items-center gap-3 rounded-md border border-line bg-paper/95 px-2.5 py-1.5 shadow-soft">
-            <span v-for="item in legend" :key="item.label" class="inline-flex items-center gap-1.5 text-[10px] text-soft">
-              <span class="h-2 w-2 rounded-full" :class="item.dot" aria-hidden="true"></span>
-              {{ item.label }}
+          <span class="min-w-0 flex-1">
+            <span class="flex items-center justify-between gap-3">
+              <span class="text-[14px] font-semibold text-navy-700">{{ module.title }}</span>
+              <AppIcon
+                name="chevronRight"
+                :size="14"
+                class="shrink-0 text-muted transition group-hover:translate-x-0.5 group-hover:text-brand-500"
+              />
             </span>
-          </div>
+            <span class="mt-0.5 block text-[11.5px] leading-relaxed text-muted">{{ module.caption }}</span>
 
-          <RouterLink
-            :to="{ name: 'peta' }"
-            class="absolute bottom-3 right-3 z-[900] inline-flex items-center gap-1 rounded-md border border-line bg-paper/95 px-2.5 py-1.5 text-[11px] font-semibold text-brand-500 shadow-soft transition hover:bg-paper"
-          >
-            Buka peta
-            <AppIcon name="chevronRight" :size="12" />
-          </RouterLink>
-        </template>
+            <span v-if="module.loading" class="mt-2.5 flex gap-4" aria-hidden="true">
+              <span class="block h-3.5 w-20 animate-pulse rounded bg-line"></span>
+              <span class="block h-3.5 w-24 animate-pulse rounded bg-line"></span>
+            </span>
+            <span v-else-if="module.error" class="mt-2 block text-[11px] text-muted">Data belum tersedia</span>
+            <span v-else class="mt-2 flex flex-wrap items-baseline gap-x-4 gap-y-1">
+              <span v-for="stat in module.stats" :key="stat.label" class="inline-flex items-baseline gap-1.5">
+                <span class="font-mono text-[15px] font-semibold leading-none text-navy-700">{{ stat.value }}</span>
+                <span class="text-[10.5px] text-muted">{{ stat.label }}</span>
+              </span>
+            </span>
+          </span>
+        </RouterLink>
       </div>
     </div>
   </section>

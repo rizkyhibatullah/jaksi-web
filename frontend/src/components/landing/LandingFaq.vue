@@ -14,6 +14,16 @@ const faqs = [
       'Fasilitas dan batas wilayah berasal dari data terbuka Jakarta Barat. Harga bank sampah dikelola administrator dan disimpan per versi, sehingga setoran memakai harga yang berlaku pada tanggal setoran.',
   },
   {
+    question: 'Dari mana data kebakaran dan banjir berasal?',
+    answer:
+      'Data kebakaran mencakup kategori risiko kelurahan, hotspot, pos pemadam, hidran, dan objek vital. Data banjir berulang bersifat statis dari empat periode (2020, 2023, 2024, 2025). Keduanya mengikuti sumber yang tersedia dan bukan prediksi.',
+  },
+  {
+    question: 'Apa arti kelurahan kronis dan klaster rawan banjir?',
+    answer:
+      'Kelurahan kronis berarti tercatat banjir di semua periode data. Klaster rawan menandai kawasan yang bersama kelurahan tetangganya lebih sering banjir daripada kebetulan; kelurahan kronis belum tentu masuk klaster rawan.',
+  },
+  {
     question: 'Apakah semua fasilitas menerima semua jenis sampah?',
     answer:
       'Belum tentu. Status dan material yang diterima perlu diverifikasi per fasilitas. Periksa detail fasilitas sebelum datang.',
@@ -46,7 +56,7 @@ const faqs = [
             Hal yang sering ditanyakan.
           </h2>
           <p class="mt-3 max-w-sm text-[13.5px] leading-relaxed text-soft">
-            Jawaban singkat soal data, deteksi, dan tabungan sampah.
+            Jawaban singkat soal data, deteksi, kebencanaan, dan tabungan sampah.
           </p>
           <RouterLink
             :to="{ name: 'pemilahan' }"

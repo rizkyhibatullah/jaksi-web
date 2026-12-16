@@ -6,17 +6,17 @@ const notes = [
   {
     icon: 'database',
     title: 'Sumber terbuka',
-    text: 'Fasilitas, harga, dan batas wilayah berasal dari data terbuka Jakarta Barat.',
+    text: 'Fasilitas, harga, batas wilayah, serta data kebakaran dan banjir berasal dari data terbuka Jakarta Barat.',
   },
   {
     icon: 'check',
     title: 'Status apa adanya',
-    text: 'Harga dan material yang belum terverifikasi tidak dianggap final.',
+    text: 'Harga, material, dan hidran yang belum terverifikasi tidak dianggap final.',
   },
   {
     icon: 'info',
     title: 'Batas yang jelas',
-    text: 'Jarak rekomendasi berupa garis lurus; fasilitas tanpa koordinat tidak tampil di peta.',
+    text: 'Jarak rekomendasi berupa garis lurus; data banjir mencakup empat periode; fasilitas tanpa koordinat tidak tampil di peta.',
   },
 ];
 </script>
