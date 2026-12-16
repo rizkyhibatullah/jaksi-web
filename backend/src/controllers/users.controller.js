@@ -55,6 +55,18 @@ export async function createManager(req, res) {
   return sendData(res, result);
 }
 
+export async function createAdmin(req, res) {
+  const result = await usersService.createAdmin(req.user, {
+    display_name: bodyValue(req, 'display_name'),
+    email: bodyValue(req, 'email'),
+    phone: bodyValue(req, 'phone', null),
+    role: bodyValue(req, 'role', null),
+    temporary_password: bodyValue(req, 'temporary_password'),
+  });
+  res.status(201);
+  return sendData(res, result);
+}
+
 export async function createNasabah(req, res) {
   const result = await usersService.createNasabah(req.user, {
     display_name: bodyValue(req, 'display_name'),

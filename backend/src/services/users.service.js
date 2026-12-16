@@ -21,6 +21,7 @@ import { resolveRegion } from './region.service.js';
 const BCRYPT_ROUNDS = 12;
 const DEFAULT_PAGE_SIZE = 20;
 const MAX_PAGE_SIZE = 100;
+const ADMIN_CREATION_ROLES = [ROLES.MODULE_ADMIN, ROLES.SUPER_ADMIN];
 
 function pagination(page, limit) {
   const safePage = Math.max(1, Number(page) || 1);
@@ -209,6 +210,56 @@ export async function createManager(actor, payload) {
   });
 
   return { user: summarizeUser({ ...user, unit_id: unit.id, unit_name: unit.name }), temporary_password: temporaryPassword };
+}
+
+export async function createAdmin(actor, payload) {
+  if (actor.role !== ROLES.SUPER_ADMIN) {
+    throw new HttpError(403, 'FORBIDDEN', 'Hanya super admin yang dapat membuat akun admin.');
+  }
+  const role = payload.role ?? ROLES.MODULE_ADMIN;
+  if (!ADMIN_CREATION_ROLES.includes(role)) {
+    throw new HttpError(
+      400,
+      'VALIDATION_ERROR',
+      'Role admin harus module_admin atau super_admin.',
+    );
+  }
+  if (!payload.email) {
+    throw new HttpError(400, 'VALIDATION_ERROR', 'Email wajib diisi untuk akun admin.');
+  }
+
+  const temporaryPassword = resolveTemporaryPassword(payload.temporary_password);
+  const passwordHash = await bcrypt.hash(temporaryPassword, BCRYPT_ROUNDS);
+
+  const user = await withTransaction(async (client) => {
+    await assertUniqueIdentity({ email: payload.email, phone: payload.phone }, client);
+    const created = await adminRepository.createUser(
+      {
+        email: payload.email,
+        passwordHash,
+        displayName: payload.display_name,
+        phone: payload.phone ?? null,
+        role,
+        isActive: true,
+        mustChangePassword: true,
+        createdBy: actor.id,
+      },
+      client,
+    );
+    await auditRepository.record(
+      {
+        actorUserId: actor.id,
+        action: 'admin_created',
+        entityType: 'user',
+        entityId: created.id,
+        details: { role },
+      },
+      client,
+    );
+    return created;
+  });
+
+  return { user: summarizeUser(user), temporary_password: temporaryPassword };
 }
 
 export async function createNasabah(actor, payload) {

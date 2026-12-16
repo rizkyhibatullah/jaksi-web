@@ -1,5 +1,5 @@
 <script setup>
-import { onMounted, reactive, ref } from 'vue';
+import { computed, onMounted, reactive, ref } from 'vue';
 import { useRouter } from 'vue-router';
 import PageHeader from '../components/ui/PageHeader.vue';
 import AppIcon from '../components/ui/AppIcon.vue';
@@ -21,10 +21,21 @@ const error = ref(null);
 const actionError = ref('');
 const credentials = ref(null);
 const saving = ref(false);
+const showAdminForm = ref(false);
 const showManagerForm = ref(false);
 const showNasabahForm = ref(false);
 
+const isSuperAdmin = computed(() => auth.role === 'super_admin');
+
 const filters = reactive({ search: '', role: '', status: '' });
+
+const adminForm = reactive({
+  display_name: '',
+  email: '',
+  phone: '',
+  role: 'module_admin',
+  temporary_password: '',
+});
 
 const managerForm = reactive({
   display_name: '',
@@ -97,6 +108,33 @@ async function applyFilters() {
     rows.value = list.rows;
   } catch (caught) {
     actionError.value = caught.message;
+  }
+}
+
+async function submitAdmin() {
+  actionError.value = '';
+  credentials.value = null;
+  saving.value = true;
+  try {
+    const result = await usersApi.createAdmin({
+      display_name: adminForm.display_name.trim(),
+      email: adminForm.email.trim(),
+      phone: adminForm.phone.trim() || null,
+      role: adminForm.role,
+      temporary_password: adminForm.temporary_password || undefined,
+    });
+    credentials.value = result;
+    adminForm.display_name = '';
+    adminForm.email = '';
+    adminForm.phone = '';
+    adminForm.role = 'module_admin';
+    adminForm.temporary_password = '';
+    showAdminForm.value = false;
+    await loadData();
+  } catch (caught) {
+    actionError.value = caught.message;
+  } finally {
+    saving.value = false;
   }
 }
 
@@ -258,6 +296,15 @@ onMounted(loadData);
             <p class="card-sub">Gunakan filter untuk mempersempit daftar.</p>
           </div>
           <div class="flex flex-wrap gap-2">
+            <button
+              v-if="isSuperAdmin"
+              type="button"
+              class="btn btn-secondary btn-sm"
+              @click="showAdminForm = !showAdminForm"
+            >
+              <AppIcon name="lock" :size="14" />
+              Buat admin
+            </button>
             <button type="button" class="btn btn-secondary btn-sm" @click="showManagerForm = !showManagerForm">
               <AppIcon name="plus" :size="14" />
               Pengelola
@@ -276,6 +323,42 @@ onMounted(loadData);
           >
             {{ actionError }}
           </div>
+
+          <form
+            v-if="showAdminForm && isSuperAdmin"
+            class="grid gap-3 rounded-xl border border-line bg-canvas p-4 sm:grid-cols-2"
+            @submit.prevent="submitAdmin"
+          >
+            <div>
+              <label for="ad-name" class="label">Nama lengkap</label>
+              <input id="ad-name" v-model="adminForm.display_name" class="input" required />
+            </div>
+            <div>
+              <label for="ad-email" class="label">Email</label>
+              <input id="ad-email" v-model="adminForm.email" type="email" class="input" required />
+            </div>
+            <div>
+              <label for="ad-phone" class="label">Nomor HP (opsional)</label>
+              <input id="ad-phone" v-model="adminForm.phone" class="input" inputmode="tel" />
+            </div>
+            <div>
+              <label for="ad-role" class="label">Role</label>
+              <select id="ad-role" v-model="adminForm.role" class="input" required>
+                <option value="module_admin">Admin modul</option>
+                <option value="super_admin">Super admin</option>
+              </select>
+            </div>
+            <div class="sm:col-span-2">
+              <label for="ad-password" class="label">Password sementara (opsional)</label>
+              <input id="ad-password" v-model="adminForm.temporary_password" class="input" minlength="8" />
+            </div>
+            <div class="flex justify-end gap-2 sm:col-span-2">
+              <button type="button" class="btn btn-secondary btn-sm" @click="showAdminForm = false">Batal</button>
+              <button type="submit" class="btn btn-primary btn-sm" :disabled="saving">
+                {{ saving ? 'Menyimpan...' : 'Buat admin' }}
+              </button>
+            </div>
+          </form>
 
           <form
             v-if="showManagerForm"

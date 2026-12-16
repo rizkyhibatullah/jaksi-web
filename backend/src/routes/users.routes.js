@@ -1,8 +1,9 @@
 import { Router } from 'express';
 import { validate } from '../middlewares/validate.js';
 import { requireAuth, requirePasswordChanged, requireRole } from '../middlewares/auth.js';
-import { ADMIN_ROLES } from '../constants/roles.js';
+import { ADMIN_ROLES, ROLES } from '../constants/roles.js';
 import {
+  createAdminRules,
   createManagerRules,
   createNasabahRules,
   listUsersRules,
@@ -19,6 +20,13 @@ router.use(requireAuth, requirePasswordChanged, requireRole(...ADMIN_ROLES));
 router.get('/', listUsersRules, validate, controller.list);
 router.get('/stats', controller.stats);
 router.post('/managers', createManagerRules, validate, controller.createManager);
+router.post(
+  '/admins',
+  requireRole(ROLES.SUPER_ADMIN),
+  createAdminRules,
+  validate,
+  controller.createAdmin,
+);
 router.post('/nasabah', createNasabahRules, validate, controller.createNasabah);
 router.get('/:id', userIdRule, validate, controller.detail);
 router.patch('/:id', updateUserRules, validate, controller.update);

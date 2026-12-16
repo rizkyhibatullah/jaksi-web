@@ -20,6 +20,11 @@ export async function createManager(body) {
   return payload.data;
 }
 
+export async function createAdmin(body) {
+  const payload = await post('/admin/users/admins', body);
+  return payload.data;
+}
+
 export async function createNasabah(body) {
   const payload = await post('/admin/users/nasabah', body);
   return payload.data;

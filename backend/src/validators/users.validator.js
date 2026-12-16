@@ -1,6 +1,6 @@
 import { body, query } from 'express-validator';
 import { idParamRule } from './common.js';
-import { ALL_ROLES } from '../constants/roles.js';
+import { ROLES, ALL_ROLES } from '../constants/roles.js';
 
 const PHONE_PATTERN = /^(\+62|62|0)8\d{7,12}$/;
 
@@ -77,6 +77,27 @@ export const createManagerRules = [
     .isInt({ min: 1 })
     .withMessage('unit_id wajib diisi.')
     .toInt(),
+  body('temporary_password')
+    .optional({ values: 'null' })
+    .isString()
+    .isLength({ min: 8, max: 200 })
+    .withMessage('Password sementara minimal 8 karakter.'),
+];
+
+export const createAdminRules = [
+  displayNameRule(),
+  body('email')
+    .isString()
+    .withMessage('Email wajib diisi untuk akun admin.')
+    .trim()
+    .isEmail()
+    .withMessage('Email tidak valid.')
+    .normalizeEmail(),
+  phoneRule(true),
+  body('role')
+    .optional({ values: 'null' })
+    .isIn([ROLES.MODULE_ADMIN, ROLES.SUPER_ADMIN])
+    .withMessage('Role admin harus module_admin atau super_admin.'),
   body('temporary_password')
     .optional({ values: 'null' })
     .isString()
