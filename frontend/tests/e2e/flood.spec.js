@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('banjir berulang', () => {
-  test('memuat peta, ringkasan, dan rincian awal', async ({ page }) => {
+  test('memuat peta, ringkasan, dan rincian awal tanpa memilih kelurahan', async ({ page }) => {
     await page.goto('/banjir');
 
     await expect(page.getByRole('heading', { level: 2, name: 'Banjir Berulang' })).toBeVisible();
@@ -10,7 +10,11 @@ test.describe('banjir berulang', () => {
     await expect(page.locator('.flood-map-river').first()).toBeVisible();
     await expect(page.locator('.flood-map-point')).toHaveCount(30);
     await expect(page.locator('.data-table tbody tr')).toHaveCount(56);
-    await expect(page.getByRole('heading', { name: /Rawa Buaya/ })).toBeVisible();
+    await expect(page.getByLabel('Filter kecamatan')).toHaveValue('Semua');
+    await expect(page.getByRole('heading', { name: 'Rincian kelurahan' })).toBeVisible();
+    await expect(page.getByText('Pilih sebuah kelurahan pada peta atau tabel peringkat')).toBeVisible();
+    await expect(page.getByRole('heading', { name: /Rawa Buaya/ })).toHaveCount(0);
+    await expect(page.locator('.flood-map-path.is-selected')).toHaveCount(0);
     await expect(page.getByText('14 dari 56')).toBeVisible();
     await expect(page.getByText('4 dari 14')).toBeVisible();
   });
@@ -74,11 +78,16 @@ test.describe('banjir berulang', () => {
 
     await page.getByLabel('Cari kelurahan').fill('Jelambar');
     await expect(page.locator('.data-table tbody tr')).toHaveCount(2);
+    await page.getByRole('row', { name: /Jelambar/ }).first().click();
+    await expect(page.locator('.flood-map-path.is-selected')).toHaveCount(1);
 
     await page.getByRole('button', { name: 'Atur ulang' }).click();
     await expect(page.getByLabel('Cari kelurahan')).toHaveValue('');
+    await expect(page.getByLabel('Filter kecamatan')).toHaveValue('Semua');
     await expect(page.locator('.data-table tbody tr')).toHaveCount(56);
     await expect(page.locator('.flood-map-path.is-dim')).toHaveCount(0);
+    await expect(page.locator('.flood-map-path.is-selected')).toHaveCount(0);
+    await expect(page.getByRole('heading', { name: 'Rincian kelurahan' })).toBeVisible();
   });
 
   test('mengganti lapisan dan menampilkan titik rawan', async ({ page }) => {

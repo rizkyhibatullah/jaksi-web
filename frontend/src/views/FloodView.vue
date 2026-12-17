@@ -24,7 +24,7 @@ const kecamatan = ref('Semua');
 const showPoints = ref(true);
 const showRivers = ref(true);
 const tableResetKey = ref(0);
-const selectedIndex = ref(allRows.reduce((best, item) => (item.row.skor > best.row.skor ? item : best)).index);
+const selectedIndex = ref(null);
 
 const selectedRow = computed(() => floodData.kel[selectedIndex.value] ?? null);
 const layerDefinition = computed(() => FLOOD_LAYERS[layer.value] ?? FLOOD_LAYERS.kelas);
@@ -52,6 +52,7 @@ function selectRow(index) {
 }
 
 function resetFilters() {
+  selectedIndex.value = null;
   layer.value = 'kelas';
   kecamatan.value = 'Semua';
   showPoints.value = true;
