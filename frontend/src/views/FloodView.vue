@@ -9,10 +9,10 @@ import FloodTable from '../components/flood/FloodTable.vue';
 import { floodData } from '../data/floodData.js';
 import {
   FLOOD_GLOSSARY,
+  FLOOD_LAYER_GROUPS,
   FLOOD_LAYER_OPTIONS,
   FLOOD_LAYERS,
   FLOOD_NOTES,
-  formatFloodNumber,
   getFloodSummary,
 } from '../utils/flood.js';
 
@@ -21,7 +21,8 @@ const summary = getFloodSummary(floodData);
 
 const layer = ref('kelas');
 const kecamatan = ref('Semua');
-const showPoints = ref(false);
+const showPoints = ref(true);
+const showRivers = ref(true);
 const tableResetKey = ref(0);
 const selectedIndex = ref(allRows.reduce((best, item) => (item.row.skor > best.row.skor ? item : best)).index);
 
@@ -30,6 +31,13 @@ const layerDefinition = computed(() => FLOOD_LAYERS[layer.value] ?? FLOOD_LAYERS
 
 const kecamatanOptions = computed(() =>
   [...new Set(floodData.kel.map((row) => row.kec))].sort((a, b) => a.localeCompare(b, 'id')),
+);
+
+const layerGroups = computed(() =>
+  FLOOD_LAYER_GROUPS.map((group) => ({
+    ...group,
+    options: FLOOD_LAYER_OPTIONS.filter((option) => option.group === group.key),
+  })),
 );
 
 const tableRows = computed(() =>
@@ -46,7 +54,8 @@ function selectRow(index) {
 function resetFilters() {
   layer.value = 'kelas';
   kecamatan.value = 'Semua';
-  showPoints.value = false;
+  showPoints.value = true;
+  showRivers.value = true;
   tableResetKey.value += 1;
 }
 </script>
@@ -55,21 +64,14 @@ function resetFilters() {
   <div>
     <PageHeader
       title="Banjir Berulang"
-      subtitle="Peta kelurahan yang berulang kali banjir di Jakarta Barat, pola pengelompokan wilayah, dan rincian rekam banjir dari empat periode data."
+      subtitle="Peta kelurahan yang berulang kali banjir di Jakarta Barat, pola pengelompokan wilayah, kedekatan ke sungai/kanal, dan indikasi awal kajian mitigasi dari empat periode data."
     >
       <template #actions>
         <StatusPill tone="muted">Data statis · 4 periode</StatusPill>
       </template>
     </PageHeader>
 
-    <div class="grid grid-cols-2 gap-3 lg:grid-cols-4">
-      <StatCard
-        label="Tingkat pengelompokan"
-        :value="formatFloodNumber(summary.moran, 3)"
-        hint="Skala 0–1; makin dekat 1, makin mengelompok."
-        icon="layers"
-        tone="danger"
-      />
+    <div class="grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-5">
       <StatCard
         label="Kelurahan kronis"
         :value="`${summary.chronic} dari ${summary.total}`"
@@ -85,9 +87,23 @@ function resetFilters() {
         tone="danger"
       />
       <StatCard
-        label="Titik di klaster rawan"
-        :value="`${summary.pointsInHotspots} dari ${summary.points}`"
-        hint="Titik rawan resmi 2024."
+        label="Kronis dekat sungai"
+        :value="`${summary.chronicNearRiver} dari ${summary.chronic}`"
+        hint="Kelurahan kronis berjarak < 250 m dari sungai/kanal."
+        icon="pin"
+        tone="info"
+      />
+      <StatCard
+        label="Titik rawan di klaster (nama)"
+        :value="`${summary.pointsByNameInHotspots} dari ${summary.points}`"
+        hint="Titik rawan resmi 2024 menurut nama kelurahan di berkas sumber."
+        icon="pin"
+        tone="navy"
+      />
+      <StatCard
+        label="Titik rawan di klaster (koordinat)"
+        :value="`${summary.pointsByCoordInHotspots} dari ${summary.pointsByCoord}`"
+        :hint="`Menurut posisi koordinat; ${summary.points - summary.pointsByCoord} titik di luar batas kelurahan.`"
         icon="pin"
         tone="info"
       />
@@ -98,7 +114,7 @@ function resetFilters() {
         <section class="card order-1 min-w-0">
           <div class="card-head">
             <div>
-              <h2 class="card-title">Peta kekambuhan banjir</h2>
+              <h2 class="card-title">Peta kekambuhan dan mitigasi banjir</h2>
               <p class="card-sub">Pilih lapisan, lalu klik kelurahan pada peta atau tabel untuk melihat rinciannya.</p>
             </div>
             <button type="button" class="btn btn-secondary btn-sm shrink-0" @click="resetFilters">Atur ulang</button>
@@ -106,32 +122,50 @@ function resetFilters() {
 
           <div class="card-body">
             <div class="flex flex-wrap items-center gap-2">
-              <div class="flex flex-wrap gap-1" role="group" aria-label="Lapisan peta">
-                <button
-                  v-for="option in FLOOD_LAYER_OPTIONS"
-                  :key="option.key"
-                  type="button"
-                  class="inline-flex min-h-[34px] items-center rounded-lg border px-3 py-1.5 text-[12px] font-medium transition"
-                  :class="
-                    layer === option.key
-                      ? 'border-navy-700 bg-navy-700 text-paper'
-                      : 'border-line bg-paper text-soft hover:border-brand-300 hover:text-brand-500'
-                  "
-                  :aria-pressed="layer === option.key"
-                  @click="layer = option.key"
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-2" role="group" aria-label="Lapisan peta">
+                <div
+                  v-for="group in layerGroups"
+                  :key="group.key"
+                  class="flex flex-wrap items-center gap-1.5"
+                  role="group"
+                  :aria-label="`Lapisan ${group.label}`"
                 >
-                  {{ option.label }}
-                </button>
+                  <span class="text-[11px] font-medium text-soft">{{ group.label }}</span>
+                  <div class="flex flex-wrap gap-1">
+                    <button
+                      v-for="option in group.options"
+                      :key="option.key"
+                      type="button"
+                      class="inline-flex min-h-[34px] items-center rounded-lg border px-3 py-1.5 text-[12px] font-medium transition"
+                      :class="
+                        layer === option.key
+                          ? 'border-navy-700 bg-navy-700 text-paper'
+                          : 'border-line bg-paper text-soft hover:border-brand-300 hover:text-brand-500'
+                      "
+                      :aria-pressed="layer === option.key"
+                      @click="layer = option.key"
+                    >
+                      {{ option.label }}
+                    </button>
+                  </div>
+                </div>
               </div>
+            </div>
 
+            <div class="mt-2 flex flex-wrap items-center gap-2">
               <select v-model="kecamatan" class="select w-auto min-w-[165px]" aria-label="Filter kecamatan">
                 <option value="Semua">Semua kecamatan</option>
                 <option v-for="value in kecamatanOptions" :key="value" :value="value">{{ value }}</option>
               </select>
 
               <label class="inline-flex items-center gap-2 text-[12px] text-soft">
+                <input v-model="showRivers" type="checkbox" class="h-3.5 w-3.5 accent-brand-500" />
+                Sungai/kanal
+              </label>
+
+              <label class="inline-flex items-center gap-2 text-[12px] text-soft">
                 <input v-model="showPoints" type="checkbox" class="h-3.5 w-3.5 accent-brand-500" />
-                Titik rawan resmi 2024 (▲)
+                Titik rawan 2024
               </label>
             </div>
 
@@ -139,10 +173,12 @@ function resetFilters() {
               class="mt-3"
               :rows="floodData.kel"
               :points="floodData.pts"
+              :rivers="floodData.sungai"
               :layer="layer"
               :selected-index="selectedIndex"
               :kecamatan="kecamatan"
               :show-points="showPoints"
+              :show-rivers="showRivers"
               @select="selectRow"
             />
 
@@ -159,6 +195,20 @@ function resetFilters() {
                 0 (rendah)
                 <span class="inline-block h-2.5 w-32 rounded-sm bg-linear-to-r from-[#fcefd5] to-[#7f0d1a]"></span>
                 1 (tinggi)
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <i class="inline-block h-0.5 w-3.5 rounded-full bg-[#1f6fb2]"></i>
+                Sungai/kanal
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <i class="inline-block h-2.5 w-2.5 rounded-full bg-navy-700"></i>
+                Titik rawan 2024 (nama dan koordinat cocok)
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true">
+                  <path d="M12 2 1 21h22z" fill="#f2a900" stroke="#111" stroke-width="1.5" stroke-linejoin="round" />
+                </svg>
+                Titik rawan 2024 (berpotensi beda lokasi)
               </span>
             </div>
 

@@ -7,9 +7,12 @@ test.describe('banjir berulang', () => {
     await expect(page.getByRole('heading', { level: 2, name: 'Banjir Berulang' })).toBeVisible();
     await expect(page.getByText('Data statis · 4 periode')).toBeVisible();
     await expect(page.locator('.flood-map-path')).toHaveCount(56);
+    await expect(page.locator('.flood-map-river').first()).toBeVisible();
+    await expect(page.locator('.flood-map-point')).toHaveCount(30);
     await expect(page.locator('.data-table tbody tr')).toHaveCount(56);
     await expect(page.getByRole('heading', { name: /Rawa Buaya/ })).toBeVisible();
     await expect(page.getByText('14 dari 56')).toBeVisible();
+    await expect(page.getByText('4 dari 14')).toBeVisible();
   });
 
   test('layout banjir tidak melebar di layar kecil', async ({ page }) => {
@@ -45,6 +48,22 @@ test.describe('banjir berulang', () => {
     await expect(page.getByRole('heading', { name: 'Sukabumi Selatan · Kebon Jeruk' })).toBeVisible();
   });
 
+  test('menampilkan rincian titik rawan dan mitigasi kelurahan', async ({ page }) => {
+    await page.goto('/banjir');
+
+    await page.getByRole('button', { name: 'Cengkareng Barat, Cengkareng' }).click();
+    const detail = page.locator('section.card').filter({
+      has: page.getByRole('heading', { name: 'Cengkareng Barat · Cengkareng' }),
+    });
+    await expect(detail.getByText('Jarak titik tengah kelurahan ke sungai/kanal')).toBeVisible();
+    await expect(detail.getByText('Sal. Phb Palem Lestari')).toBeVisible();
+    await expect(detail.getByText('Indikasi prioritas kajian sungai/kanal', { exact: true })).toBeVisible();
+    await expect(detail.getByText('Indikasi prioritas kajian drainase lokal', { exact: true })).toBeVisible();
+    await expect(detail.getByText('Arah kajian mitigasi awal', { exact: true })).toBeVisible();
+    await expect(detail.getByText('Diarahkan ke kajian sungai (pompa)')).toBeVisible();
+    await expect(detail.getByText('Titik rawan banjir 2024')).toBeVisible();
+  });
+
   test('memfilter kecamatan, mencari kelurahan, dan mengatur ulang', async ({ page }) => {
     await page.goto('/banjir');
 
@@ -65,16 +84,32 @@ test.describe('banjir berulang', () => {
   test('mengganti lapisan dan menampilkan titik rawan', async ({ page }) => {
     await page.goto('/banjir');
 
-    await page.getByRole('button', { name: 'Skor kronis' }).click();
-    await expect(page.getByRole('button', { name: 'Skor kronis' })).toHaveAttribute('aria-pressed', 'true');
+    await expect(page.locator('.flood-map-point.is-warning')).toHaveCount(12);
+
+    await page.getByLabel('Titik rawan 2024').uncheck();
+    await expect(page.locator('.flood-map-point').first()).toBeHidden();
+    await page.getByLabel('Titik rawan 2024').check();
+    await expect(page.locator('.flood-map-point')).toHaveCount(30);
+
+    await page.getByLabel('Sungai/kanal').uncheck();
+    await expect(page.locator('.flood-map-river').first()).toBeHidden();
+    await page.getByLabel('Sungai/kanal').check();
+    await expect(page.locator('.flood-map-river').first()).toBeVisible();
+
+    await page.getByRole('button', { name: 'Skor kekambuhan' }).click();
+    await expect(page.getByRole('button', { name: 'Skor kekambuhan' })).toHaveAttribute('aria-pressed', 'true');
     await expect(page.getByText(/Skor 0–1 menggabungkan/)).toBeVisible();
 
-    const firstPoint = page.locator('.flood-map-point').first();
-    await expect(firstPoint).toBeHidden();
+    await page.getByRole('button', { name: 'Jarak ke sungai' }).click();
+    await expect(page.getByRole('button', { name: 'Jarak ke sungai' })).toHaveAttribute('aria-pressed', 'true');
+    await expect(page.getByText(/Hijau = dekat/)).toBeVisible();
 
-    await page.getByLabel(/Titik rawan resmi 2024/).check();
-    await expect(page.locator('.flood-map-point')).toHaveCount(30);
-    await expect(firstPoint).toBeVisible();
+    await page.getByRole('button', { name: 'Prioritas kajian drainase lokal' }).click();
+    await expect(page.getByRole('button', { name: 'Prioritas kajian drainase lokal' })).toHaveAttribute(
+      'aria-pressed',
+      'true',
+    );
+    await expect(page.getByText(/kajian drainase lokal \(biopori/)).toBeVisible();
   });
 
   test('kartu banjir pada landing membuka halaman banjir', async ({ page }) => {

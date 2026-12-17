@@ -51,6 +51,7 @@ function select(item) {
               <th class="sticky top-0 z-10">Kecamatan</th>
               <th class="sticky top-0 z-10 text-right">Periode</th>
               <th class="sticky top-0 z-10 text-right">Skor</th>
+              <th class="sticky top-0 z-10 text-right">Jarak ke sungai</th>
               <th class="sticky top-0 z-10">Kelas</th>
             </tr>
           </thead>
@@ -70,6 +71,7 @@ function select(item) {
               <td class="text-[12px] text-soft">{{ item.row.kec }}</td>
               <td class="text-right font-mono text-[11px]">{{ item.row.np }}/4</td>
               <td class="text-right font-mono text-[11px]">{{ formatFloodNumber(item.row.skor, 2) }}</td>
+              <td class="text-right font-mono text-[11px]">{{ formatFloodNumber(item.row.jr) }} m</td>
               <td>
                 <span
                   class="inline-flex items-center rounded-md border border-transparent px-2 py-0.5 text-[10.5px] font-semibold"
@@ -83,7 +85,7 @@ function select(item) {
               </td>
             </tr>
             <tr v-if="filteredRows.length === 0">
-              <td colspan="6" class="py-8 text-center text-[12.5px] text-soft">
+              <td colspan="7" class="py-8 text-center text-[12.5px] text-soft">
                 Tidak ada kelurahan yang cocok dengan pencarian.
               </td>
             </tr>
