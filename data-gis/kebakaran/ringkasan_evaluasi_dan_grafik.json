@@ -1,5 +1,5 @@
 {
-  "versi_program": "3.1.0",
+  "versi_program": "3.2.0",
   "st_dbscan": {
     "jumlah_klaster": 4,
     "jumlah_titik_valid": 225,
@@ -29,18 +29,57 @@
     "indeks_beban_penduduk_hidran": 0.1719
   },
   "objek_vital_dan_road_snapping": {
-    "total_objek_vital": 497,
-    "gedung_pemerintahan": 477,
+    "total_objek_vital": 166,
+    "gedung_pemerintahan": 146,
     "cagar_budaya_bersejarah": 20,
-    "total_simpul_jalan_utama": 95481,
-    "blind_spot_dekat_objek_vital_250m": 99,
-    "usulan_mencakup_objek_vital_300m": 11,
-    "rata_jarak_permukiman_ke_jalan_m": 54.4,
-    "maks_jarak_permukiman_ke_jalan_m": 185.1
+    "total_simpul_jalan_utama": 30194,
+    "kelas_jalan_snapping": [
+      "primary",
+      "primary_link",
+      "secondary",
+      "secondary_link",
+      "tertiary",
+      "tertiary_link",
+      "trunk",
+      "trunk_link"
+    ],
+    "usulan_per_kelas_jalan": {
+      "tertiary": 13,
+      "secondary": 5,
+      "primary": 1,
+      "trunk": 1
+    },
+    "hidran_eksisting_dalam_gang": 85,
+    "ambang_hidran_tepi_jalan_m": 30.0,
+    "maks_jarak_permukiman_ke_jalan_diizinkan_m": 150.0,
+    "faktor_akses_minimum": 0.5,
+    "blind_spot_dekat_objek_vital_250m": 37,
+    "usulan_mencakup_objek_vital_300m": 7,
+    "rata_jarak_permukiman_ke_jalan_m": 36.0,
+    "maks_jarak_permukiman_ke_jalan_m": 117.9
+  },
+  "bobot_kepadatan_penduduk": {
+    "ambang_padat_jiwa_km2": 22322.5,
+    "ambang_sangat_padat_jiwa_km2": 39143.8,
+    "bobot": {
+      "Sangat Padat": 0.4,
+      "Padat": 0.2,
+      "Sedang/Rendah": 0.0
+    },
+    "blind_spot_di_kelurahan_padat": 71,
+    "usulan_per_kategori": {
+      "Sedang/Rendah": 11,
+      "Sangat Padat": 6,
+      "Padat": 3
+    }
   },
   "cakupan_hidran": {
     "total_hidran_presisi": 141,
     "hidran_non_rusak": 140,
+    "hidran_layak_damkar": 103,
+    "hidran_privat_dikecualikan": 37,
+    "hidran_akses_perlu_cek_dihitung": 53,
+    "aturan_hidran_dihitung": "Tidak rusak dan bukan Kompleks/Privat (Umum + Perlu Cek)",
     "hidran_rusak": 1,
     "hidran_rusak_daftar": [
       {
@@ -53,14 +92,40 @@
         "longitude": 106.782303
       }
     ],
-    "kejadian_aman_100m": 12,
-    "kejadian_darurat_200m": 13,
-    "kejadian_blind_spot_gt200m": 200,
-    "persen_blind_spot_gt200m": 88.89,
-    "median_jarak_hidran_m": 741.8,
+    "kejadian_aman_100m": 11,
+    "kejadian_darurat_200m": 12,
+    "kejadian_blind_spot_gt200m": 202,
+    "persen_blind_spot_gt200m": 89.78,
+    "median_jarak_hidran_m": 819.8,
     "jumlah_usulan_hidran_baru": 20,
-    "titik_api_baru_tercakup_200m": 43,
-    "proyeksi_persen_tercakup_setelah_usulan": 30.22
+    "titik_api_baru_tercakup_200m": 35,
+    "proyeksi_persen_tercakup_setelah_usulan": 25.78,
+    "sensitivitas_cakupan": {
+      "skenario_utama_umum_dan_perlu_cek": {
+        "jumlah_hidran_dihitung": 103,
+        "aman_100m": 11,
+        "darurat_100_200m": 12,
+        "blind_spot_gt200m": 202,
+        "persen_blind_spot_gt200m": 89.78,
+        "median_jarak_hidran_m": 819.8
+      },
+      "umum_terverifikasi_saja": {
+        "jumlah_hidran_dihitung": 50,
+        "aman_100m": 7,
+        "darurat_100_200m": 6,
+        "blind_spot_gt200m": 212,
+        "persen_blind_spot_gt200m": 94.22,
+        "median_jarak_hidran_m": 2514.4
+      },
+      "semua_non_rusak_termasuk_privat_v3_2": {
+        "jumlah_hidran_dihitung": 140,
+        "aman_100m": 12,
+        "darurat_100_200m": 13,
+        "blind_spot_gt200m": 200,
+        "persen_blind_spot_gt200m": 88.89,
+        "median_jarak_hidran_m": 741.8
+      }
+    }
   },
   "perbandingan_kecamatan": [
     {
@@ -70,7 +135,7 @@
       "hidran_rekap_2024": 14.0,
       "hidran_presisi_terpetakan": 32,
       "titik_api_blind_spot": 43,
-      "usulan_hidran_baru": 6
+      "usulan_hidran_baru": 4
     },
     {
       "kecamatan": "GROGOL PETAMBURAN",
@@ -87,8 +152,8 @@
       "total_korsleting": 27.0,
       "hidran_rekap_2024": 2.0,
       "hidran_presisi_terpetakan": 14,
-      "titik_api_blind_spot": 38,
-      "usulan_hidran_baru": 7
+      "titik_api_blind_spot": 39,
+      "usulan_hidran_baru": 6
     },
     {
       "kecamatan": "KEBON JERUK",
@@ -106,7 +171,7 @@
       "hidran_rekap_2024": 2.0,
       "hidran_presisi_terpetakan": 3,
       "titik_api_blind_spot": 35,
-      "usulan_hidran_baru": 4
+      "usulan_hidran_baru": 2
     },
     {
       "kecamatan": "PALMERAH",
@@ -114,8 +179,8 @@
       "total_korsleting": 11.0,
       "hidran_rekap_2024": 15.0,
       "hidran_presisi_terpetakan": 33,
-      "titik_api_blind_spot": 12,
-      "usulan_hidran_baru": 0
+      "titik_api_blind_spot": 13,
+      "usulan_hidran_baru": 1
     },
     {
       "kecamatan": "TAMAN SARI",
@@ -124,7 +189,7 @@
       "hidran_rekap_2024": 11.0,
       "hidran_presisi_terpetakan": 6,
       "titik_api_blind_spot": 13,
-      "usulan_hidran_baru": 2
+      "usulan_hidran_baru": 1
     },
     {
       "kecamatan": "TAMBORA",
@@ -133,7 +198,7 @@
       "hidran_rekap_2024": 4.0,
       "hidran_presisi_terpetakan": 32,
       "titik_api_blind_spot": 16,
-      "usulan_hidran_baru": 1
+      "usulan_hidran_baru": 6
     }
   ],
   "proporsi_penyebab_jakbar": [

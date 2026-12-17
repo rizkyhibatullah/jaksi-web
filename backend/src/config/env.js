@@ -76,5 +76,10 @@ export const env = {
   dataGisDir: process.env.DATA_GIS_DIR
     ? path.resolve(process.env.DATA_GIS_DIR)
     : path.resolve(configDir, '../../../data-gis'),
+  kebakaranModelDir: process.env.KEBAKARAN_MODEL_DIR
+    ? path.resolve(configDir, '../../..', process.env.KEBAKARAN_MODEL_DIR)
+    : path.resolve(configDir, '../../../kebakaran-model'),
+  kebakaranPython: process.env.KEBAKARAN_PYTHON ?? 'python',
+  kebakaranModelTimeoutSeconds: Number(process.env.KEBAKARAN_MODEL_TIMEOUT_SECONDS ?? 900),
 };
 

@@ -1,0 +1,9 @@
+# Dependensi pemodelan kebakaran JAKSI (tanpa FastAPI; backend API memakai Express).
+# Versi disesuaikan dengan lingkungan Python 3.12 lokal dan Debian Bookworm (Python 3.11).
+pandas==2.3.0
+numpy==2.1.2
+scikit-learn==1.7.0
+scipy==1.15.3
+matplotlib==3.9.2
+seaborn==0.13.2
+joblib>=1.4.0

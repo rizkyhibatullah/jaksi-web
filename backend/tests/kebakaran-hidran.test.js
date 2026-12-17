@@ -1,4 +1,4 @@
-import { test } from 'node:test';
+﻿import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { randomUUID } from 'node:crypto';
 import bcrypt from 'bcryptjs';
@@ -109,9 +109,9 @@ test('hidran presisi, rekomendasi, dan statistik grafik tersedia', async () => {
     .expect(400);
 
   const statistik = await request(app).get('/api/v1/kebakaran/statistik-grafik').expect(200);
-  assert.equal(statistik.body.data.cakupan_hidran.kejadian_aman_100m, 12);
-  assert.equal(statistik.body.data.cakupan_hidran.kejadian_darurat_200m, 13);
-  assert.equal(statistik.body.data.cakupan_hidran.kejadian_blind_spot_gt200m, 200);
+  assert.equal(statistik.body.data.cakupan_hidran.kejadian_aman_100m, 11);
+  assert.equal(statistik.body.data.cakupan_hidran.kejadian_darurat_200m, 12);
+  assert.equal(statistik.body.data.cakupan_hidran.kejadian_blind_spot_gt200m, 202);
   assert.equal(statistik.body.data.distribusi_hidran_presisi.per_kondisi.Aktif, 87);
   assert.equal(statistik.body.data.distribusi_hidran_presisi.per_akses.Umum, 51);
   assert.equal(statistik.body.data.top_10_kelurahan_blind_spot.length, 10);

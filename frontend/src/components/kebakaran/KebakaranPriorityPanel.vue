@@ -94,7 +94,7 @@ const mode = ref('risiko');
               <p class="truncate text-[12.5px] font-semibold leading-snug text-navy-700">
                 #{{ row.peringkat_prioritas }} {{ row.kelurahan }}
               </p>
-              <p class="mt-0.5 text-[11px] text-soft">{{ row.kecamatan }} · {{ row.id_rekomendasi }}</p>
+              <p class="mt-0.5 text-[11px] text-soft">{{ row.kecamatan }} - {{ row.id_rekomendasi }}</p>
             </div>
             <StatusPill tone="brand">{{ formatNumber(row.skor_urgensi_100) }}/100</StatusPill>
           </div>
@@ -104,6 +104,9 @@ const mode = ref('risiko');
           </div>
           <p v-if="row.nama_jalan_utama" class="mt-1 truncate text-[10.5px] text-muted">
             {{ row.nama_jalan_utama }} - {{ formatNumber(row.jumlah_objek_vital_300m) }} objek vital <=300 m
+          </p>
+          <p v-if="row.kategori_kepadatan" class="mt-1 truncate text-[10.5px] text-muted">
+            Kepadatan {{ row.kategori_kepadatan }} - faktor akses {{ row.faktor_akses_jalan ?? '-' }}
           </p>
         </button>
       </template>

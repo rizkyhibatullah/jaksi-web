@@ -144,6 +144,100 @@ export const createHidranRules = [
     .withMessage('sumber_data maksimal 160 karakter'),
 ];
 
+export const createKejadianRules = [
+  body('tanggal_kejadian')
+    .optional()
+    .isString()
+    .trim()
+    .matches(/^\d{4}-\d{2}-\d{2}$/)
+    .withMessage('tanggal_kejadian harus berformat YYYY-MM-DD'),
+  body('kecamatan')
+    .isString()
+    .trim()
+    .isLength({ min: 3, max: 50 })
+    .withMessage('kecamatan wajib diisi'),
+  body('kelurahan')
+    .isString()
+    .trim()
+    .isLength({ min: 3, max: 50 })
+    .withMessage('kelurahan wajib diisi'),
+  body('alamat')
+    .isString()
+    .trim()
+    .isLength({ min: 5, max: 500 })
+    .withMessage('alamat wajib diisi minimal 5 karakter'),
+  body('penyebab_bencana')
+    .optional()
+    .isString()
+    .trim()
+    .isLength({ min: 2, max: 100 })
+    .withMessage('penyebab_bencana maksimal 100 karakter'),
+  body('latitude')
+    .isFloat({ min: -6.26, max: -6.07 })
+    .withMessage('latitude harus berada di wilayah Jakarta Barat')
+    .toFloat(),
+  body('longitude')
+    .isFloat({ min: 106.68, max: 106.84 })
+    .withMessage('longitude harus berada di wilayah Jakarta Barat')
+    .toFloat(),
+  body('jumlah_nilai_kerugian')
+    .optional()
+    .isInt({ min: 0 })
+    .withMessage('jumlah_nilai_kerugian harus bilangan bulat positif')
+    .toInt(),
+  body('rusak_rumah_tinggal')
+    .optional()
+    .isInt({ min: 0 })
+    .withMessage('rusak_rumah_tinggal harus bilangan bulat positif')
+    .toInt(),
+  body('rusak_semi_permanen')
+    .optional()
+    .isInt({ min: 0 })
+    .withMessage('rusak_semi_permanen harus bilangan bulat positif')
+    .toInt(),
+  body('rusak_gedung')
+    .optional()
+    .isInt({ min: 0 })
+    .withMessage('rusak_gedung harus bilangan bulat positif')
+    .toInt(),
+  body('rusak_gudang')
+    .optional()
+    .isInt({ min: 0 })
+    .withMessage('rusak_gudang harus bilangan bulat positif')
+    .toInt(),
+  body('rusak_kios_ruko')
+    .optional()
+    .isInt({ min: 0 })
+    .withMessage('rusak_kios_ruko harus bilangan bulat positif')
+    .toInt(),
+  body('rusak_lainnya')
+    .optional()
+    .isInt({ min: 0 })
+    .withMessage('rusak_lainnya harus bilangan bulat positif')
+    .toInt(),
+  body('jumlah_korban_meninggal')
+    .optional()
+    .isInt({ min: 0 })
+    .withMessage('jumlah_korban_meninggal harus bilangan bulat positif')
+    .toInt(),
+  body('jumlah_korban_luka')
+    .optional()
+    .isInt({ min: 0 })
+    .withMessage('jumlah_korban_luka harus bilangan bulat positif')
+    .toInt(),
+  body('jumlah_pengungsi')
+    .optional()
+    .isInt({ min: 0 })
+    .withMessage('jumlah_pengungsi harus bilangan bulat positif')
+    .toInt(),
+  body('pelapor')
+    .optional()
+    .isString()
+    .trim()
+    .isLength({ max: 160 })
+    .withMessage('pelapor maksimal 160 karakter'),
+];
+
 export const updateHidranRules = [
   param('id_hidran')
     .isString()

@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+﻿import { test, expect } from '@playwright/test';
 
 test.describe('pencegahan kebakaran', () => {
   test('memuat ringkasan dan memfilter risiko', async ({ page }) => {
@@ -45,13 +45,13 @@ test.describe('pencegahan kebakaran', () => {
   test('menampilkan hidran presisi, usulan, dan grafik analitik', async ({ page }) => {
     await page.goto('/kebakaran');
 
-    await expect(page.getByText('Hidran presisi', { exact: true }).first()).toBeVisible();
+    await expect(page.getByText('Hidran layak damkar', { exact: true }).first()).toBeVisible();
     await expect(page.getByText('Blind spot', { exact: true }).first()).toBeVisible();
     await expect(page.getByText('Grafik dan analisis kebijakan')).toBeVisible();
     await expect(page.getByText('Intensitas kebakaran vs ketersediaan hidran')).toBeVisible();
     await expect(page.getByText('Cakupan jangkauan hidran')).toBeVisible();
     await expect(page.getByLabel('Objek vital')).toBeChecked();
-    await expect(page.getByText(/497 objek vital/)).toBeVisible();
+    await expect(page.getByText(/166 objek vital/).first()).toBeVisible();
 
     await page.getByRole('button', { name: 'Usulan hidran' }).click();
     await expect(page.getByText('#1 PEGADUNGAN')).toBeVisible();

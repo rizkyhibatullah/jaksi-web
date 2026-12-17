@@ -107,9 +107,16 @@ const groups = computed(() => {
         items: [
           { name: 'adminFacilities', label: 'Daftar Fasilitas', icon: 'building' },
           { name: 'adminTaxonomy', label: 'Pemetaan Material', icon: 'layers' },
-          { name: 'adminKebakaran', label: 'Hidran Kebakaran', icon: 'flame' },
           { name: 'peta', label: 'Peta Fasilitas', icon: 'map' },
           { name: 'rekomendasi', label: 'Rekomendasi Fasilitas', icon: 'route' },
+        ],
+      },
+      {
+        label: 'Kebencanaan',
+        items: [
+          { name: 'adminKebakaran', label: 'Hidran Kebakaran', icon: 'flame' },
+          { name: 'adminKebakaranKejadian', label: 'Input Kejadian', icon: 'alert' },
+          { name: 'adminKebakaranPemodelan', label: 'Pemodelan Kebakaran', icon: 'reset' },
         ],
       },
       {

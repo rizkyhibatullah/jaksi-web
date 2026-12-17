@@ -261,6 +261,8 @@ function hidranPopup(row) {
     <div class="pop-row">${escapeHtml([row.kelurahan, row.kecamatan].filter(Boolean).join(', '))}</div>
     <div class="pop-row">Kondisi: ${escapeHtml(row.kondisi ?? '-')}</div>
     <div class="pop-row">Akses: ${escapeHtml(row.kategori_akses ?? '-')}</div>
+    ${row.akses_jalan_damkar ? `<div class="pop-row">Akses mobil damkar: ${escapeHtml(row.akses_jalan_damkar)}</div>` : ''}
+    ${row.jalan_raya_terdekat ? `<div class="pop-row">Jalan terdekat: ${escapeHtml(row.jalan_raya_terdekat)} (${escapeHtml(row.jarak_ke_jalan_raya_m ?? '-')} m)</div>` : ''}
     ${row.sumber_data ? `<div class="pop-row">Sumber: ${escapeHtml(row.sumber_data)}</div>` : ''}
     ${row.tanggal_verifikasi ? `<div class="pop-row">Verifikasi: ${escapeHtml(row.tanggal_verifikasi)}</div>` : ''}
   `;
@@ -369,6 +371,8 @@ function rekomendasiPopup(row) {
     ${row.nama_jalan_utama ? `<div class="pop-row">Snap jalan: ${escapeHtml(row.nama_jalan_utama)} (${escapeHtml(row.kelas_jalan_utama ?? '-')})</div>` : ''}
     ${row.objek_vital_terdekat ? `<div class="pop-row">Objek vital terdekat: ${escapeHtml(row.objek_vital_terdekat)} (${escapeHtml(row.jarak_objek_vital_m ?? '-')} m)</div>` : ''}
     ${row.jumlah_objek_vital_300m !== null && row.jumlah_objek_vital_300m !== undefined ? `<div class="pop-row">${escapeHtml(row.jumlah_objek_vital_300m)} objek vital dalam 300 m</div>` : ''}
+    ${row.kategori_kepadatan ? `<div class="pop-row">Kepadatan: ${escapeHtml(row.kategori_kepadatan)} (${escapeHtml(Number(row.kepadatan_penduduk_jiwa_km2 ?? 0).toLocaleString('id-ID'))} jiwa/km&sup2;)</div>` : ''}
+    ${row.faktor_akses_jalan !== null && row.faktor_akses_jalan !== undefined ? `<div class="pop-row">Faktor akses jalan: ${escapeHtml(row.faktor_akses_jalan)}</div>` : ''}
     ${row.alasan_rekomendasi ? `<div class="pop-row">${escapeHtml(row.alasan_rekomendasi)}</div>` : ''}
   `;
 }

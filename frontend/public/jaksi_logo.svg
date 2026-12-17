@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 152 960 958">
+  <!-- GREEN: J ends in a tied trash bag, same width as the stroke -->
+  <path fill="#5db474" d="M781 257H853V650A333 333 0 0 1 187 650H259A261 261 0 0 0 781 650Z"/>
+  <path fill="#5db474" d="M187 652 L187 606 C187 588 194 580 204 574 C211 570 215 566 216 560 L230 560 C231 566 235 570 242 574 C252 580 259 588 259 606 L259 652 Z"/>
+  <!-- knot + ears -->
+  <path fill="#5db474" d="M215 561 C209 556 203 550 201 543 C200 538 204 535 208 537 C214 540 219 547 223 553 C227 547 232 540 238 537 C242 535 246 538 245 543 C243 550 237 556 231 561 Z"/>
+  <rect x="212" y="557" width="22" height="7" rx="3.5" fill="#2f6b40"/>
+  <!-- plastic creases -->
+  <path d="M204 590 C210 600 212 614 208 628" stroke="#2f6b40" stroke-opacity=".55" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M232 584 C228 596 234 606 240 612" stroke="#2f6b40" stroke-opacity=".55" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M246 598 C249 604 250 612 248 620" stroke="#ffffff" stroke-opacity=".6" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- ORANGE: J ends in a swaying three-tongue flame + sparks -->
+  <path fill="#ef8b3d" d="M691 257H763V650A243 243 0 0 1 277 650H349A171 171 0 0 0 691 650Z"/>
+  <path fill="#ef8b3d" d="M277 652 L277 610
+     C277 596 280 586 284 576 C287 568 286 560 282 552
+     C292 558 298 568 298 580
+     C302 566 300 550 304 536 C307 524 313 514 322 506
+     C319 520 322 532 328 544 C332 554 333 566 330 576
+     C336 570 340 562 341 554 C347 564 349 576 349 590 L349 652 Z"/>
+  <circle cx="296" cy="528" r="4" fill="#ef8b3d"/>
+  <circle cx="336" cy="520" r="3.2" fill="#ef8b3d"/>
+  <path d="M314 482 l4 7 -4 7 -4 -7z" fill="#ef8b3d"/>
+  <circle cx="290" cy="508" r="2.4" fill="#ef8b3d" fill-opacity=".8"/>
+
+  <!-- BLUE: falling drop + splash crown where it hits the short end -->
+  <path fill="#4ba4df" d="M599 257H671V650A151 151 0 0 1 369 650H441A79 79 0 0 0 599 650Z"/>
+  <path fill="#4ba4df" d="M369 652 L369 628 C369 620 371 614 374 610 C380 618 388 634 405 636 C422 634 430 618 436 610 C439 614 441 620 441 628 L441 652 Z"/>
+  <path fill="#4ba4df" d="M405 528 C411 542 420 552 420 563 A15 15 0 0 1 390 563 C390 552 399 542 405 528 Z"/>
+  <circle cx="382" cy="596" r="4.5" fill="#4ba4df"/>
+  <circle cx="428" cy="592" r="4" fill="#4ba4df"/>
+  <circle cx="396" cy="604" r="2.6" fill="#4ba4df"/>
+  <ellipse cx="405" cy="640" rx="46" ry="9" fill="none" stroke="#4ba4df" stroke-width="3" stroke-opacity=".55"/>
+</svg>

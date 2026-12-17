@@ -1,0 +1,281 @@
+periode_data,kode,kd_wil,wilayah,sektor,nama_sektor,kecamatan,kd_lurah,kelurahan,kode_panggil,nama_bangunan,count_jumlah,peruntukan,status,alamat_lengkap,telp,fax,kode_pos,tahun_pembangunan,luas_tanah,luas_bangunan,tahun_rehab_terakhir,nilai_pembangunan_ta_2008,rincian_rehab,keterangan
+2014,1.1,1.0,JAKARTA PUSAT,1,Sektor Gambir,GAMBIR,1.0,DURI PULO,1.1,Kantor Sudin Jakarta Pusat,1,Kantor Sudin,Dijaga,Jl. KH. Zainul Arifin No. 71,6344215 ; 6311216,,10140.0,1981,1165,2 lantai 1235,2005,665000000,"Ganti Plafon, Internit, dinding gipsun, Lantai kramik, instalasi listrik, dan pengecetan",-
+2014,1.11.2,1.0,JAKARTA PUSAT,1,Sektor Gambir,GAMBIR,2.0,CIDENG,1.11.2,Pos Jati Baru/ Pos Cideng,1,Pos Pemadam,Dijaga,Jl. Taman Jatibaru,,,10150.0,1976,120,1 lantai 99,2005,13751900,"Torn Air, Pompa Sanyo, Pengecetan, Kusen- kusen.",-
+2014,1.11.3,1.0,JAKARTA PUSAT,1,Sektor Gambir,GAMBIR,3.0,GAMBIR,1.11.3,Pos Set Neg,1,Pos Pemadam,Dijaga,Jl. Veteran,,,10110.0,,,,,,,Gedung Set  Neg Milik Balaikota
+2014,1.11.4,1.0,JAKARTA PUSAT,1,Sektor Gambir,GAMBIR,3.0,GAMBIR,1.11.4,Pos Balaikota,1,Pos Pemadam,Dijaga,Jl. Merdeka Selatan,3822884,,10110.0,1985,110,1 lantai 110,2000,-,,-
+2014,1.11.5,1.0,JAKARTA PUSAT,1,Sektor Gambir,GAMBIR,4.0,KEBON KELAPA,1.11.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10120.0,,,,,,,
+2014,1.11.6,1.0,JAKARTA PUSAT,1,Sektor Gambir,GAMBIR,5.0,PETOJO UTARA,1.11.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10130.0,,,,,,,
+2014,1.11.7,1.0,JAKARTA PUSAT,1,Sektor Gambir,GAMBIR,6.0,PETOJO SELATAN,1.11.7,Pos Walikota,1,Pos Pemadam,Dijaga,Jl. Tanah Abang  1,,,10160.0,1980,110,1 lantai 99,2005,7805638,"Pemasangan Pompa Air, Internit, dan Pengecatan.",-
+2014,1.12.1,1.0,JAKARTA PUSAT,2,Sektor Tanah Abang,TANAH ABANG,7.0,KAMPUNG BALI,1.12.1,Pos Tanah Abang / Pos Kampung Bali,1,Pos Pemadam,Dijaga,Jl. Fachrudin,,,10250.0,2007,140,2 lantai 180,-,,,-
+2014,1.12.2,1.0,JAKARTA PUSAT,2,Sektor Tanah Abang,TANAH ABANG,8.0,KEBON MELATI,1.12.2,Pos Kebon Melati,1,Pos Pemadam,Dijaga,Jl. Awaludin,,,10230.0,1981,210,1 lantai 99,2005,21176900,"Ganti Kusen, Internit, Pengecatan, Pasang Pompa Sanyo, dan pintu.",-
+2014,1.12.3,1.0,JAKARTA PUSAT,2,Sektor Tanah Abang,TANAH ABANG,9.0,KEBON KACANG,1.12.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10240.0,,,,,,,
+2014,1.12.4,1.0,JAKARTA PUSAT,2,Sektor Tanah Abang,TANAH ABANG,10.0,BENDUNGAN HILIR,1.12.4,Pos Karet/ Pos Ben Hil,1,Pos Pemadam,Dijaga,Jl. Penjernihan Raya,,,10210.0,1977,243,1 lantai 99,2007,24634800,"Ganti kusen aluminium, internit, tambah daya listrik, dan pengecatan.",-
+2014,1.12.5,1.0,JAKARTA PUSAT,2,Sektor Tanah Abang,TANAH ABANG,11.0,GELORA,1.12.5,Pos MPR / DPR,1,Pos Pemadam,Dijaga,Jl. Gatot Subroto,,,10270.0,1993,75,1 lantai 75,1998,,,Milik MPR / DPR
+2014,1.12.6,1.0,JAKARTA PUSAT,2,Sektor Tanah Abang,TANAH ABANG,12.0,KARET TENGSIN,1.12.6,Pos Karet,0,Belum ada Pos/Sektor,,,,,10220.0,,,,,,,
+2014,1.12.7,1.0,JAKARTA PUSAT,2,Sektor Tanah Abang,TANAH ABANG,13.0,PETAMBURAN,1.12.7,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10260.0,,,,,,,
+2014,1.13.1,1.0,JAKARTA PUSAT,3,Sektor Menteng,MENTENG,14.0,MENTENG,1.13.1,Pos TIM,0,Belum ada Pos/Sektor,,,,,10310.0,,,,,,,
+2014,1.13.2,1.0,JAKARTA PUSAT,3,Sektor Menteng,MENTENG,15.0,PEGANGSAAN,1.13.2,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10320.0,,,,,,,
+2014,1.13.3,1.0,JAKARTA PUSAT,3,Sektor Menteng,MENTENG,16.0,CIKINI,1.13.3,Pos T I M/ Pos Cikini,1,Pos Pemadam,Dijaga,Jl. Cikini Raya,,,10330.0,1958,99,1 lantai 99,2007,49514300,"Tambah ruang istirahat, ganti kusen, internit dan pengecatan.",Tanah Milik TIM
+2014,1.13.4,1.0,JAKARTA PUSAT,3,Sektor Menteng,MENTENG,17.0,GONDANGDIA,1.13.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10350.0,,,,,,,
+2014,1.13.5,1.0,JAKARTA PUSAT,3,Sektor Menteng,MENTENG,18.0,KEBON SIRIH,1.13.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10340.0,,,,,,,
+2014,1.14,1.0,JAKARTA PUSAT,4,Sektor Johar Baru,JOHAR BARU,19.0,JOHAR BARU,1.14,Kantor Sektor Johar Baru,1,Kantor Sektor,Dijaga,Jl. Johar Baru Utara 1,4200508,,10560.0,2004,500,2 lantai 480,-,1376434000,Pembangunan Baru,-
+2014,1.14.2,1.0,JAKARTA PUSAT,4,Sektor Johar Baru,JOHAR BARU,20.0,KAMPUNG RAWA,1.14.2,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10550.0,,,,,,,
+2014,1.14.3,1.0,JAKARTA PUSAT,4,Sektor Johar Baru,JOHAR BARU,21.0,GALUR,1.14.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10530.0,,,,,,,
+2014,1.14.4,1.0,JAKARTA PUSAT,4,Sektor Johar Baru,JOHAR BARU,22.0,TANAH TINGGI,1.14.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10540.0,,,,,,,
+2014,1.15,1.0,JAKARTA PUSAT,5,Sektor Cempaka Putih,CEMPAKA PUTIH,24.0,CEMPAKA PUTIH TIMUR,1.15,Kantor Sektor Cempaka Putih,1,Kantor Sektor,Dijaga,Jl. Komplek Rawakerbo/Rawasari RT. 12 RW. 002,42802686,,10510.0,2009,,,,,,
+2014,1.15.2,1.0,JAKARTA PUSAT,5,Sektor Cempaka Putih,CEMPAKA PUTIH,25.0,CEMPAKA PUTIH BARAT,1.15.2,Pos Cempaka Putih,1,Pos Pemadam,Dijaga,Jl. Cempaka Putih Barat Raya  ,,,10520.0,1992,280,1 lantai 99,2005,115412000,"Tambah ruang istirahat,  pengecatan.internit, dan kusen - kusen.",-
+2014,1.15.3,1.0,JAKARTA PUSAT,5,Sektor Cempaka Putih,CEMPAKA PUTIH,23.0,RAWASARI,1.15.3,Pos Rawa Kebo,0,Belum ada Pos/Sektor,,,,,10570.0,,,,,,,
+2014,1.16.1,1.0,JAKARTA PUSAT,6,Sektor Kemayoran,KEMAYORAN,26.0,KEMAYORAN,1.16.1,Kantor Sektor Kemayoran,1,Kantor Sektor,Dijaga,Jl. Angkasa Pura  Raya Blok Bii No. 3 Kota Baru Bandar Kemayoran,65866642,,10620.0,2004,1500,3 lantai 720,-,2354672000,Pembangunan Baru,-
+2014,1.16.2,1.0,JAKARTA PUSAT,6,Sektor Kemayoran,KEMAYORAN,27.0,GUNUNG SAHARI SELATAN,1.16.2,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10610.0,,,,,,,
+2014,1.16.3,1.0,JAKARTA PUSAT,6,Sektor Kemayoran,KEMAYORAN,28.0,KEBON KOSONG,1.16.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10630.0,,,,,,,
+2014,1.16.4,1.0,JAKARTA PUSAT,6,Sektor Kemayoran,KEMAYORAN,29.0,SERDANG,1.16.4,Pos Serdang,1,Pos Pemadam,Dijaga,Jl. Lapangan Poros Raya Rt. 006/004,,,10650.0,1990,270,1 lanati 99,2005,704999000,"Bongkar kap.ganti genteng, kusen-kusen pintu, dan pengecatan.",-
+2014,1.16.5,1.0,JAKARTA PUSAT,6,Sektor Kemayoran,KEMAYORAN,30.0,HARAPAN MULIA,1.16.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10640.0,,,,,,,
+2014,1.16.6,1.0,JAKARTA PUSAT,6,Sektor Kemayoran,KEMAYORAN,31.0,UTAN PANJANG,1.16.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10650.0,,,,,,,
+2014,1.16.7,1.0,JAKARTA PUSAT,6,Sektor Kemayoran,KEMAYORAN,32.0,CEMPAKA BARU,1.16.7,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10640.0,,,,,,,
+2014,1.16.8,1.0,JAKARTA PUSAT,6,Sektor Kemayoran,KEMAYORAN,33.0,SUMUR BATU,1.16.8,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10640.0,,,,,,,
+2014,1.17.1,1.0,JAKARTA PUSAT,7,Sektor Senen,SENEN,34.0,BUNGUR,1.17.1,Pos Bungur,1,Pos Pemadam,Dijaga,Jl. Bungur Raya,,,10460.0,1963,135,1 lantai 99,2005,64856000,"Bongkar talang datar,ganti asbes, kusen - kusen, internit, dan pengecatan.",-
+2014,1.17.2,1.0,JAKARTA PUSAT,7,Sektor Senen,SENEN,35.0,KENARI,1.17.2,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10430.0,,,,,,,
+2014,1.17.3,1.0,JAKARTA PUSAT,7,Sektor Senen,SENEN,36.0,PASEBAN,1.17.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10440.0,,,,,,,
+2014,1.17.4,1.0,JAKARTA PUSAT,7,Sektor Senen,SENEN,37.0,KRAMAT,1.17.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10450.0,,,,,,,
+2014,1.17.5,1.0,JAKARTA PUSAT,7,Sektor Senen,SENEN,38.0,KWITANG,1.17.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10420.0,,,,,,,
+2014,1.17.6,1.0,JAKARTA PUSAT,7,Sektor Senen,SENEN,39.0,SENEN,1.17.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10410.0,,,,,,,
+2014,1.18.1,1.0,JAKARTA PUSAT,8,Sektor Sawah Besar,SAWAH BESAR,40.0,MANGGA DUA SELATAN,1.18.1,Kantor sektor Mangga Dua,1,Kantor Sektor,Dijaga,Jl. Mangga Dua Dalam 1,62203617,,10730.0,2006,920,2 lantai 480,-,1600000000,Pembangunan Baru,-
+2014,1.18.2,1.0,JAKARTA PUSAT,8,Sektor Sawah Besar,SAWAH BESAR,41.0,PASAR BARU,1.18.2,Pos Pasar Baru,1,Pos Pemadam,Dijaga,Jl. Lautze,,,10750.0,1962,160,1 lantai 99,2007,24689900,"Bongkar talang datar, kusen - kusen, internit, dan pengecatan.",-
+2014,1.18.3,1.0,JAKARTA PUSAT,8,Sektor Sawah Besar,SAWAH BESAR,42.0,GUNUNG SAHARI UTARA,1.18.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10720.0,,,,,,,
+2014,1.18.4,1.0,JAKARTA PUSAT,8,Sektor Sawah Besar,SAWAH BESAR,43.0,KARANG ANYAR,1.18.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10740.0,,,,,,,
+2014,1.18.5,1.0,JAKARTA PUSAT,8,Sektor Sawah Besar,SAWAH BESAR,44.0,KARTINI,1.18.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,10710.0,,,,,,,
+2014,2.1,2.0,JAKARTA UTARA,1,Sektor Cilincing,CILINCING,1.0,SEMPER BARAT,2.1,Sudin Baru,1,Kantor Sudin,Dijaga,Jl. Pemadam Kebakaran No. 113,,,14130.0,2006,17000,4 Lantai : 844,,-,Pembangunan dilaksanakan oleh Dinas Pemadam Kebakaran Prov DKI Jakarta ,-
+2014,2.11.1,2.0,JAKARTA UTARA,1,Sektor Cilincing,CILINCING,1.0,SEMPER BARAT,2.11.1,Pos Pemadam Semper,1,Pos Pemadam,Tidak Dijaga,Jl. Semper Barat,,,14130.0,1981,315,1 Lantai :143,,,,Rusak dan kebanjiran - Pertimbangan deket sudin Baru
+2014,2.11.2,2.0,JAKARTA UTARA,1,Sektor Cilincing,CILINCING,2.0,KALIBARU,2.11.2,Pos Pemadam Rorotan,1,Pos Pemadam,Dijaga,Jl. Kalibaru Timur IX,,,14110.0,1979,312,1 Lantai :143,-,-,-,Rusak
+2014,2.11.3,2.0,JAKARTA UTARA,1,Sektor Cilincing,CILINCING,3.0,ROROTAN,2.11.3,Pos Pemadam Kali baru,1,Pos Pemadam,Dijaga,Jl. Pinus Raya Komp. Green Garden,,,14140.0,1982,560,1 Lantai :143,-,-,-,Rusak / atap bocor
+2014,2.11.4,2.0,JAKARTA UTARA,1,Sektor Cilincing,CILINCING,4.0,SUKAPURA,2.11.4,Pos Pemadam Gading Griya/ Pos Sukapura,1,Pos Pemadam,Dijaga,Jl. Gading Griya Lestari,,,14140.0,2004,560,1 Lantai :143,2008,287000000,Rehap Pos Pemadam,Rusak dan Kebanjiran
+2014,2.11.5,2.0,JAKARTA UTARA,1,Sektor Cilincing,CILINCING,5.0,CILINCING,2.11.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,14120.0,,,,,,,
+2014,2.11.6,2.0,JAKARTA UTARA,1,Sektor Cilincing,CILINCING,6.0,SEMPER TIMUR,2.11.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,14130.0,,,,,,,
+2014,2.11.7,2.0,JAKARTA UTARA,1,Sektor Cilincing,CILINCING,7.0,MARUNDA,2.11.7,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,14150.0,,,,,,,
+2014,2.12.1,2.0,JAKARTA UTARA,2,Sektor Koja,KOJA,8.0,RAWA BADAK UTARA,2.12.1,Pos Permai,1,Kantor Sektor,Tidak Dijaga,Jl Angrek No.1,,,14230.0,1975,,2 Lantai : 452,2005,203188696,Rehap Gudang dan pengecatan,Rusak dan Banjir
+2014,2.12.2,2.0,JAKARTA UTARA,2,Sektor Koja,KOJA,9.0,KOJA,2.12.2,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,14210.0,,,,,,,
+2014,2.12.3,2.0,JAKARTA UTARA,2,Sektor Koja,KOJA,10.0,RAWA BADAK SELATAN,2.12.3,Sektor II Permai,0,Belum ada Pos/Sektor,,,,,14230.0,,,,,,,
+2014,2.12.4,2.0,JAKARTA UTARA,2,Sektor Koja,KOJA,11.0,LAGOA,2.12.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,14270.0,,,,,,,
+2014,2.12.5,2.0,JAKARTA UTARA,2,Sektor Koja,KOJA,12.0,TUGU UTARA,2.12.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,14260.0,,,,,,,
+2014,2.12.6,2.0,JAKARTA UTARA,2,Sektor Koja,KOJA,13.0,TUGU SELATAN,2.12.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,14260.0,,,,,,,
+2014,2.13.1,2.0,JAKARTA UTARA,3,Sektor Tanjung Priok,TANJUNG PRIOK,14.0,TANJUNG PRIOK,2.13.1,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,14310.0,,,,,,,
+2014,2.13.2,2.0,JAKARTA UTARA,3,Sektor Tanjung Priok,TANJUNG PRIOK,15.0,SUNTER AGUNG,2.13.2,Pos Pemadam Podomoro/ Pos Sunter Agung,1,Pos Pemadam,Dijaga,Jl. Agung Tengah,,,14350.0,1982,210,1 Lantai :143,2004,287000000,"Rehap pos pemadam , peninggian lantai 80 cm",-
+2014,2.13.3,2.0,JAKARTA UTARA,3,Sektor Tanjung Priok,TANJUNG PRIOK,16.0,SUNGAI BAMBU,2.13.3,Pos Pemadam Gaya Motor/ Pos Sungai Bambu,0,Pos Pemadam,Dijaga,Jl. Gaya Motor ,,,14350.0,-,210,1 Lantai :143,,,,Milik PT Gaya Motor
+2014,2.13.4,2.0,JAKARTA UTARA,3,Sektor Tanjung Priok,TANJUNG PRIOK,17.0,KEBON BAWANG,2.13.4,Pos Walikota,1,Pos Pemadam,Tidak Dijaga,Kantor Walikota,,,14320.0,,,,,,,Milik Walikota (belum dijaga)
+2014,2.13.5,2.0,JAKARTA UTARA,3,Sektor Tanjung Priok,TANJUNG PRIOK,18.0,WARAKAS,2.13.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,14340.0,,,,,,,
+2014,2.13.6,2.0,JAKARTA UTARA,3,Sektor Tanjung Priok,TANJUNG PRIOK,19.0,PAPANGGO,2.13.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,14340.0,,,,,,,
+2014,2.13.7,2.0,JAKARTA UTARA,3,Sektor Tanjung Priok,TANJUNG PRIOK,20.0,SUNTER JAYA,2.13.7,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,14350.0,,,,,,,
+2014,2.14.1,2.0,JAKARTA UTARA,4,Sektor Kelapa Gading,KELAPA GADING,21.0,KELAPA GADING BARAT,2.14.1,Pos Pemadam Kelapa Gading,1,Pos Pemadam,Dijaga,Jl. Pelepah Indah LC 3,,,14240.0,1995,560,1 Lantai :143,-,-,-,Rusak / atap bocor
+2014,2.14.2,2.0,JAKARTA UTARA,4,Sektor Kelapa Gading,KELAPA GADING,22.0,PEGANGSAAN DUA,2.14.2,Pos Pemadam Pegangsaan Dua,1,Pos Pemadam,Dijaga,Jl. Taman Pegangsaan Indah,,,14250.0,1990,535,1 Lantai :143,-,-,-,Rusak Berat
+2014,2.14.3,2.0,JAKARTA UTARA,4,Sektor Kelapa Gading,KELAPA GADING,23.0,KELAPA GADING TIMUR,2.14.3,Kantor Sektor Kelapa Gading,1,Kantor Sektor,Dijaga,Jl. Komp. HI No. I ,,,14240.0,,,,,,,
+2014,2.15,2.0,JAKARTA UTARA,5,Sektor Pademangan,PADEMANGAN,24.0,ANCOL,2.15,Kantor Sektor Ancol,1,Kantor Sektor,Dijaga,Jl. Ancol Barat VII,,,14430.0,2005,1040,1 Lantai :324,2005,2738506500,Pembangunan Kantor Sektor       ( Peningkatan Pos Menjadi Kantor Sektor ),Belumada mesin penjemur selang
+2014,2.15.1,2.0,JAKARTA UTARA,5,Sektor Pademangan,PADEMANGAN,24.0,ANCOL,2.15.1,Pos Pemadam Bina Ria Ancol,0,Pos Pemadam,Dijaga,Jl. Lodan Timur V,,,14430.0,,510,1 Lantai :143,,,,Milik PT Ancol
+2014,2.15.2,2.0,JAKARTA UTARA,5,Sektor Pademangan,PADEMANGAN,25.0,PADEMANGAN TIMUR,2.15.2,Pos Pemadam Pademangan Timur,1,Pos Pemadam,Dijaga,Jl.Pademangan IX,,,14410.0,1990,165,1 Lantai :143,2008,275960000,Rehap Pos Pemadam dan Peninggian,-
+2014,2.15.3,2.0,JAKARTA UTARA,5,Sektor Pademangan,PADEMANGAN,26.0,PADEMANGAN BARAT,2.15.3,Pos Pemadam Pademangan Barat,1,Pos Pemadam,Dijaga,Jl. Budi Mulya Raya,,,14420.0,1985,597,1 Lantai :143,-,-,-,Rusak Sedang
+2014,2.16.1,2.0,JAKARTA UTARA,6,Sektor Penjaringan,PENJARINGAN,27.0,PEJAGALAN,2.16.1,Pos Pemadam Teluk Gong/ Pos Pejagalan,1,Pos Pemadam,Dijaga,Jl.Taman Permata Indah,,,14450.0,1983,315,1 Lantai :143,2007,445423050,Rehap Pos Pemadam dan peninggian,-
+2014,2.16.2,2.0,JAKARTA UTARA,6,Sektor Penjaringan,PENJARINGAN,28.0,PENJARINGAN,2.16.2,Pos Pemadam Muara Baru,1,Pos Pemadam,Dijaga,Jl. Pelabuhan Perikanan,,,14440.0,1997,304,1 Lantai :143,-,-,-,Rusak dan Banjir
+2014,2.16.3,2.0,JAKARTA UTARA,6,Sektor Penjaringan,PENJARINGAN,28.0,PENJARINGAN,2.16.3,Pos Pemadam Penjaringan,0,Pos Pemadam,Dijaga,Jl. Tanah Merah ,,,14440.0,1990,510,1 Lantai :143,2007,397770550,Rehap Pos Pemadam dan Peninggian,-
+2014,2.16.4,2.0,JAKARTA UTARA,6,Sektor Penjaringan,PENJARINGAN,28.0,PENJARINGAN,2.16.4,Pos Pemadam Kamal Muara,1,Pos Pemadam,Dijaga,Jl. Pelabuhan Perikanan,,,14440.0,1997,304,1 Lantai :143,-,-,-,Rusak dan Banjir
+2014,2.16.5,2.0,JAKARTA UTARA,6,Sektor Penjaringan,PENJARINGAN,29.0,KAPUK MUARA,2.16.5,Pos Pemadam Kapuk Muara,1,Pos Pemadam,Tidak Dijaga,Jl. Komp Pergudangan ,,,14460.0,1990,462,1 Lantai :143,-,-,-,Rusak Berat dikarenakan Banjir / tidak dijaga
+2014,2.16.6,2.0,JAKARTA UTARA,6,Sektor Penjaringan,PENJARINGAN,31.0,PLUIT,2.16.6,Pos Pluit,1,Pos Pemadam,Dijaga,Jl. Pluit Barat Terusan,,,14450.0,1984,410,1 Lantai :143,2006,435951474,Rehap Pos Pemadam dan peninggian lantai 120 cm,-
+2014,2.16.7,2.0,JAKARTA UTARA,6,Sektor Penjaringan,PENJARINGAN,31.0,PLUIT,2.16.7,Pos Pemadam Muara Angke,0,Pos Pemadam,Dijaga,Jl.Dermaga Pelabuhan,,,14450.0,1975,425,1 Lantai :143,2005,251025053,"Rehap Pos Pemadam, Pagar dan Peninggianlantai 150 cm",
+2014,2.16.8,2.0,JAKARTA UTARA,6,Sektor Penjaringan,PENJARINGAN,31.0,PLUIT,2.16.8,Pos Pantai Indah Kapuk,0,Pos Pemadam,Tidak Dijaga,Perumahan Pantai Indah Kapuk,,,14450.0,,,,,,,-
+2014,3.1,3.0,JAKARTA BARAT,1,Sektor Grogol Petamburan,GROGOL PETAMBURAN,1.0,TANJUNG DUREN UTARA,3.1,Kantor Sudin Pemadam Kebakaran,1,Kantor Sudin,Dijaga,Jl Tanjung Duren No. 1 Raya No.1 ,,,11470.0,,4630,5  Lantai : 67601,2008,1650000000,"1. Rehap Panggung    2, Peredam Suara          3. Lampu Panggung        4. Pengerasan hal         5. Septik tank              6. Gudang BBM /bkl.     7. Gardu Penjagaan      8. Perawatan ",Lanjutan lantai 5
+2014,3.11.1,3.0,JAKARTA BARAT,1,Sektor Grogol Petamburan,GROGOL PETAMBURAN,6.0,WIJAYA KUSUMA,3.11.1,Kantor Sektor Grogol Petamburan,1,Kantor Sektor,Dijaga,Jl. Perdana,,,11460.0,2008,848,2 lantai :143,2006,500000000,Rehap Total lanjutan,Peningkatan Pos ke Sektor
+2014,3.11.2,3.0,JAKARTA BARAT,1,Sektor Grogol Petamburan,GROGOL PETAMBURAN,2.0,TANJUNG DUREN SELATAN,3.11.2,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11470.0,,,,,,,
+2014,3.11.3,3.0,JAKARTA BARAT,1,Sektor Grogol Petamburan,GROGOL PETAMBURAN,3.0,TOMANG,3.11.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11440.0,,,,,,,
+2014,3.11.4,3.0,JAKARTA BARAT,1,Sektor Grogol Petamburan,GROGOL PETAMBURAN,4.0,GROGOL,3.11.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11450.0,,,,,,,
+2014,3.11.5,3.0,JAKARTA BARAT,1,Sektor Grogol Petamburan,GROGOL PETAMBURAN,6.0,JELAMBAR,3.11.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11460.0,,,,,,,
+2014,3.11.6,3.0,JAKARTA BARAT,1,Sektor Grogol Petamburan,GROGOL PETAMBURAN,5.0,JELAMBAR BARU,3.11.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11460.0,,,,,,,
+2014,3.11.7,3.0,JAKARTA BARAT,1,Sektor Grogol Petamburan,GROGOL PETAMBURAN,7.0,WIJAYA KUSUMA,3.11.7,Pos Duta Mas,1,Pos Pemadam,Dijaga,Jl. Komp. Perumahan Duta Mas,,,11460.0,2002,550,1 lantai : 143,2006,,Perawatan,Perawatan 5 Sektor dan 8 Pos Rp. 200.000.000
+2014,3.12.1,3.0,JAKARTA BARAT,2,Sektor Palmerah,PALMERAH,8.0,PALMERAH,3.12.1,Pos Palmerah,0,Belum ada Pos/Sektor,,,,,11480.0,,,,,,,
+2014,3.12.2,3.0,JAKARTA BARAT,2,Sektor Palmerah,PALMERAH,9.0,SLIPI,3.12.2,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11410.0,,,,,,,
+2014,3.12.3,3.0,JAKARTA BARAT,2,Sektor Palmerah,PALMERAH,10.0,KEMANGGISAN,3.12.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11480.0,,,,,,,
+2014,3.12.4,3.0,JAKARTA BARAT,2,Sektor Palmerah,PALMERAH,11.0,KOTA BAMBU UTARA,3.12.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11420.0,,,,,,,
+2014,3.12.5,3.0,JAKARTA BARAT,2,Sektor Palmerah,PALMERAH,12.0,KOTA BAMBU SELATAN,3.12.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11420.0,,,,,,,
+2014,3.12.6,3.0,JAKARTA BARAT,2,Sektor Palmerah,PALMERAH,13.0,JATIPULO,3.12.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11430.0,,,,,,,
+2014,3.13.1,3.0,JAKARTA BARAT,3,Sektor Tambora,TAMBORA,14.0,ROA MALAKA,3.13.1,Kantor Sektor Tambora,1,Kantor Sektor,Dijaga,Jl. Tiang Bendera I,6918237;6918238,,11230.0,2004,768,2 lantai 450,2004,,Perawatan,-
+2014,3.13.2,3.0,JAKARTA BARAT,3,Sektor Tambora,TAMBORA,15.0,KALI ANYAR,3.13.2,Pos Angke,0,Belum ada Pos/Sektor,,,,,11310.0,,,,,,,
+2014,3.13.3,3.0,JAKARTA BARAT,3,Sektor Tambora,TAMBORA,16.0,DURI UTARA,3.13.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11270.0,,,,,,,
+2014,3.13.4,3.0,JAKARTA BARAT,3,Sektor Tambora,TAMBORA,17.0,DURI SELATAN,3.13.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11270.0,,,,,,,
+2014,3.13.5,3.0,JAKARTA BARAT,3,Sektor Tambora,TAMBORA,18.0,TANAH SEREAL,3.13.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11210.0,,,,,,,
+2014,3.13.6,3.0,JAKARTA BARAT,3,Sektor Tambora,TAMBORA,19.0,KRENDANG,3.13.6,Pos Krendang,1,Pos Pemadam,Dijaga,Jl. Krendang Raya,,,11260.0,2005,560,1 lantai : 143,2005,,Perawatan,-
+2014,3.13.7,3.0,JAKARTA BARAT,3,Sektor Tambora,TAMBORA,20.0,ANGKE,3.13.7,Belum Tersedia,1,Pos Pemadam,Dijaga,Jl. H. Jamhari,,,11330.0,2005,530,1 lantai : 143,-,-,Perawatan,-
+2014,3.13.8,3.0,JAKARTA BARAT,3,Sektor Tambora,TAMBORA,21.0,JEMBATAN BESI,3.13.8,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11320.0,,,,,,,
+2014,3.13.9,3.0,JAKARTA BARAT,3,Sektor Tambora,TAMBORA,22.0,JEMBATAN LIMA,3.13.9,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11250.0,,,,,,,
+2014,3.13.10,3.0,JAKARTA BARAT,3,Sektor Tambora,TAMBORA,23.0,TAMBORA,3.13.10,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11220.0,,,,,,,
+2014,3.13.11,3.0,JAKARTA BARAT,3,Sektor Tambora,TAMBORA,24.0,PEKOJAN,3.13.11,Pos Krendang,0,Belum ada Pos/Sektor,,,,,11240.0,,,,,,,
+2014,3.14.1,3.0,JAKARTA BARAT,4,Sektor Tamansari,TAMAN SARI,32.0,PINANGSIA,3.14.1,Kantor Sektor Taman Sari,1,Kantor Sektor,Dijaga,Jl. Kemukus ,6916503;6916504,,11110.0,2005,681,2 lantai : 450,,,Perawatan,-
+2014,3.14.2,3.0,JAKARTA BARAT,4,Sektor Tamansari,TAMAN SARI,28.0,MAPHAR,3.14.2,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11160.0,,,,,,,
+2014,3.14.3,3.0,JAKARTA BARAT,4,Sektor Tamansari,TAMAN SARI,27.0,KRUKUT,3.14.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11140.0,,,,,,,
+2014,3.14.4,3.0,JAKARTA BARAT,4,Sektor Tamansari,TAMAN SARI,26.0,TANGKI,3.14.4,Pos Lokasari,1,Pos Pemadam,Dijaga,Jl. Komp Hiburan Lokasari,6253265,,11170.0,,177,1 lantai : 143,,,Perawatan,-
+2014,3.14.5,3.0,JAKARTA BARAT,4,Sektor Tamansari,TAMAN SARI,29.0,MANGGA BESAR,3.14.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11180.0,,,,,,,
+2014,3.14.6,3.0,JAKARTA BARAT,4,Sektor Tamansari,TAMAN SARI,30.0,KEAGUNGAN,3.14.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11130.0,,,,,,,
+2014,3.14.7,3.0,JAKARTA BARAT,4,Sektor Tamansari,TAMAN SARI,31.0,GLODOK,3.14.7,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11120.0,,,,,,,
+2014,3.15.8,3.0,JAKARTA BARAT,4,Sektor Tamansari,TAMAN SARI,25.0,TAMAN SARI,3.15.8,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11150.0,,,,,,,
+2014,3.15.1,3.0,JAKARTA BARAT,5,Sektor Kebun Jeruk,KEBON JERUK,33.0,KEBON JERUK,3.15.1,Kantor Sektor Kebon Jeruk,1,Kantor Sektor,Dijaga,JL. Komp. Perumahan Kebon Jeruk Baru,53001113,,11530.0,2006,681,2 lantai: 449,,,Perawatan,-
+2014,3.15.2,3.0,JAKARTA BARAT,5,Sektor Kebun Jeruk,KEBON JERUK,34.0,KELAPA DUA,3.15.2,Pos Kebon Jeruk  Lama,1,Pos Pemadam,Dijaga,Jl. Kelapa Dua,5481113,,11550.0,1980,450,1 lantai : 143,,,Perawatan,-
+2014,3.15.3,3.0,JAKARTA BARAT,5,Sektor Kebun Jeruk,KEBON JERUK,35.0,KEDOYA UTARA,3.15.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11520.0,,,,,,,
+2014,3.15.4,3.0,JAKARTA BARAT,5,Sektor Kebun Jeruk,KEBON JERUK,36.0,KEDOYA SELATAN,3.15.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11520.0,,,,,,,
+2014,3.15.5,3.0,JAKARTA BARAT,5,Sektor Kebun Jeruk,KEBON JERUK,37.0,SUKABUMI UTARA,3.15.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11540.0,,,,,,,
+2014,3.15.6,3.0,JAKARTA BARAT,5,Sektor Kebun Jeruk,KEBON JERUK,38.0,SUKABUMI SELATAN,3.15.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11560.0,,,,,,,
+2014,3.15.7,3.0,JAKARTA BARAT,5,Sektor Kebun Jeruk,KEBON JERUK,39.0,DURI KEPA,3.15.7,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11510.0,,,,,,,
+2014,3.16,3.0,JAKARTA BARAT,6,Sektor Kembangan,KEMBANGAN,44.0,KEMBANGAN SELATAN,3.16,Kantor Sektor Kembangan,1,Kantor Sektor,Dijaga,Jl. Kembangan Raya,58304418,,11610.0,2003,680,2 lantai: 450,2005,,Perawatan,-
+2014,3.16.1,3.0,JAKARTA BARAT,6,Sektor Kembangan,KEMBANGAN,45.0,KEMBANGAN SELATAN,3.16.1,Pos Puri Kembangan,1,Pos Pemadam,Dijaga,Jl. Kembangan Sakti,,,11610.0,1997,480,1 lantai : 143,,,Perawatan,-
+2014,3.16.2,3.0,JAKARTA BARAT,6,Sektor Kembangan,KEMBANGAN,41.0,JOGLO,3.16.2,Pos Joglo,1,Pos Pemadam,Dijaga,Jl. Asrama  Sudin Pemadam Jakarta Barat,,,11640.0,1985,560,1 lantai : 143,,,Perawatan,-
+2014,3.16.3,3.0,JAKARTA BARAT,6,Sektor Kembangan,KEMBANGAN,42.0,SRENGSENG,3.16.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11630.0,,,,,,,
+2014,3.16.4,3.0,JAKARTA BARAT,6,Sektor Kembangan,KEMBANGAN,43.0,MERUYA UTARA,3.16.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11620.0,,,,,,,
+2014,3.16.5,,JAKARTA BARAT,7,Sektor Kembangan,KEMBANGAN,,KEMBANGAN UTARA,3.16.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,,,,,,,,
+2014,3.16.6,3.0,JAKARTA BARAT,6,Sektor Kembangan,KEMBANGAN,40.0,MERUYA SELATAN,3.16.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11650.0,,,,,,,
+2014,3.17,3.0,JAKARTA BARAT,7,Sektor Cengkareng,CENGKARENG,46.0,CENGKARENG BARAT,3.17,Kantor Sektor Cengkareng,1,Kantor Sektor,Dijaga,Jl. Taman Palem Lestari,,,11730.0,2003,725,2 lantai : 450,2002,,Perawatan,-
+2014,3.17.1,3.0,JAKARTA BARAT,7,Sektor Cengkareng,CENGKARENG,46.0,CENGKARENG BARAT,3.17.1,Sektor Palem,1,Pos Pemadam,Dijaga,Jl. Kamal Raya,,,11730.0,1990,560,1 lantai : 143,,,Perawatan,-
+2014,3.17.2,3.0,JAKARTA BARAT,7,Sektor Cengkareng,CENGKARENG,47.0,DURI KOSAMBI,3.17.2,Pos Rawa Buaya,1,Pos Pemadam,Dijaga,Jl. Nusa Indah,,,11750.0,1990,560,1 lantai : 143,2003,,Perawatan,-
+2014,3.17.3,3.0,JAKARTA BARAT,7,Sektor Cengkareng,CENGKARENG,48.0,RAWA BUAYA,3.17.3,Pos Kresek,1,Pos Pemadam,Dijaga,Jl. Hikmah,,,11740.0,1995,418,1 lantai : 143,2008,350000000,Rehap Total,-
+2014,3.17.4,3.0,JAKARTA BARAT,7,Sektor Cengkareng,CENGKARENG,49.0,KEDAUNG KALI ANGKE,3.17.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11710.0,,,,,,,
+2014,3.17.5,3.0,JAKARTA BARAT,7,Sektor Cengkareng,CENGKARENG,50.0,KAPUK,3.17.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11720.0,,,,,,,
+2014,3.17.6,3.0,JAKARTA BARAT,7,Sektor Cengkareng,CENGKARENG,51.0,CENGKARENG TIMUR,3.17.6,Pos Samsat,1,Pos Pemadam,Tidak Dijaga,Jl Daan Mogot KM. 13,,,11730.0,,,,,,,-
+2014,3.18.1,3.0,JAKARTA BARAT,8,Sektor Kalideres,KALIDERES,55.0,KALIDERES,3.18.1,Pos Kalideres,1,Pos Pemadam,Dijaga,Jl. Perum Citra Garden I / Blok E,,,11840.0,1985,850,1 lantai : 143,,,Perawatan,-
+2014,3.18.2,,JAKARTA BARAT,9,Sektor Kalideres,KALIDERES,,PEGADUNGAN,3.18.2,Pos Pemadam Citra Garden / Pos Pegadungan,1,Pos Pemadam,Dijaga,Jl. Komplek Citra Garden 2,,,11830.0,,,,,,,
+2014,3.18.3,3.0,JAKARTA BARAT,8,Sektor Kalideres,KALIDERES,56.0,SEMANAN,3.18.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11850.0,,,,,,,
+2014,3.18.4,3.0,JAKARTA BARAT,8,Sektor Kalideres,KALIDERES,54.0,TEGAL ALUR,3.18.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,11820.0,,,,,,,
+2014,3.18.5,3.0,JAKARTA BARAT,8,Sektor Kalideres,KALIDERES,53.0,KAMAL,3.18.5,Kantor Sektor,1,Kantor Sektor,Dijaga,JL. Komp. Perumahan Citra Garden V,5553450,,11810.0,2003,630,2 lantai : 450,2003,,Perawatan,-
+2014,4.1,4.0,JAKARTA SELATAN,1,Sektor Kebayoran Lama,KEBAYORAN LAMA,1.0,PONDOK PINANG,4.1,Kantor Sudin Jakarta Selatan,1,Kantor Sudin,Dijaga,Jl. Baru Pasar Jum'at /Jalan RA. Kartini,,,12310.0,2007,5126,4043,2007,-,-,-
+2014,4.11.2,4.0,JAKARTA SELATAN,1,Sektor Kebayoran Lama,KEBAYORAN LAMA,2.0,GROGOL SELATAN,4.11.2,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12220.0,,,,,,,
+2014,4.11.3,4.0,JAKARTA SELATAN,1,Sektor Kebayoran Lama,KEBAYORAN LAMA,3.0,KEBAYORAN LAMA SELATAN,4.11.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12240.0,,,,,,,
+2014,4.11.4,4.0,JAKARTA SELATAN,1,Sektor Kebayoran Baru,KEBAYORAN LAMA,9.0,KEBAYORAN LAMA UTARA,4.11.4,Pos Tanah Kusir,1,Pos Pemadam,Dijaga,Jl.Ciputat Raya,,,12140.0,,,,,,,
+2014,4.11.5,4.0,JAKARTA SELATAN,1,Sektor Kebayoran Lama,KEBAYORAN LAMA,5.0,GROGOL UTARA,4.11.5,Pos Grogol Utara,1,Pos Pemadam,Dijaga,Jl. Kebayoran Lama/Palmerah Utara,,,12210.0,2005,310,99,-,-,-,-
+2014,4.11.6,4.0,JAKARTA SELATAN,1,Sektor Kebayoran Lama,KEBAYORAN LAMA,6.0,CIPULIR,4.11.6,Pos Cipulir,1,Pos Pemadam,Dijaga,Jl. Cileduk Raya,,,12230.0,1986,469,99,2007,-,-,-
+2014,4.12.1,4.0,JAKARTA SELATAN,2,Sektor Kebayoran Baru,KEBAYORAN BARU,7.0,KRAMAT PELA,4.12.1,Pos Kebayoran,1,Pos Pemadam,Dijaga,Jl. Radio IV ,,,12130.0,2007,198,111,2007,-,-,-
+2014,4.12.2,4.0,JAKARTA SELATAN,2,Sektor Kebayoran Baru,KEBAYORAN BARU,8.0,CIPETE UTARA,4.12.2,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12150.0,,,,,,,
+2014,4.12.3,4.0,JAKARTA SELATAN,2,Sektor Kebayoran Baru,KEBAYORAN BARU,8.0,GANDARIA UTARA,4.12.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,,,,,,,,
+2014,4.12.4,4.0,JAKARTA SELATAN,2,Sektor Kebayoran Baru,KEBAYORAN BARU,10.0,PETOGOGAN,4.12.4,Pos Walikota,1,Pos Pemadam,Dijaga,Jl. Prapanca Raya,,,12170.0,2007,-,-,-,-,-,-
+2014,4.12.5,4.0,JAKARTA SELATAN,2,Sektor Kebayoran Baru,KEBAYORAN BARU,11.0,MELAWAI,4.12.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12160.0,,,,,,,
+2014,4.12.6,4.0,JAKARTA SELATAN,2,Sektor Kebayoran Baru,KEBAYORAN BARU,12.0,GUNUNG,4.12.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12120.0,,,,,,,
+2014,4.12.7,4.0,JAKARTA SELATAN,2,Sektor Kebayoran Baru,KEBAYORAN BARU,13.0,SELONG,4.12.7,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12110.0,,,,,,,
+2014,4.12.8,4.0,JAKARTA SELATAN,2,Sektor Kebayoran Baru,KEBAYORAN BARU,14.0,RAWA BARAT,4.12.8,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12180.0,,,,,,,
+2014,4.12.9,4.0,JAKARTA SELATAN,2,Sektor Kebayoran Baru,KEBAYORAN BARU,15.0,SENAYAN,4.12.9,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12190.0,,,,,,,
+2014,4.12.10,4.0,JAKARTA SELATAN,2,Sektor Kebayoran Baru,KEBAYORAN BARU,16.0,PULO,4.12.10,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12160.0,,,,,,,
+2014,4.13.1,4.0,JAKARTA SELATAN,3,Sektor Mampang Prapatan,MAMPANG PRAPATAN,19.0,KUNINGAN BARAT,4.13.1,Sektor Jagakarsa,1,Pos Pemadam,Dijaga,Jl. Kapten Tendean,,,12710.0,,,,,,,
+2014,4.13.2,4.0,JAKARTA SELATAN,3,Sektor Mampang Prapatan,MAMPANG PRAPATAN,18.0,BANGKA,4.13.2,Pos Kuningan  Barat,0,Belum ada Pos/Sektor,,,,,12730.0,,,,,,,
+2014,4.13.3,4.0,JAKARTA SELATAN,3,Sektor Mampang Prapatan,MAMPANG PRAPATAN,17.0,MAMPANG PRAPATAN,4.13.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12790.0,1984,420,99,2005,368750000,-,-
+2014,4.13.4,4.0,JAKARTA SELATAN,3,Sektor Mampang Prapatan,MAMPANG PRAPATAN,20.0,PELA MAMPANG,4.13.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12720.0,,,,,,,
+2014,4.13.5,4.0,JAKARTA SELATAN,3,Sektor Mampang Prapatan,MAMPANG PRAPATAN,21.0,TEGAL PARANG,4.13.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12790.0,,,,,,,
+2014,4.14.1,4.0,JAKARTA SELATAN,4,Sektor Pesanggrahan,PESANGGRAHAN,23.0,PESANGGRAHAN,4.14.1,Kantor Sektor Pesanggrahan,1,Kantor Sektor,Dijaga,Jl. Pesanggrahan Indah,7360917;73838479,,12320.0,,,,,,,
+2014,4.14.2,4.0,JAKARTA SELATAN,4,Sektor Pesanggrahan,PESANGGRAHAN,22.0,BINTARO,4.14.2,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12330.0,2003,560,216,,-,-,-
+2014,4.14.3,4.0,JAKARTA SELATAN,4,Sektor Pesanggrahan,PESANGGRAHAN,24.0,ULUJAMI,4.14.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12250.0,,,,,,,
+2014,4.14.4,4.0,JAKARTA SELATAN,4,Sektor Pesanggrahan,PESANGGRAHAN,25.0,PETUKANGAN UTARA,4.14.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12260.0,,,,,,,
+2014,4.14.5,4.0,JAKARTA SELATAN,4,Sektor Pesanggrahan,PESANGGRAHAN,26.0,PETUKANGAN SELATAN,4.14.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12270.0,,,,,,,
+2014,4.15.1,4.0,JAKARTA SELATAN,5,Sektor Cilandak,CILANDAK,27.0,CIPETE SELATAN,4.15.1,Pos Cipete,1,Pos Pemadam,Dijaga,Jl. Melati Raya,,,12410.0,1990,572,95,1992,368750000,Rehap Total,-
+2014,4.15.2,4.0,JAKARTA SELATAN,5,Sektor Cilandak,CILANDAK,28.0,CILANDAK BARAT,4.15.2,Pos Fatmawati,1,Pos Pemadam,Dijaga,Jl. Raya Fatmawati,,,12430.0,1974,450,99,-,-,-,-
+2014,4.15.3,4.0,JAKARTA SELATAN,5,Sektor Cilandak,CILANDAK,29.0,GANDARIA SELATAN,4.15.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12420.0,,,,,,,
+2014,4.15.4,4.0,JAKARTA SELATAN,5,Sektor Cilandak,CILANDAK,30.0,PONDOK LABU,4.15.4,Pos Tanah Kusir,0,Belum ada Pos/Sektor,,,,,12450.0,,,,,,,
+2014,4.15.5,4.0,JAKARTA SELATAN,5,Sektor Cilandak,CILANDAK,31.0,LEBAK BULUS,4.15.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12440.0,,,,,,,
+2014,4.16.1,4.0,JAKARTA SELATAN,6,Sektor Tebet,TEBET,32.0,TEBET BARAT,4.16.1,Pos Tebet,1,Pos Pemadam,Dijaga,Jl. Prof. Dr. Soepomo,,,12810.0,1972,2750,216,2007,-,-,-
+2014,4.16.2,4.0,JAKARTA SELATAN,6,Sektor Tebet,TEBET,33.0,BUKIT DURI,4.16.2,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12840.0,,,,,,,
+2014,4.16.3,4.0,JAKARTA SELATAN,6,Sektor Tebet,TEBET,34.0,MANGGARAI SELATAN,4.16.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12860.0,,,,,,,
+2014,4.16.4,4.0,JAKARTA SELATAN,6,Sektor Tebet,TEBET,35.0,MANGGARAI,4.16.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12850.0,,,,,,,
+2014,4.16.5,4.0,JAKARTA SELATAN,6,Sektor Tebet,TEBET,36.0,TEBET TIMUR,4.16.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12820.0,,,,,,,
+2014,4.16.6,4.0,JAKARTA SELATAN,6,Sektor Tebet,TEBET,37.0,KEBON BARU,4.16.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12830.0,,,,,,,
+2014,4.16.7,4.0,JAKARTA SELATAN,6,Sektor Tebet,TEBET,38.0,MENTENG DALAM,4.16.7,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12870.0,1995,273,132,-,-,-,-
+2014,4.17.1,4.0,JAKARTA SELATAN,7,Sektor Setiabudi,SETIABUDI,39.0,SETIA BUDI,4.17.1,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12910.0,,,,,,,
+2014,4.17.2,4.0,JAKARTA SELATAN,7,Sektor Setiabudi,SETIABUDI,40.0,KUNINGAN TIMUR,4.17.2,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12950.0,,,,,,,
+2014,4.17.3,4.0,JAKARTA SELATAN,7,Sektor Setiabudi,SETIABUDI,41.0,KARET KUNINGAN,4.17.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12940.0,,,,,,,
+2014,4.17.4,4.0,JAKARTA SELATAN,7,Sektor Setiabudi,SETIABUDI,42.0,KARET,4.17.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12920.0,,,,,,,
+2014,4.17.5,4.0,JAKARTA SELATAN,7,Sektor Setiabudi,SETIABUDI,43.0,KARET SEMANGGI,4.17.5,Pos Mabes,0,Belum ada Pos/Sektor,,,,,12930.0,,,,,,,
+2014,4.17.6,4.0,JAKARTA SELATAN,7,Sektor Setiabudi,SETIABUDI,44.0,GUNTUR,4.17.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12980.0,,,,,,,
+2014,4.17.7,4.0,JAKARTA SELATAN,7,Sektor Setiabudi,SETIABUDI,45.0,MENTENG ATAS,4.17.7,Pos Casablangka,1,Pos Pemadam,Dijaga,Jl. RayaCasablanca,,,12870.0,1995,273,132,-,-,-,-
+2014,4.17.8,4.0,JAKARTA SELATAN,7,Sektor Setiabudi,SETIABUDI,46.0,PASAR MANGGIS,4.17.8,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12970.0,,,,,,,
+2014,4.18.1,4.0,JAKARTA SELATAN,8,Sektor Pancoran,PANCORAN,47.0,PANCORAN,4.18.1,Pos Fatmawati,0,Belum ada Pos/Sektor,,,,,12780.0,,,,,,,
+2014,4.18.2,4.0,JAKARTA SELATAN,8,Sektor Pancoran,PANCORAN,48.0,DUREN TIGA,4.18.2,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12760.0,,,,,,,
+2014,4.18.3,4.0,JAKARTA SELATAN,8,Sektor Pancoran,PANCORAN,49.0,RAWAJATI,4.18.3,Pos Kalibata,0,Belum ada Pos/Sektor,,,,,12750.0,,,,,,,
+2014,4.18.4,4.0,JAKARTA SELATAN,8,Sektor Pancoran,PANCORAN,50.0,PENGADEGAN,4.18.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12770.0,,,,,,,
+2014,4.18.5,4.0,JAKARTA SELATAN,8,Sektor Pancoran,PANCORAN,51.0,KALIBATA,4.18.5,Pos Kalibata,1,Pos Pemadam,Dijaga,Jl. Pahlawan (Komp. DPR-MPR),,,12740.0,1990,193,99,2007,-,-,-
+2014,4.18.6,4.0,JAKARTA SELATAN,8,Sektor Pancoran,PANCORAN,52.0,CIKOKO,4.18.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12770.0,,,,,,,
+2014,4.19.1,4.0,JAKARTA SELATAN,9,Sektor Pasar Minggu,PASAR MINGGU,58.0,JATI PADANG,4.19.1,Kantor sektor Pasar Minggu,1,Kantor Sektor,Dijaga,Jl. Salihara,7817886,,12540.0,2008,,,,,,
+2014,4.19.2,4.0,JAKARTA SELATAN,9,Sektor Pasar Minggu,PASAR MINGGU,53.0,PEJATEN BARAT,4.19.2,Pos Pejaten,1,Pos Pemadam,Dijaga,Jl. Pejaten Raya,,,12510.0,1990,800,99,2007,-,-,-
+2014,4.19.3,4.0,JAKARTA SELATAN,9,Sektor Pasar Minggu,PASAR MINGGU,54.0,PASAR MINGGU,4.19.3,Pos Pasar Minggu,1,Pos Pemadam,Dijaga,Jl. Lenteng Agung,,,12520.0,1980,915,-,-,-,-,Pembangunan TA. 2008
+2014,4.19.4,4.0,JAKARTA SELATAN,9,Sektor Pasar Minggu,PASAR MINGGU,55.0,RAGUNAN,4.19.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12550.0,,,,,,,
+2014,4.19.5,4.0,JAKARTA SELATAN,9,Sektor Pasar Minggu,PASAR MINGGU,56.0,KEBAGUSAN,4.19.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12520.0,,,,,,,
+2014,4.19.6,4.0,JAKARTA SELATAN,9,Sektor Pasar Minggu,PASAR MINGGU,57.0,PEJATEN TIMUR,4.19.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12510.0,,,99,2003,-,-,-
+2014,4.19.7,4.0,JAKARTA SELATAN,9,Sektor Pasar Minggu,PASAR MINGGU,59.0,CILANDAK TIMUR,4.19.7,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12560.0,,,,,,,
+2014,4.20.1,4.0,JAKARTA SELATAN,10,Sektor Jagakarsa,JAGAKARSA,60.0,JAGAKARSA,4.20.1,Kantor Sektor Jagakarsa,1,Kantor Sektor,Dijaga,Jl. M. Kahfi I,78883788,,12620.0,2006,1044,216,-,462800000,- Pemasangan Turab        '- Peninggian Halaman       '- Parkir Motor,-
+2014,4.20.2,4.0,JAKARTA SELATAN,10,Sektor Jagakarsa,JAGAKARSA,63.0,CIGANJUR,4.20.2,Pos Ciganjur,1,Pos Pemadam,Dijaga,Jl. Brigif,,,12630.0,-,-,-,-,-,-,Swadaya masyarakat / Status dalam Pembangunan TA. 2008
+2014,4.20.3,4.0,JAKARTA SELATAN,10,Sektor Jagakarsa,JAGAKARSA,64.0,SRENGSENG SAWAH,4.20.3,Pos Srengseng Sawah,1,Pos Pemadam,Dijaga,Jl. Srengseh Sawah ,,,12640.0,1995,941,99,1993,-,-,-
+2014,4.20.4,4.0,JAKARTA SELATAN,10,Sektor Jagakarsa,JAGAKARSA,61.0,CIPEDAK,4.20.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12630.0,,,,,,,
+2014,4.20.5,4.0,JAKARTA SELATAN,10,Sektor Jagakarsa,JAGAKARSA,62.0,LENTENG AGUNG,4.20.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12610.0,,,,,,,
+2014,4.20.6,4.0,JAKARTA SELATAN,10,Sektor Jagakarsa,JAGAKARSA,65.0,TANJUNG BARAT,4.20.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,12530.0,,,,,,,
+2014,5.1,5.0,JAKARTA TIMUR,1,Sektor Matraman,MATRAMAN,1.0,KEBON MANGGIS,5.1,Kantor Sudin,1,Kantor Sudin,Dijaga,Jl.Matraman Raya No. 132,8582150,,13150.0,1975,1974,766,2006,550000000,-,-
+2014,5.11.2,5.0,JAKARTA TIMUR,1,Sektor Matraman,MATRAMAN,2.0,UTAN KAYU UTARA,5.11.2,Pos Utan Kayu,1,Pos Pemadam,Tidak Dijaga,Jl. Pengayoman,,,13120.0,1970,150,110,2002,-,-,tidak dijaga -1998 (bukan tanah pemda)
+2014,5.11.3,5.0,JAKARTA TIMUR,1,Sektor Matraman,MATRAMAN,3.0,PALMERIAM,5.11.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13140.0,,,,,,,
+2014,5.11.4,5.0,JAKARTA TIMUR,1,Sektor Matraman,MATRAMAN,4.0,PISANGAN BARU,5.11.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13110.0,,,,,,,
+2014,5.11.5,5.0,JAKARTA TIMUR,1,Sektor Matraman,MATRAMAN,5.0,KAYU MANIS,5.11.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13130.0,,,,,,,
+2014,5.11.6,5.0,JAKARTA TIMUR,1,Sektor Matraman,MATRAMAN,6.0,UTAN KAYU SELATAN,5.11.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13120.0,,,,,,,
+2014,5.12,5.0,JAKARTA TIMUR,2,Sektor Pulogadung,PULOGADUNG,7.0,JATI,5.12,Kantor Sektor Pulo Gadung,1,Kantor Sektor,Dijaga,Jl. Pemuda,,,13220.0,2006,982,486,-,-,-,-
+2014,5.12.1,5.0,JAKARTA TIMUR,2,Sektor Pulogadung,PULOGADUNG,12.0,PULO GADUNG,5.12.1,Pos Pulo Gadung,1,Pos Pemadam,Dijaga,Jl. Pulo Lentut,,,13260.0,1974,320,143,2006,187000000,-,-
+2014,5.12.2,5.0,JAKARTA TIMUR,2,Sektor Pulogadung,PULOGADUNG,8.0,KAYU PUTIH,5.12.2,Pos Pulo Mas,1,Pos Pemadam,Dijaga,Jl. Pulo Mas Barat VI ,,,13210.0,1984,400,150,2007,175000000,-,-
+2014,5.12.3,5.0,JAKARTA TIMUR,2,Sektor Pulogadung,PULOGADUNG,9.0,PISANGAN TIMUR,5.12.3,Pos Cipinang,1,Pos Pemadam,Dijaga,Jl. Pasar Induk Cipinang ,,,13230.0,1987,150,150,1993,-,-,
+2014,5.12.4,5.0,JAKARTA TIMUR,2,Sektor Pulogadung,PULOGADUNG,10.0,CIPINANG,5.12.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13240.0,,,,,,,
+2014,5.12.5,5.0,JAKARTA TIMUR,2,Sektor Pulogadung,PULOGADUNG,11.0,JATINEGARA KAUM,5.12.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13250.0,,,,,,,
+2014,5.12.6,5.0,JAKARTA TIMUR,2,Sektor Pulogadung,PULOGADUNG,11.0,JATINEGARA,5.12.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,0.0,,,,,,,
+2014,5.12.7,5.0,JAKARTA TIMUR,2,Sektor Pulogadung,PULOGADUNG,13.0,RAWAMANGUN,5.12.7,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13220.0,,,,,,,
+2014,5.13.1,5.0,JAKARTA TIMUR,3,Sektor Cakung,CAKUNG,14.0,CAKUNG BARAT,5.13.1,Kantor Sektor Cakung,1,Kantor Sektor,Dijaga,Jl. Raya Tipar Cakung /Cakung Barat,,,13910.0,2006,785,309,-,-,-,-
+2014,5.13.2,5.0,JAKARTA TIMUR,3,Sektor Cakung,CAKUNG,15.0,JATINEGARA,5.13.2,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13930.0,,,,,,,
+2014,5.13.3,5.0,JAKARTA TIMUR,3,Sektor Cakung,CAKUNG,16.0,PULO GEBANG,5.13.3,Pos Walikota,1,Pos Pemadam,Dijaga,Jl. Area Kantor Walikota,,,13950.0,1996,400,170,-,-,-,-
+2014,5.13.4,5.0,JAKARTA TIMUR,3,Sektor Cakung,CAKUNG,17.0,RAWA TERATE,5.13.4,Pos Cakung,0,Pos Pemadam,Tidak Dijaga,Jl. Raya Bekasi  KM 23,,,13920.0,1974,250,168,2002,,,Tidak dijaga (1999)
+2014,5.13.5,5.0,JAKARTA TIMUR,3,Sektor Cakung,CAKUNG,18.0,PENGGILINGAN,5.13.5,Pos PIK,1,Pos Pemadam,Dijaga,Komp. PIK Penggilingan,,,13940.0,1974,290,175,2006,187000000,-,-
+2014,5.13.6,5.0,JAKARTA TIMUR,3,Sektor Cakung,CAKUNG,19.0,UJUNG MENTENG,5.13.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13960.0,,,,,,,
+2014,5.13.7,5.0,JAKARTA TIMUR,3,Sektor Cakung,CAKUNG,20.0,CAKUNG TIMUR,5.13.7,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13910.0,,,,,,,
+2014,5.14.1,5.0,JAKARTA TIMUR,4,Sektor Jatinegara,JATINEGARA,21.0,BIDARA CINA,5.14.1,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13330.0,,,,,,,
+2014,5.14.2,5.0,JAKARTA TIMUR,4,Sektor Jatinegara,JATINEGARA,22.0,CIPINANG CEMPEDAK,5.14.2,Pos Jatinegara,0,Belum ada Pos/Sektor,,,,,13340.0,,,,,,,
+2014,5.14.3,5.0,JAKARTA TIMUR,4,Sektor Jatinegara,JATINEGARA,23.0,CIPINANG MUARA,5.14.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13420.0,,,,,,,
+2014,5.14.4,5.0,JAKARTA TIMUR,4,Sektor Jatinegara,JATINEGARA,24.0,CIPINANG BESAR UTARA,5.14.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13410.0,,,,,,,
+2014,5.14.5,5.0,JAKARTA TIMUR,4,Sektor Jatinegara,JATINEGARA,25.0,CIPINANG BESAR SELATAN,5.14.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13410.0,,,,,,,
+2014,5.14.6,5.0,JAKARTA TIMUR,4,Sektor Jatinegara,JATINEGARA,26.0,RAWA BUNGA,5.14.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13350.0,,,,,,,
+2014,5.14.7,5.0,JAKARTA TIMUR,4,Sektor Jatinegara,JATINEGARA,27.0,BALI MESTER,5.14.7,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13310.0,,,,,,,
+2014,5.14.8,5.0,JAKARTA TIMUR,4,Sektor Jatinegara,JATINEGARA,28.0,KAMPUNG MELAYU,5.14.8,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13320.0,,,,,,,
+2014,5.15.1,5.0,JAKARTA TIMUR,5,Sektor Duren Sawit,DUREN SAWIT,29.0,PONDOK KELAPA,5.15.1,Pos Duren Sawit,1,Pos Pemadam,Dijaga,Jl. Raya Pondok Kelapa ,,,13450.0,1982,322,150,2005,200000000,-,-
+2014,5.15.2,5.0,JAKARTA TIMUR,5,Sektor Duren Sawit,DUREN SAWIT,30.0,PONDOK BAMBU,5.15.2,Pos Pondok Bambu,1,Pos Pemadam,Dijaga,Jl. Balai Rakyat,,,13430.0,1991,400,180,2005,200000000,-,-
+2014,5.15.3,5.0,JAKARTA TIMUR,5,Sektor Duren Sawit,DUREN SAWIT,31.0,DUREN SAWIT,5.15.3,Pos Pondok Kelapa,1,Pos Pemadam,Dijaga,Jl. Swadaya Area Kelurahan Duren Sawit,,,13440.0,1982,240,180,-,-,-,-
+2014,5.15.4,5.0,JAKARTA TIMUR,5,Sektor Duren Sawit,DUREN SAWIT,32.0,PONDOK KOPI,5.15.4,Pos Pondok Kopi,1,Pos Pemadam,Dijaga,Jl. Raya Pondok Kopi,,,13460.0,1991,380,170,2004,100000000,-,-
+2014,5.15.5,5.0,JAKARTA TIMUR,5,Sektor Duren Sawit,DUREN SAWIT,33.0,MALAKA JAYA,5.15.5,Pos Klender,1,Pos Pemadam,Dijaga,Jl. Bunga Rampai ,,,13460.0,1977,400,170,2004,100000000,-,-
+2014,5.15.6,5.0,JAKARTA TIMUR,5,Sektor Duren Sawit,DUREN SAWIT,34.0,MALAKA SARI,5.15.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13460.0,,,,,,,
+2014,5.15.7,5.0,JAKARTA TIMUR,5,Sektor Duren Sawit,DUREN SAWIT,35.0,KLENDER,5.15.7,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13470.0,,,,,,,
+2014,5.16.1,5.0,JAKARTA TIMUR,6,Sektor Makasar,MAKASAR,38.0,KEBON PALA,5.16.1,Kantor Sektor Makasar,1,Kantor Sektor,Dijaga,Jl. Delima Raya,,,13650.0,2007,500,216,-,,,
+2014,5.16.2,5.0,JAKARTA TIMUR,6,Sektor Makasar,MAKASAR,36.0,PINANGRANTI,5.16.2,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13560.0,,,,,,,
+2014,5.16.3,5.0,JAKARTA TIMUR,6,Sektor Makasar,MAKASAR,37.0,MAKASAR,5.16.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13570.0,,,,,-,-,-
+2014,5.16.4,5.0,JAKARTA TIMUR,6,Sektor Makasar,MAKASAR,39.0,HALIM PERDANA KUSUMA,5.16.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13610.0,,,,,,,
+2014,5.16.5,5.0,JAKARTA TIMUR,6,Sektor Makasar,MAKASAR,40.0,CIPINANG MELAYU,5.16.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13620.0,,,,,,,
+2014,5.17.1,5.0,JAKARTA TIMUR,7,Sektor Kramat Jati,KRAMAT JATI,41.0,BALEKAMBANG,5.17.1,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13530.0,,,,,,,
+2014,5.17.2,5.0,JAKARTA TIMUR,7,Sektor Kramat Jati,KRAMAT JATI,42.0,BATU AMPAR,5.17.2,Pos Batu ampar,1,Pos Pemadam,Dijaga,Jl. Raya Batu Ampar,,,13520.0,2007,399,105,-,-,-,-
+2014,5.17.3,5.0,JAKARTA TIMUR,7,Sektor Kramat Jati,KRAMAT JATI,43.0,TENGAH,5.17.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13540.0,,,,,,,
+2014,5.17.4,5.0,JAKARTA TIMUR,7,Sektor Kramat Jati,KRAMAT JATI,44.0,DUKUH,5.17.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13550.0,,,,,,,
+2014,5.17.5,5.0,JAKARTA TIMUR,7,Sektor Kramat Jati,KRAMAT JATI,45.0,KRAMATJATI,5.17.5,Pos Kramat Jati,1,Pos Pemadam,Tidak Dijaga,Jl Raya Bogor (Polres Ciracas),,,13510.0,1975,190,190,-,-,-,Tidak Dijaga (status tanah...?)
+2014,5.17.6,5.0,JAKARTA TIMUR,7,Sektor Kramat Jati,KRAMAT JATI,46.0,CILILITAN,5.17.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13640.0,,,,,,,
+2014,5.17.7,5.0,JAKARTA TIMUR,7,Sektor Kramat Jati,KRAMAT JATI,47.0,CAWANG,5.17.7,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13630.0,,,,,,,
+2014,5.18.1,5.0,JAKARTA TIMUR,8,Sektor Ciracas,CIRACAS,48.0,CIRACAS,5.18.1,Kantor Sektor Ciracas,1,Kantor Sektor,Dijaga,Jl. Raya Poncol,8703552,,13740.0,2005,873,318,-,-,-,-
+2014,5.18.2,5.0,JAKARTA TIMUR,8,Sektor Ciracas,CIRACAS,49.0,SUSUKAN,5.18.2,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13750.0,,,,,,,
+2014,5.18.3,5.0,JAKARTA TIMUR,8,Sektor Ciracas,CIRACAS,50.0,CIBUBUR,5.18.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13720.0,,,,,,,
+2014,5.18.4,5.0,JAKARTA TIMUR,8,Sektor Ciracas,CIRACAS,51.0,KELAPA DUA WETAN,5.18.4,Pos Poncol,0,Belum ada Pos/Sektor,,,,,13730.0,,,,,,,
+2014,5.18.5,5.0,JAKARTA TIMUR,8,Sektor Ciracas,CIRACAS,52.0,RAMBUTAN,5.18.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13830.0,,,,,,,
+2014,5.18.6,7.1,JAKARTA TIMUR,8,Sektor Ciracas,CIRACAS,,CIRACAS,5.18.6,Gedung Pos Jaga Yos Sudarso,1,Pos Pemadam,Dijaga,Jl. Raya Ciracas No. 113,,,13740.0,1977,-,336,2006,-,-,-
+2014,5.18.7,7.3,JAKARTA TIMUR,8,Sektor Ciracas,CIRACAS,,CIRACAS,5.18.7,Pos Jaga Bengkel Induk,1,Pos Pemadam,Dijaga,Jl. Raya Poncol Nomor 48,8711302;87702462,,,,,,,,,
+2014,5.19.1,5.0,JAKARTA TIMUR,9,Sektor Cipayung,CIPAYUNG,53.0,CIPAYUNG,5.19.1,Pos Cipayung,1,Pos Pemadam,Dijaga,Jl. Raya Hankam,,,13840.0,1991,370,180,,,-,-
+2014,5.19.2,5.0,JAKARTA TIMUR,9,Sektor Cipayung,CIPAYUNG,54.0,CEGER,5.19.2,Belum Tersedia,1,Pos Pemadam,Dijaga,Kawasan TMII,6409444,,13820.0,1977,400,135,,,-,-
+2014,5.19.3,5.0,JAKARTA TIMUR,9,Sektor Cipayung,CIPAYUNG,55.0,LUBANG BUAYA,5.19.3,Pos Lubang Buaya,1,Pos Pemadam,Dijaga,Jl. Masjid Al- Baido,,,13810.0,1995,400,170,2002,-,-,-
+2014,5.19.4,5.0,JAKARTA TIMUR,9,Sektor Cipayung,CIPAYUNG,56.0,PONDOK RANGGON,5.19.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13860.0,,,,,,,
+2014,5.19.5,5.0,JAKARTA TIMUR,9,Sektor Cipayung,CIPAYUNG,57.0,CILANGKAP,5.19.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13870.0,,,,,,,
+2014,5.19.6,5.0,JAKARTA TIMUR,9,Sektor Cipayung,CIPAYUNG,58.0,MUNJUL,5.19.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13850.0,,,,,,,
+2014,5.19.7,5.0,JAKARTA TIMUR,9,Sektor Cipayung,CIPAYUNG,59.0,SETU,5.19.7,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13880.0,,,,,,,
+2014,5.19.8,5.0,JAKARTA TIMUR,9,Sektor Cipayung,CIPAYUNG,60.0,BAMBU APUS,5.19.8,Pos Taman Mini,0,Belum ada Pos/Sektor,,,,,13890.0,,,,,,,
+2014,5.20.1,5.0,JAKARTA TIMUR,10,Sektor Pasar Rebo,PASAR REBO,62.0,PEKAYON,5.20.1,Pos Pekayon,0,Belum ada Pos/Sektor,,,,,13710.0,,,,,,,
+2014,5.20.2,5.0,JAKARTA TIMUR,10,Sektor Pasar Rebo,PASAR REBO,61.0,KALISARI,5.20.2,Pos Pekayon,1,Pos Pemadam,Dijaga,Jl. Kalisari,,,13790.0,1985,600,180,2005,200000000,-,-
+2014,5.20.3,5.0,JAKARTA TIMUR,10,Sektor Pasar Rebo,PASAR REBO,63.0,BARU,5.20.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13780.0,,,,,,,
+2014,5.20.4,5.0,JAKARTA TIMUR,10,Sektor Pasar Rebo,PASAR REBO,64.0,CIJANTUNG,5.20.4,Pos Cijantung,0,Belum ada Pos/Sektor,,,,,13770.0,,,,,,,
+2014,5.20.5,5.0,JAKARTA TIMUR,10,Sektor Pasar Rebo,PASAR REBO,65.0,GEDONG,5.20.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,13760.0,,,,,,,
+2014,0.1,0.0,JAKARTA PUSAT,none,none,GAMBIR,,DURI PULO,0.1,Kantor Dinas Pemadam Kebakaran,1,Kantor Dinas,Dijaga,Jl. K.H. Zainul Arifin No. 71,6342036; 63857364;63858213,,10140.0,,,,,,,
+2014,6.11.1,6.0,KEPULAUAN SERIBU,1,Kep. Seribu Utara,KEPULAUAN SERIBU UTARA,1.0,PULAU PANGGANG,6.11.1,Belum Tersedia,0,Belum ada Pos/Sektor,,Jl. Pulau Pramuka,,,14530.0,,,,,,,Pembangunan Pondasi (TA. 2006)
+2014,6.11.2,6.0,KEPULAUAN SERIBU,1,Kep. Seribu Utara,KEPULAUAN SERIBU UTARA,2.0,PULAU KELAPA,6.11.2,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,14540.0,,,,,,,
+2014,6.11.3,6.0,KEPULAUAN SERIBU,1,Kep. Seribu Utara,KEPULAUAN SERIBU UTARA,3.0,PULAU HARAPAN,6.11.3,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,14540.0,,,,,,,
+2014,6.11.4,6.0,KEPULAUAN SERIBU,2,Kep. Seribu Selatan,KEPULAUAN SERIBU SELATAN,4.0,PULAU TIDUNG,6.11.4,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,14520.0,,,,,,,
+2014,6.11.5,6.0,KEPULAUAN SERIBU,2,Kep. Seribu Selatan,KEPULAUAN SERIBU SELATAN,5.0,PULAU PARI,6.11.5,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,14510.0,,,,,,,
+2014,6.11.6,6.0,KEPULAUAN SERIBU,2,Kep. Seribu Selatan,KEPULAUAN SERIBU SELATAN,6.0,PULAU UNTUNG JAWA,6.11.6,Belum Tersedia,0,Belum ada Pos/Sektor,,,,,14510.0,,,,,,,

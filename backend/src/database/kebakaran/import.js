@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { env } from '../../config/env.js';
 import { kebakaranPool } from './pool.js';
 import { readCsvObjects } from '../lib/csv.js';
@@ -11,8 +12,8 @@ const POS_OFFSET_LAT = 0.0016;
 const POS_OFFSET_LON_STEP = 0.0018;
 const POS_OFFSET_LON_BASE = -0.0009;
 
-function readJson(fileName) {
-  return JSON.parse(readFileSync(path.join(DATA_DIR, fileName), 'utf8'));
+function readJson(fileName, dataDir = DATA_DIR) {
+  return JSON.parse(readFileSync(path.join(dataDir, fileName), 'utf8'));
 }
 
 function toNumber(value) {
@@ -101,6 +102,9 @@ function buildHidranPresisiRecords(rows) {
       kondisi: String(row.kondisi ?? '').trim(),
       sumber_data: String(row.sumber_data ?? '').trim() || null,
       tanggal_verifikasi: String(row.tanggal_verifikasi ?? '').trim() || null,
+      jarak_ke_jalan_raya_m: toNumber(row.jarak_ke_jalan_raya_m),
+      jalan_raya_terdekat: String(row.jalan_raya_terdekat ?? '').trim() || null,
+      akses_jalan_damkar: String(row.akses_jalan_damkar ?? '').trim() || null,
     };
   });
 }
@@ -143,6 +147,9 @@ function buildRekomendasiRecords(rows) {
       skor_urgensi_mentah: toNumber(row.skor_urgensi_mentah),
       skor_urgensi_100: toNumber(row.skor_urgensi_100),
       alasan_rekomendasi: String(row.alasan_rekomendasi ?? '').trim() || null,
+      kepadatan_penduduk_jiwa_km2: toNumber(row.kepadatan_penduduk_jiwa_km2),
+      kategori_kepadatan: String(row.kategori_kepadatan ?? '').trim() || null,
+      faktor_akses_jalan: toNumber(row.faktor_akses_jalan),
     };
   });
 }
@@ -174,15 +181,15 @@ function buildObjekVitalRecords(rows) {
   });
 }
 
-async function main() {
-  const risiko = readJson('skema_risiko_kebakaran_standar_api.json');
-  const hotspot = readJson('hotspot_clusters_jakbar.geojson');
-  const evaluasi = readJson('ringkasan_evaluasi_dan_grafik.json');
-  const posRows = readCsvObjects(path.join(DATA_DIR, 'pos_pemadam_aktif_jakbar_21_lokasi.csv'));
-  const hidranRows = readCsvObjects(path.join(DATA_DIR, 'rekap_hidran_jakbar_2024.csv'));
-  const hidranPresisiRows = readCsvObjects(path.join(DATA_DIR, 'titik_hidran_jakbar_presisi.csv'));
-  const rekomendasiRows = readCsvObjects(path.join(DATA_DIR, 'rekomendasi_titik_hidran_baru.csv'));
-  const objekVitalRows = readCsvObjects(path.join(DATA_DIR, 'objek_vital_jakbar.csv'));
+function buildPayload(dataDir = DATA_DIR) {
+  const risiko = readJson('skema_risiko_kebakaran_standar_api.json', dataDir);
+  const hotspot = readJson('hotspot_clusters_jakbar.geojson', dataDir);
+  const evaluasi = readJson('ringkasan_evaluasi_dan_grafik.json', dataDir);
+  const posRows = readCsvObjects(path.join(dataDir, 'pos_pemadam_aktif_jakbar_21_lokasi.csv'));
+  const hidranRows = readCsvObjects(path.join(dataDir, 'rekap_hidran_jakbar_2024.csv'));
+  const hidranPresisiRows = readCsvObjects(path.join(dataDir, 'titik_hidran_jakbar_presisi.csv'));
+  const rekomendasiRows = readCsvObjects(path.join(dataDir, 'rekomendasi_titik_hidran_baru.csv'));
+  const objekVitalRows = readCsvObjects(path.join(dataDir, 'objek_vital_jakbar.csv'));
 
   const centroidByWilayah = new Map();
   const risikoRecords = risiko.map((item) => {
@@ -263,6 +270,23 @@ async function main() {
   const hidranPresisiPerluVerifikasi = hidranPresisiRecords.filter(
     (row) => row.kondisi === 'Perlu Verifikasi',
   ).length;
+  const hidranLayakDamkar = hidranPresisiRecords.filter((row) => {
+    const rusak = row.kondisi.toLowerCase().includes('rusak');
+    const privat = /privat|kompleks/i.test(row.kategori_akses ?? '');
+    return !rusak && !privat;
+  }).length;
+  const hidranPrivat = hidranPresisiRecords.filter((row) =>
+    /privat|kompleks/i.test(row.kategori_akses ?? ''),
+  ).length;
+  const hidranPerluCek = hidranPresisiRecords.filter(
+    (row) => row.kategori_akses === 'Perlu Cek',
+  ).length;
+  const hidranTepiJalanRaya = hidranPresisiRecords.filter(
+    (row) => row.akses_jalan_damkar === 'Tepi Jalan Raya',
+  ).length;
+  const hidranDalamGang = hidranPresisiRecords.filter(
+    (row) => row.akses_jalan_damkar === 'Dalam Gang / Jalan Lingkungan',
+  ).length;
 
   const stEval = evaluasi.st_dbscan ?? {};
   const rf3 = evaluasi.random_forest_3kelas_jakbar ?? {};
@@ -271,15 +295,20 @@ async function main() {
 
   const metadata = [
     {
+      kunci: 'versi_program',
+      nilai: evaluasi.versi_program ?? '3.2.0',
+      sumber: 'ringkasan_evaluasi_dan_grafik.json modul kebakaran Jakarta Barat v3.2',
+    },
+    {
       kunci: 'statistik_kejadian',
       nilai: {
-        total_kejadian_jakbar_2025_2026: 226,
+        total_kejadian_jakbar_2025_2026: Math.max(226, hotspotRecords.length),
         titik_koordinat_valid_stdbscan: hotspotRecords.length,
         jumlah_klaster_hotspot: clusterCount,
         jumlah_noise: noiseCount,
         silhouette_coefficient: stEval.silhouette_coefficient ?? 0.5926,
       },
-      sumber: 'Laporan ST-DBSCAN modul kebakaran Jakarta Barat v3.1',
+      sumber: 'Laporan ST-DBSCAN modul kebakaran Jakarta Barat v3.2',
     },
     {
       kunci: 'evaluasi_random_forest',
@@ -297,12 +326,17 @@ async function main() {
         },
         metodologi: '5-Fold Stratified CV Pipeline Bebas Target Leakage',
       },
-      sumber: 'Laporan evaluasi Random Forest modul kebakaran Jakarta Barat v3.1',
+      sumber: 'Laporan evaluasi Random Forest modul kebakaran Jakarta Barat v3.2',
     },
     {
       kunci: 'objek_vital_dan_road_snapping',
       nilai: evaluasi.objek_vital_dan_road_snapping ?? {},
-      sumber: 'Ekstraksi objek vital OSM dan road-snapping usulan hidran modul kebakaran Jakarta Barat v3.1',
+      sumber: 'Ekstraksi objek vital OSM dan road-snapping usulan hidran modul kebakaran Jakarta Barat v3.2',
+    },
+    {
+      kunci: 'bobot_kepadatan_penduduk',
+      nilai: evaluasi.bobot_kepadatan_penduduk ?? {},
+      sumber: 'Pembobotan kepadatan penduduk dan faktor akses jalan modul kebakaran Jakarta Barat v3.2',
     },
     {
       kunci: 'infrastruktur_mitigasi',
@@ -315,18 +349,23 @@ async function main() {
         usulan_hidran_baru_mclp: rekomendasiRecords.length,
         pos_pemadam_aktif: posRecords.length,
         total_objek_vital_terpetakan: objekVitalRecords.length,
+        hidran_layak_damkar_dihitung: hidranLayakDamkar,
+        hidran_privat_dikecualikan: hidranPrivat,
+        hidran_akses_perlu_cek_dihitung: hidranPerluCek,
+        hidran_tepi_jalan_raya: hidranTepiJalanRaya,
+        hidran_dalam_gang_jalan_lingkungan: hidranDalamGang,
       },
       sumber: 'Rekap hidran 2024, hidran presisi OSM/Street View, usulan MCLP, objek vital OSM, dan inventaris pos pemadam',
     },
     {
       kunci: 'cakupan_radius_hidran',
       nilai: cakupan,
-      sumber: 'Analisis radius hidran aktif 100 m dan 200 m modul kebakaran Jakarta Barat v3.1',
+      sumber: 'Analisis radius hidran layak damkar 100 m dan 200 m modul kebakaran Jakarta Barat v3.2',
     },
     {
       kunci: 'evaluasi_grafik',
       nilai: evaluasi,
-      sumber: 'ringkasan_evaluasi_dan_grafik.json modul kebakaran Jakarta Barat v3.1',
+      sumber: 'ringkasan_evaluasi_dan_grafik.json modul kebakaran Jakarta Barat v3.2',
     },
     {
       kunci: 'provenance',
@@ -336,16 +375,337 @@ async function main() {
         catatan_koordinat_pos:
           'Koordinat pos pemadam adalah perkiraan berbasis centroid kelurahan, bukan lokasi asli dari sumber.',
         catatan_hidran_presisi:
-          '141 titik hidran presisi berasal dari OSM dan verifikasi Street View; 53 titik masih perlu verifikasi, 1 titik rusak.',
+          '141 titik hidran presisi berasal dari OSM dan verifikasi Street View; 103 layak damkar (tidak rusak dan bukan Kompleks/Privat), 37 hidran Kompleks/Privat dikecualikan, 53 titik masih perlu verifikasi, 1 titik rusak.',
+        catatan_akses_jalan_hidran:
+          '85 hidran berada di dalam gang/jalan lingkungan dan 56 hidran di tepi jalan raya; klasifikasi berasal dari road-snapping OSM.',
         catatan_objek_vital:
           `${objekVitalRecords.length} objek vital berasal dari OpenStreetMap (Overpass API); objek terdekat dipakai sebagai bobot usulan hidran.`,
         standar_radius_hidran_m: { zona_aman: 100, batas_darurat: 200 },
+        aturan_hidran_dihitung:
+          'Tidak rusak dan bukan Kompleks/Privat (Umum + Perlu Cek)',
         metode_rekomendasi:
-          'Greedy Spatial Coverage / MCLP v3.1.0 radius 200 m dengan road-snapping dan bobot objek vital',
+          'Greedy Spatial Coverage / MCLP v3.2.0 radius 200 m dengan road-snapping, bobot objek vital, kepadatan penduduk, dan faktor akses jalan',
       },
       sumber: 'data-gis/kebakaran/README.md',
     },
   ];
+
+  return {
+    risikoRecords,
+    hotspotRecords,
+    hidranRecords,
+    hidranPresisiRecords,
+    rekomendasiRecords,
+    objekVitalRecords,
+    posRecords,
+    metadata,
+    summary: {
+      clusterCount,
+      noiseCount,
+      totalHidran,
+      hidranLayakDamkar,
+      hidranPrivat,
+      hidranPerluCek,
+      hidranTepiJalanRaya,
+      hidranDalamGang,
+    },
+  };
+}
+
+const RISIKO_COLUMNS = [
+  'id_risiko',
+  'kota_kabupaten',
+  'kecamatan',
+  'kelurahan',
+  'latitude',
+  'longitude',
+  {
+    column: 'geom',
+    params: (row) => [row.longitude, row.latitude],
+    expr: ([longitude, latitude]) => `ST_SetSRID(ST_MakePoint(${longitude}, ${latitude}), 4326)`,
+  },
+  'periode_data',
+  'probabilitas_risiko_tinggi',
+  'skor_risiko_komposit',
+  'kategori_kerawanan',
+  'kelas_empiris_aktual',
+  'frekuensi_kebakaran_2025_2026',
+  'kasus_korsleting_listrik',
+  'jumlah_hidran_2024',
+  'jumlah_hidran_presisi_terpetakan',
+  'titik_api_di_luar_radius_200m',
+  'rata_jarak_hidran_m',
+  'usulan_hidran_baru',
+  {
+    column: 'rekomendasi_pencegahan',
+    params: (row) => [row.rekomendasi_pencegahan],
+    expr: ([value]) => `${value}::jsonb`,
+  },
+  'status_validasi',
+  'batasan_operasional',
+];
+
+const HOTSPOT_COLUMNS = [
+  'id_kejadian',
+  'periode_data',
+  'bulan',
+  'kecamatan',
+  'kelurahan',
+  'alamat',
+  'penyebab_bencana',
+  'cluster_id',
+  'status_klaster',
+  'jarak_hidran_terdekat_m',
+  'id_hidran_terdekat',
+  'status_jangkauan_hidran',
+  'latitude',
+  'longitude',
+  {
+    column: 'geom',
+    params: (row) => [row.longitude, row.latitude],
+    expr: ([longitude, latitude]) => `ST_SetSRID(ST_MakePoint(${longitude}, ${latitude}), 4326)`,
+  },
+];
+
+const HIDRAN_REKAP_COLUMNS = ['periode_data', 'wilayah', 'kecamatan', 'kelurahan', 'jumlah_unit'];
+
+const POS_COLUMNS = [
+  'periode_data',
+  'kode_pos_damkar',
+  'wilayah',
+  'nama_sektor',
+  'kecamatan',
+  'kelurahan',
+  'nama_bangunan',
+  'peruntukan',
+  'status_jaga',
+  'alamat_lengkap',
+  {
+    column: 'latitude_perkiraan',
+    params: (row) => [row.latitude],
+    expr: ([latitude]) => latitude,
+  },
+  {
+    column: 'longitude_perkiraan',
+    params: (row) => [row.longitude],
+    expr: ([longitude]) => longitude,
+  },
+  {
+    column: 'geom',
+    params: (row) => (row.latitude === null ? [null, null] : [row.longitude, row.latitude]),
+    expr: ([longitude, latitude]) =>
+      longitude === null ? 'NULL' : `ST_SetSRID(ST_MakePoint(${longitude}, ${latitude}), 4326)`,
+  },
+  'koordinat_status',
+];
+
+const HIDRAN_COLUMNS = [
+  'id_hidran',
+  'kecamatan',
+  'kelurahan',
+  'nama_lokasi',
+  'alamat',
+  'tipe_hidran',
+  'kategori_akses',
+  'latitude',
+  'longitude',
+  {
+    column: 'geom',
+    params: (row) => [row.longitude, row.latitude],
+    expr: ([longitude, latitude]) => `ST_SetSRID(ST_MakePoint(${longitude}, ${latitude}), 4326)`,
+  },
+  'kondisi',
+  'sumber_data',
+  'tanggal_verifikasi',
+  'jarak_ke_jalan_raya_m',
+  'jalan_raya_terdekat',
+  'akses_jalan_damkar',
+];
+
+const REKOMENDASI_COLUMNS = [
+  'id_rekomendasi',
+  'peringkat_prioritas',
+  'kecamatan',
+  'kelurahan',
+  'alamat_referensi',
+  'latitude',
+  'longitude',
+  {
+    column: 'geom',
+    params: (row) => [row.longitude, row.latitude],
+    expr: ([longitude, latitude]) => `ST_SetSRID(ST_MakePoint(${longitude}, ${latitude}), 4326)`,
+  },
+  'titik_api_tercakup_200m',
+  'titik_api_tercakup_100m',
+  'jarak_hidran_eksisting_m',
+  'klaster_st_dbscan',
+  'kelas_risiko_kelurahan',
+  'jumlah_hidran_rekap_2024',
+  'skor_urgensi_mentah',
+  'skor_urgensi_100',
+  'alasan_rekomendasi',
+  'latitude_pusat_permukiman',
+  'longitude_pusat_permukiman',
+  'nama_jalan_utama',
+  'kelas_jalan_utama',
+  'jarak_permukiman_ke_jalan_m',
+  'objek_vital_terdekat',
+  'kategori_objek_vital_terdekat',
+  'jarak_objek_vital_m',
+  'jumlah_objek_vital_300m',
+  'kepadatan_penduduk_jiwa_km2',
+  'kategori_kepadatan',
+  'faktor_akses_jalan',
+];
+
+const OBJEK_VITAL_COLUMNS = [
+  'id_objek',
+  'kecamatan',
+  'kelurahan',
+  'nama_objek',
+  'kategori_objek',
+  'subkategori_osm',
+  'alamat',
+  'latitude',
+  'longitude',
+  {
+    column: 'geom',
+    params: (row) => [row.longitude, row.latitude],
+    expr: ([longitude, latitude]) => `ST_SetSRID(ST_MakePoint(${longitude}, ${latitude}), 4326)`,
+  },
+  'sumber_data',
+  'osm_id',
+];
+
+async function insertRows(client, table, columns, records) {
+  await runStatements(client, buildBatches(table, columns, records));
+}
+
+async function insertRisikoRecords(client, records) {
+  await insertRows(client, 'tb_risiko_kelurahan_rf', RISIKO_COLUMNS, records);
+}
+
+async function insertHotspotRecords(client, records) {
+  await insertRows(client, 'tb_hotspot_stdbscan', HOTSPOT_COLUMNS, records);
+}
+
+async function insertHidranRekapRecords(client, records) {
+  await insertRows(client, 'tb_rekap_hidran_2024', HIDRAN_REKAP_COLUMNS, records);
+}
+
+async function insertPosRecords(client, records) {
+  await insertRows(client, 'tb_pos_pemadam_aktif', POS_COLUMNS, records);
+}
+
+async function insertHidranRecords(client, records) {
+  await insertRows(client, 'tb_titik_hidran_presisi', HIDRAN_COLUMNS, records);
+}
+
+async function insertRekomendasiRecords(client, records) {
+  await insertRows(client, 'tb_rekomendasi_hidran_baru', REKOMENDASI_COLUMNS, records);
+}
+
+async function insertObjekVitalRecords(client, records) {
+  await insertRows(client, 'tb_objek_vital_jakbar', OBJEK_VITAL_COLUMNS, records);
+}
+
+async function upsertMetadata(client, metadata) {
+  for (const row of metadata) {
+    await client.query(
+      `INSERT INTO tb_kebakaran_metadata (kunci, nilai, sumber)
+       VALUES ($1, $2::jsonb, $3)
+       ON CONFLICT (kunci) DO UPDATE
+       SET nilai = EXCLUDED.nilai, sumber = EXCLUDED.sumber, updated_at = now()`,
+      [row.kunci, JSON.stringify(row.nilai), row.sumber],
+    );
+  }
+}
+
+async function updateHidranRoadAccess(client, records) {
+  let updated = 0;
+  for (const row of records) {
+    const result = await client.query(
+      `UPDATE tb_titik_hidran_presisi
+       SET jarak_ke_jalan_raya_m = $2,
+           jalan_raya_terdekat = $3,
+           akses_jalan_damkar = $4,
+           updated_at = now()
+       WHERE id_hidran = $1`,
+      [row.id_hidran, row.jarak_ke_jalan_raya_m, row.jalan_raya_terdekat, row.akses_jalan_damkar],
+    );
+    updated += result.rowCount;
+  }
+  return updated;
+}
+
+async function replaceModelDerivedTables(client, payload) {
+  await client.query('DELETE FROM tb_risiko_kelurahan_rf');
+  await insertRisikoRecords(client, payload.risikoRecords);
+  await client.query('DELETE FROM tb_hotspot_stdbscan');
+  await insertHotspotRecords(client, payload.hotspotRecords);
+  await client.query('DELETE FROM tb_rekomendasi_hidran_baru');
+  await insertRekomendasiRecords(client, payload.rekomendasiRecords);
+  await client.query('DELETE FROM tb_objek_vital_jakbar');
+  await insertObjekVitalRecords(client, payload.objekVitalRecords);
+}
+
+async function markKejadianDimodelkan(client, ids) {
+  if (!Array.isArray(ids) || ids.length === 0) {
+    return 0;
+  }
+  const { rowCount } = await client.query(
+    `UPDATE tb_kejadian_kebakaran_input
+     SET sudah_dimodelkan = TRUE,
+         dimodelkan_pada = now(),
+         updated_at = now()
+     WHERE id_kejadian = ANY($1::varchar[])
+       AND sudah_dimodelkan = FALSE`,
+    [ids],
+  );
+  return rowCount;
+}
+
+export async function refreshKebakaranModelOutputs({
+  dataDir = DATA_DIR,
+  modeledKejadianIds = [],
+} = {}) {
+  const payload = buildPayload(dataDir);
+  const client = await kebakaranPool.connect();
+  try {
+    await client.query('BEGIN');
+    await replaceModelDerivedTables(client, payload);
+    const hidranDiperbarui = await updateHidranRoadAccess(client, payload.hidranPresisiRecords);
+    await upsertMetadata(client, payload.metadata);
+    const kejadianDitandai = await markKejadianDimodelkan(client, modeledKejadianIds);
+    await client.query('COMMIT');
+    return {
+      ...payload.summary,
+      hidranDiperbarui,
+      kejadianDitandai,
+      metadataDiperbarui: payload.metadata.length,
+    };
+  } catch (error) {
+    await client.query('ROLLBACK');
+    throw error;
+  } finally {
+    client.release();
+  }
+}
+
+async function main() {
+  const payload = buildPayload();
+  const {
+    risikoRecords,
+    hotspotRecords,
+    hidranRecords,
+    hidranPresisiRecords,
+    rekomendasiRecords,
+    objekVitalRecords,
+    posRecords,
+    metadata,
+    summary,
+  } = payload;
+  const { clusterCount, noiseCount, totalHidran } = summary;
 
   const client = await kebakaranPool.connect();
   try {
@@ -353,224 +713,20 @@ async function main() {
     await client.query(
       `TRUNCATE tb_kebakaran_metadata, tb_risiko_kelurahan_rf, tb_hotspot_stdbscan,
          tb_rekap_hidran_2024, tb_pos_pemadam_aktif, tb_titik_hidran_presisi,
-         tb_rekomendasi_hidran_baru, tb_objek_vital_jakbar RESTART IDENTITY`,
+         tb_rekomendasi_hidran_baru, tb_objek_vital_jakbar,
+         tb_kejadian_kebakaran_input RESTART IDENTITY`,
     );
 
-    await runStatements(
-      client,
-      buildBatches(
-        'tb_risiko_kelurahan_rf',
-        [
-          'id_risiko',
-          'kota_kabupaten',
-          'kecamatan',
-          'kelurahan',
-          'latitude',
-          'longitude',
-          {
-            column: 'geom',
-            params: (row) => [row.longitude, row.latitude],
-            expr: ([longitude, latitude]) =>
-              `ST_SetSRID(ST_MakePoint(${longitude}, ${latitude}), 4326)`,
-          },
-          'periode_data',
-          'probabilitas_risiko_tinggi',
-          'skor_risiko_komposit',
-          'kategori_kerawanan',
-          'kelas_empiris_aktual',
-          'frekuensi_kebakaran_2025_2026',
-          'kasus_korsleting_listrik',
-          'jumlah_hidran_2024',
-          'jumlah_hidran_presisi_terpetakan',
-          'titik_api_di_luar_radius_200m',
-          'rata_jarak_hidran_m',
-          'usulan_hidran_baru',
-          {
-            column: 'rekomendasi_pencegahan',
-            params: (row) => [row.rekomendasi_pencegahan],
-            expr: ([value]) => `${value}::jsonb`,
-          },
-          'status_validasi',
-          'batasan_operasional',
-        ],
-        risikoRecords,
-      ),
-    );
+    await insertRisikoRecords(client, risikoRecords);
 
-    await runStatements(
-      client,
-      buildBatches(
-        'tb_hotspot_stdbscan',
-        [
-          'id_kejadian',
-          'periode_data',
-          'bulan',
-          'kecamatan',
-          'kelurahan',
-          'alamat',
-          'penyebab_bencana',
-          'cluster_id',
-          'status_klaster',
-          'jarak_hidran_terdekat_m',
-          'id_hidran_terdekat',
-          'status_jangkauan_hidran',
-          'latitude',
-          'longitude',
-          {
-            column: 'geom',
-            params: (row) => [row.longitude, row.latitude],
-            expr: ([longitude, latitude]) =>
-              `ST_SetSRID(ST_MakePoint(${longitude}, ${latitude}), 4326)`,
-          },
-        ],
-        hotspotRecords,
-      ),
-    );
+    await insertHotspotRecords(client, hotspotRecords);
+    await insertHidranRekapRecords(client, hidranRecords);
 
-    await runStatements(
-      client,
-      buildBatches(
-        'tb_rekap_hidran_2024',
-        ['periode_data', 'wilayah', 'kecamatan', 'kelurahan', 'jumlah_unit'],
-        hidranRecords,
-      ),
-    );
+    await insertPosRecords(client, posRecords);
 
-    await runStatements(
-      client,
-      buildBatches(
-        'tb_pos_pemadam_aktif',
-        [
-          'periode_data',
-          'kode_pos_damkar',
-          'wilayah',
-          'nama_sektor',
-          'kecamatan',
-          'kelurahan',
-          'nama_bangunan',
-          'peruntukan',
-          'status_jaga',
-          'alamat_lengkap',
-          {
-            column: 'latitude_perkiraan',
-            params: (row) => [row.latitude],
-            expr: ([latitude]) => latitude,
-          },
-          {
-            column: 'longitude_perkiraan',
-            params: (row) => [row.longitude],
-            expr: ([longitude]) => longitude,
-          },
-          {
-            column: 'geom',
-            params: (row) =>
-              row.latitude === null ? [null, null] : [row.longitude, row.latitude],
-            expr: ([longitude, latitude]) =>
-              longitude === null
-                ? 'NULL'
-                : `ST_SetSRID(ST_MakePoint(${longitude}, ${latitude}), 4326)`,
-          },
-          'koordinat_status',
-        ],
-        posRecords,
-      ),
-    );
-
-    await runStatements(
-      client,
-      buildBatches(
-        'tb_titik_hidran_presisi',
-        [
-          'id_hidran',
-          'kecamatan',
-          'kelurahan',
-          'nama_lokasi',
-          'alamat',
-          'tipe_hidran',
-          'kategori_akses',
-          'latitude',
-          'longitude',
-          {
-            column: 'geom',
-            params: (row) => [row.longitude, row.latitude],
-            expr: ([longitude, latitude]) =>
-              `ST_SetSRID(ST_MakePoint(${longitude}, ${latitude}), 4326)`,
-          },
-          'kondisi',
-          'sumber_data',
-          'tanggal_verifikasi',
-        ],
-        hidranPresisiRecords,
-      ),
-    );
-
-    await runStatements(
-      client,
-      buildBatches(
-        'tb_rekomendasi_hidran_baru',
-        [
-          'id_rekomendasi',
-          'peringkat_prioritas',
-          'kecamatan',
-          'kelurahan',
-          'alamat_referensi',
-          'latitude',
-          'longitude',
-          {
-            column: 'geom',
-            params: (row) => [row.longitude, row.latitude],
-            expr: ([longitude, latitude]) =>
-              `ST_SetSRID(ST_MakePoint(${longitude}, ${latitude}), 4326)`,
-          },
-          'titik_api_tercakup_200m',
-          'titik_api_tercakup_100m',
-          'jarak_hidran_eksisting_m',
-          'klaster_st_dbscan',
-          'kelas_risiko_kelurahan',
-          'jumlah_hidran_rekap_2024',
-          'skor_urgensi_mentah',
-          'skor_urgensi_100',
-          'alasan_rekomendasi',
-          'latitude_pusat_permukiman',
-          'longitude_pusat_permukiman',
-          'nama_jalan_utama',
-          'kelas_jalan_utama',
-          'jarak_permukiman_ke_jalan_m',
-          'objek_vital_terdekat',
-          'kategori_objek_vital_terdekat',
-          'jarak_objek_vital_m',
-          'jumlah_objek_vital_300m',
-        ],
-        rekomendasiRecords,
-      ),
-    );
-
-    await runStatements(
-      client,
-      buildBatches(
-        'tb_objek_vital_jakbar',
-        [
-          'id_objek',
-          'kecamatan',
-          'kelurahan',
-          'nama_objek',
-          'kategori_objek',
-          'subkategori_osm',
-          'alamat',
-          'latitude',
-          'longitude',
-          {
-            column: 'geom',
-            params: (row) => [row.longitude, row.latitude],
-            expr: ([longitude, latitude]) =>
-              `ST_SetSRID(ST_MakePoint(${longitude}, ${latitude}), 4326)`,
-          },
-          'sumber_data',
-          'osm_id',
-        ],
-        objekVitalRecords,
-      ),
-    );
+    await insertHidranRecords(client, hidranPresisiRecords);
+    await insertRekomendasiRecords(client, rekomendasiRecords);
+    await insertObjekVitalRecords(client, objekVitalRecords);
 
     await client.query(`
       SELECT setval(
@@ -584,22 +740,7 @@ async function main() {
       )
     `);
 
-    await runStatements(
-      client,
-      buildBatches(
-        'tb_kebakaran_metadata',
-        [
-          'kunci',
-          {
-            column: 'nilai',
-            params: (row) => [JSON.stringify(row.nilai)],
-            expr: ([value]) => `${value}::jsonb`,
-          },
-          'sumber',
-        ],
-        metadata,
-      ),
-    );
+    await upsertMetadata(client, metadata);
 
     await client.query('COMMIT');
 
@@ -608,6 +749,12 @@ async function main() {
     console.log(`- ${hotspotRecords.length} titik hotspot (${clusterCount} klaster, ${noiseCount} noise)`);
     console.log(`- ${hidranRecords.length} baris rekap hidran (${totalHidran} unit)`);
     console.log(`- ${hidranPresisiRecords.length} titik hidran presisi`);
+    console.log(
+      `- ${summary.hidranLayakDamkar} hidran layak damkar, ${summary.hidranPrivat} hidran Kompleks/Privat dikecualikan, ${summary.hidranPerluCek} perlu verifikasi`,
+    );
+    console.log(
+      `- akses jalan: ${summary.hidranTepiJalanRaya} tepi jalan raya, ${summary.hidranDalamGang} dalam gang/jalan lingkungan`,
+    );
     console.log(`- ${rekomendasiRecords.length} usulan hidran baru (road-snapped)`);
     console.log(`- ${objekVitalRecords.length} objek vital`);
     console.log(`- ${posRecords.length} pos pemadam aktif`);
@@ -622,7 +769,12 @@ async function main() {
   }
 }
 
-main().catch((error) => {
-  console.error(error.message);
-  process.exitCode = 1;
-});
+const isMainModule =
+  process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+
+if (isMainModule) {
+  main().catch((error) => {
+    console.error(error.message);
+    process.exitCode = 1;
+  });
+}

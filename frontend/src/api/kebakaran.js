@@ -9,6 +9,14 @@ export function getRingkasanKebakaran() {
   return fetchData('/kebakaran/ringkasan-eksekutif');
 }
 
+export function getAksesSaya() {
+  return fetchData('/kebakaran/akses-saya');
+}
+
+export function getBatasWilayah() {
+  return fetchData('/kebakaran/batas-wilayah');
+}
+
 export function getRisikoKelurahan(params) {
   return fetchData('/kebakaran/risiko-kelurahan', params);
 }
@@ -51,6 +59,20 @@ export async function updateHidranPresisi(idHidran, payload) {
     `/kebakaran/hidran-presisi/${encodeURIComponent(idHidran)}`,
     payload,
   );
+  return response.data;
+}
+
+export async function createKejadianKebakaran(payload) {
+  const response = await post('/kebakaran/kejadian-kebakaran', payload);
+  return response.data;
+}
+
+export function getStatusPemodelan() {
+  return fetchData('/kebakaran/admin/status-pemodelan');
+}
+
+export async function jalankanUlangPemodelan() {
+  const response = await post('/kebakaran/admin/jalankan-ulang-pemodelan');
   return response.data;
 }
 

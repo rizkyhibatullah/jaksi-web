@@ -52,6 +52,61 @@ export async function requireAuth(req, res, next) {
   }
 }
 
+export async function optionalAuth(req, res, next) {
+  const clearUser = () => {
+    req.user = null;
+    req.admin = null;
+    req.authSession = null;
+    req.adminSession = null;
+  };
+
+  try {
+    const token = req.cookies?.[env.authCookieName];
+    if (!token) {
+      clearUser();
+      return next();
+    }
+
+    const payload = verifyToken(token);
+    if (!payload) {
+      clearUser();
+      return next();
+    }
+
+    const session = await loadSession(payload.sessionId, env.sessionIdleMinutes);
+    if (!session || String(session.admin_user_id) !== String(payload.userId)) {
+      clearUser();
+      return next();
+    }
+
+    await touchSession(session.id);
+
+    const user = {
+      id: session.admin_user_id,
+      email: session.email,
+      phone: session.phone,
+      display_name: session.display_name,
+      role: session.role,
+      must_change_password: session.must_change_password,
+      email_notifications_enabled: session.email_notifications_enabled !== false,
+      unit_id: session.unit_id ?? null,
+      unit_name: session.unit_name ?? null,
+      nasabah_status: session.nasabah_status ?? null,
+    };
+
+    req.user = user;
+    req.admin = user;
+    req.authSession = {
+      id: session.id,
+      expires_at: session.expires_at,
+    };
+    req.adminSession = req.authSession;
+    return next();
+  } catch (error) {
+    return next(error);
+  }
+}
+
 export function requireRole(...roles) {
   return (req, res, next) => {
     if (!req.user) {

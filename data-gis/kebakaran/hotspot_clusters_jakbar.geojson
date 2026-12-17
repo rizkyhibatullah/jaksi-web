@@ -20,8 +20,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": 3,
         "status_klaster": "Klaster Hotspot 4",
-        "jarak_hidran_terdekat_m": 393.2,
-        "id_hidran_terdekat": "HDR-JB-090",
+        "jarak_hidran_terdekat_m": 2357.3,
+        "id_hidran_terdekat": "HDR-JB-113",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -212,8 +212,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 3352.0,
-        "id_hidran_terdekat": "HDR-JB-085",
+        "jarak_hidran_terdekat_m": 3991.9,
+        "id_hidran_terdekat": "HDR-JB-124",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -236,8 +236,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 744.4,
-        "id_hidran_terdekat": "HDR-JB-140",
+        "jarak_hidran_terdekat_m": 947.5,
+        "id_hidran_terdekat": "HDR-JB-094",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -332,9 +332,9 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 167.0,
-        "id_hidran_terdekat": "HDR-JB-084",
-        "status_jangkauan_hidran": "Batas Darurat (100-200m)"
+        "jarak_hidran_terdekat_m": 1712.2,
+        "id_hidran_terdekat": "HDR-JB-112",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
     {
@@ -380,8 +380,8 @@
         "penyebab_bencana": "GAS",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 2022.6,
-        "id_hidran_terdekat": "HDR-JB-089",
+        "jarak_hidran_terdekat_m": 2597.9,
+        "id_hidran_terdekat": "HDR-JB-072",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -476,8 +476,8 @@
         "penyebab_bencana": "DIDUGA ORANG DENGAN GANGGUAN JIWA YANG SEDANG MEMBAKAR PUING",
         "cluster_id": 3,
         "status_klaster": "Klaster Hotspot 4",
-        "jarak_hidran_terdekat_m": 2033.6,
-        "id_hidran_terdekat": "HDR-JB-085",
+        "jarak_hidran_terdekat_m": 2997.5,
+        "id_hidran_terdekat": "HDR-JB-124",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -716,8 +716,8 @@
         "penyebab_bencana": "GAS",
         "cluster_id": 3,
         "status_klaster": "Klaster Hotspot 4",
-        "jarak_hidran_terdekat_m": 1145.8,
-        "id_hidran_terdekat": "HDR-JB-080",
+        "jarak_hidran_terdekat_m": 3339.1,
+        "id_hidran_terdekat": "HDR-JB-124",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -1316,8 +1316,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 299.9,
-        "id_hidran_terdekat": "HDR-JB-141",
+        "jarak_hidran_terdekat_m": 817.2,
+        "id_hidran_terdekat": "HDR-JB-096",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -1532,8 +1532,8 @@
         "penyebab_bencana": "KEBOCORAN KOMPOR GAS",
         "cluster_id": 3,
         "status_klaster": "Klaster Hotspot 4",
-        "jarak_hidran_terdekat_m": 764.3,
-        "id_hidran_terdekat": "HDR-JB-084",
+        "jarak_hidran_terdekat_m": 1317.2,
+        "id_hidran_terdekat": "HDR-JB-112",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -2084,8 +2084,8 @@
         "penyebab_bencana": "PEMBAKARAN SAMPAH",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 604.7,
-        "id_hidran_terdekat": "HDR-JB-089",
+        "jarak_hidran_terdekat_m": 2437.2,
+        "id_hidran_terdekat": "HDR-JB-112",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -2156,8 +2156,8 @@
         "penyebab_bencana": "GAS",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 672.1,
-        "id_hidran_terdekat": "HDR-JB-141",
+        "jarak_hidran_terdekat_m": 756.7,
+        "id_hidran_terdekat": "HDR-JB-021",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -2300,8 +2300,8 @@
         "penyebab_bencana": "GAS",
         "cluster_id": 3,
         "status_klaster": "Klaster Hotspot 4",
-        "jarak_hidran_terdekat_m": 1761.1,
-        "id_hidran_terdekat": "HDR-JB-085",
+        "jarak_hidran_terdekat_m": 3208.4,
+        "id_hidran_terdekat": "HDR-JB-124",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -2348,8 +2348,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 1463.6,
-        "id_hidran_terdekat": "HDR-JB-089",
+        "jarak_hidran_terdekat_m": 2667.9,
+        "id_hidran_terdekat": "HDR-JB-072",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -2420,8 +2420,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": 3,
         "status_klaster": "Klaster Hotspot 4",
-        "jarak_hidran_terdekat_m": 1280.8,
-        "id_hidran_terdekat": "HDR-JB-090",
+        "jarak_hidran_terdekat_m": 1516.7,
+        "id_hidran_terdekat": "HDR-JB-113",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -2636,8 +2636,8 @@
         "penyebab_bencana": "GAS",
         "cluster_id": 3,
         "status_klaster": "Klaster Hotspot 4",
-        "jarak_hidran_terdekat_m": 1265.9,
-        "id_hidran_terdekat": "HDR-JB-090",
+        "jarak_hidran_terdekat_m": 2018.4,
+        "id_hidran_terdekat": "HDR-JB-124",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -2852,8 +2852,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": 3,
         "status_klaster": "Klaster Hotspot 4",
-        "jarak_hidran_terdekat_m": 660.9,
-        "id_hidran_terdekat": "HDR-JB-084",
+        "jarak_hidran_terdekat_m": 1420.2,
+        "id_hidran_terdekat": "HDR-JB-112",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -2876,8 +2876,8 @@
         "penyebab_bencana": "GAS",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 548.9,
-        "id_hidran_terdekat": "HDR-JB-080",
+        "jarak_hidran_terdekat_m": 3572.4,
+        "id_hidran_terdekat": "HDR-JB-113",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -3092,8 +3092,8 @@
         "penyebab_bencana": "KOMPOR GAS",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 639.4,
-        "id_hidran_terdekat": "HDR-JB-089",
+        "jarak_hidran_terdekat_m": 3660.1,
+        "id_hidran_terdekat": "HDR-JB-112",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -3356,8 +3356,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 584.1,
-        "id_hidran_terdekat": "HDR-JB-089",
+        "jarak_hidran_terdekat_m": 3589.1,
+        "id_hidran_terdekat": "HDR-JB-112",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -3476,8 +3476,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 730.1,
-        "id_hidran_terdekat": "HDR-JB-089",
+        "jarak_hidran_terdekat_m": 3604.1,
+        "id_hidran_terdekat": "HDR-JB-112",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -3500,8 +3500,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": 3,
         "status_klaster": "Klaster Hotspot 4",
-        "jarak_hidran_terdekat_m": 1559.0,
-        "id_hidran_terdekat": "HDR-JB-085",
+        "jarak_hidran_terdekat_m": 2015.2,
+        "id_hidran_terdekat": "HDR-JB-124",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -3548,8 +3548,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 2334.8,
-        "id_hidran_terdekat": "HDR-JB-080",
+        "jarak_hidran_terdekat_m": 3744.7,
+        "id_hidran_terdekat": "HDR-JB-124",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -3692,8 +3692,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 773.7,
-        "id_hidran_terdekat": "HDR-JB-140",
+        "jarak_hidran_terdekat_m": 1001.3,
+        "id_hidran_terdekat": "HDR-JB-139",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -3908,8 +3908,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": 3,
         "status_klaster": "Klaster Hotspot 4",
-        "jarak_hidran_terdekat_m": 904.9,
-        "id_hidran_terdekat": "HDR-JB-085",
+        "jarak_hidran_terdekat_m": 2303.7,
+        "id_hidran_terdekat": "HDR-JB-124",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -4028,8 +4028,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 300.3,
-        "id_hidran_terdekat": "HDR-JB-084",
+        "jarak_hidran_terdekat_m": 1772.1,
+        "id_hidran_terdekat": "HDR-JB-112",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -4076,8 +4076,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 988.6,
-        "id_hidran_terdekat": "HDR-JB-080",
+        "jarak_hidran_terdekat_m": 3792.8,
+        "id_hidran_terdekat": "HDR-JB-124",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -4364,8 +4364,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": 3,
         "status_klaster": "Klaster Hotspot 4",
-        "jarak_hidran_terdekat_m": 2641.0,
-        "id_hidran_terdekat": "HDR-JB-085",
+        "jarak_hidran_terdekat_m": 2742.7,
+        "id_hidran_terdekat": "HDR-JB-124",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -4388,8 +4388,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": 3,
         "status_klaster": "Klaster Hotspot 4",
-        "jarak_hidran_terdekat_m": 2539.9,
-        "id_hidran_terdekat": "HDR-JB-085",
+        "jarak_hidran_terdekat_m": 2893.6,
+        "id_hidran_terdekat": "HDR-JB-124",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -4556,8 +4556,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 387.8,
-        "id_hidran_terdekat": "HDR-JB-092",
+        "jarak_hidran_terdekat_m": 2025.6,
+        "id_hidran_terdekat": "HDR-JB-112",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -4580,8 +4580,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": 3,
         "status_klaster": "Klaster Hotspot 4",
-        "jarak_hidran_terdekat_m": 430.8,
-        "id_hidran_terdekat": "HDR-JB-090",
+        "jarak_hidran_terdekat_m": 2314.4,
+        "id_hidran_terdekat": "HDR-JB-113",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -4796,8 +4796,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 310.0,
-        "id_hidran_terdekat": "HDR-JB-141",
+        "jarak_hidran_terdekat_m": 856.5,
+        "id_hidran_terdekat": "HDR-JB-096",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -4892,8 +4892,8 @@
         "penyebab_bencana": "GAS",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 674.8,
-        "id_hidran_terdekat": "HDR-JB-141",
+        "jarak_hidran_terdekat_m": 1108.8,
+        "id_hidran_terdekat": "HDR-JB-096",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -4940,9 +4940,9 @@
         "penyebab_bencana": "GAS",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 34.5,
-        "id_hidran_terdekat": "HDR-JB-038",
-        "status_jangkauan_hidran": "Zona Aman (<=100m)"
+        "jarak_hidran_terdekat_m": 218.7,
+        "id_hidran_terdekat": "HDR-JB-049",
+        "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
     {
@@ -5156,8 +5156,8 @@
         "penyebab_bencana": "GAS",
         "cluster_id": 3,
         "status_klaster": "Klaster Hotspot 4",
-        "jarak_hidran_terdekat_m": 319.0,
-        "id_hidran_terdekat": "HDR-JB-090",
+        "jarak_hidran_terdekat_m": 2386.8,
+        "id_hidran_terdekat": "HDR-JB-113",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -5372,8 +5372,8 @@
         "penyebab_bencana": "PEMBAKARAN SAMPAH",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 2975.3,
-        "id_hidran_terdekat": "HDR-JB-085",
+        "jarak_hidran_terdekat_m": 3425.7,
+        "id_hidran_terdekat": "HDR-JB-124",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     },
@@ -5396,8 +5396,8 @@
         "penyebab_bencana": "KORSLETING LISTRIK",
         "cluster_id": -1,
         "status_klaster": "Noise",
-        "jarak_hidran_terdekat_m": 3510.8,
-        "id_hidran_terdekat": "HDR-JB-080",
+        "jarak_hidran_terdekat_m": 4407.3,
+        "id_hidran_terdekat": "HDR-JB-124",
         "status_jangkauan_hidran": "Di Luar Jangkauan (>200m)"
       }
     }

@@ -1,4 +1,4 @@
-<script setup>
+﻿<script setup>
 import { computed, onMounted } from 'vue';
 import { useRouter } from 'vue-router';
 import PageHeader from '../components/ui/PageHeader.vue';
@@ -80,8 +80,8 @@ const shortcuts = [
   },
   {
     name: 'adminKebakaran',
-    label: 'Hidran kebakaran',
-    description: 'Verifikasi dan perbarui titik hidran presisi.',
+    label: 'Kebakaran',
+    description: 'Input kejadian, verifikasi hidran, dan jalankan pemodelan ulang.',
     icon: 'flame',
   },
 ];

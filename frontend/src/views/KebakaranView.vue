@@ -273,7 +273,7 @@ onMounted(load);
       subtitle="Peta risiko kebakaran kelurahan, klaster hotspot ST-DBSCAN, pos pemadam, hidran presisi, objek vital, dan usulan hidran baru Jakarta Barat."
     >
       <template #actions>
-        <StatusPill tone="muted">Data precomputed</StatusPill>
+        <StatusPill tone="muted">Pemodelan dinamis v3.3</StatusPill>
       </template>
     </PageHeader>
 
@@ -314,18 +314,18 @@ onMounted(load);
             tone="info"
           />
           <StatCard
-            label="Hidran 2024"
-            :value="formatNumber(stats.total_hidran_unit)"
-            hint="Unit tercatat"
+            label="Hidran layak damkar"
+            :value="formatNumber(stats.total_hidran_layak_damkar)"
+            :hint="`${formatNumber(stats.total_hidran_privat_dikecualikan)} privat dikecualikan`"
             icon="droplet"
             tone="eco"
           />
           <StatCard
-            label="Hidran presisi"
-            :value="formatNumber(stats.total_hidran_presisi)"
-            :hint="`${stats.hidran_presisi_aktif} aktif, ${stats.hidran_presisi_rusak} rusak`"
-            icon="pin"
-            tone="eco"
+            label="Akses jalan damkar"
+            :value="formatNumber(stats.hidran_tepi_jalan_raya)"
+            :hint="`${formatNumber(stats.hidran_dalam_gang_jalan_lingkungan)} dalam gang / lingkungan`"
+            icon="route"
+            tone="info"
           />
           <StatCard
             label="Blind spot"
@@ -340,6 +340,13 @@ onMounted(load);
             :hint="`Proyeksi cakupan ${stats.proyeksi_persen_tercakup_setelah_usulan}%`"
             icon="layers"
             tone="navy"
+          />
+          <StatCard
+            label="Objek vital"
+            :value="formatNumber(stats.total_objek_vital)"
+            :hint="`${formatNumber(stats.total_objek_vital_pemerintahan)} pemerintahan, ${formatNumber(stats.total_objek_vital_cagar_budaya)} cagar budaya`"
+            icon="building"
+            tone="warn"
           />
         </div>
 
@@ -531,11 +538,13 @@ onMounted(load);
         <div class="flex items-start gap-2 rounded-xl border border-line bg-paper p-4 text-[11.5px] leading-relaxed text-soft">
           <AppIcon name="info" :size="15" class="mt-0.5 shrink-0 text-brand-500" />
           <p>
-            Data risiko berasal dari pemodelan Random Forest bebas target leakage dan klaster hotspot ST-DBSCAN yang sudah dihitung sebelumnya.
-            141 hidran presisi berasal dari OSM dan verifikasi Street View; 53 titik masih perlu verifikasi lapangan dan 1 titik rusak.
-            Jarak pada modul ini bukan jarak tempuh; posisi pos merupakan perkiraan dari centroid kelurahan.
-            Radius 100 m/200 m juga dihitung sebagai jarak garis lurus. Usulan hidran baru v3.1 berasal dari Greedy MCLP radius 200 m
-            yang di-snap ke jalan utama dan diberi bobot kedekatan objek vital (497 objek OSM).
+            Data risiko berasal dari pemodelan Random Forest bebas target leakage dan klaster hotspot ST-DBSCAN yang dapat
+            diperbarui Admin/Petugas melalui pemodelan ulang. 141 hidran presisi berasal dari OSM dan verifikasi Street View;
+            53 titik masih perlu verifikasi lapangan dan 1 titik rusak. Sebanyak 103 hidran dihitung sebagai sumber air layak
+            damkar, sedangkan 37 hidran Kompleks/Privat dikecualikan. Jarak pada modul ini bukan jarak tempuh; posisi pos
+            merupakan perkiraan dari centroid kelurahan. Radius 100 m/200 m juga dihitung sebagai jarak garis lurus. Usulan
+            hidran baru v3.3 berasal dari Greedy MCLP radius 200 m yang di-snap ke jalan utama, diberi bobot 166 objek vital,
+            dan mempertimbangkan kepadatan penduduk serta akses jalan damkar.
           </p>
         </div>
       </div>

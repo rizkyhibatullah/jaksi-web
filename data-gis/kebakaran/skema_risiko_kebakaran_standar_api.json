@@ -29,7 +29,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -62,7 +62,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -88,14 +88,14 @@
       "jumlah_hidran_presisi_terpetakan": 6,
       "titik_api_di_luar_radius_200m": 8,
       "rata_jarak_hidran_m": 703.5,
-      "usulan_hidran_baru": 2
+      "usulan_hidran_baru": 1
     },
     "rekomendasi_pencegahan": [
-      "Prioritas Pemasangan 2 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -127,7 +127,7 @@
       "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -153,14 +153,14 @@
       "jumlah_hidran_presisi_terpetakan": 1,
       "titik_api_di_luar_radius_200m": 14,
       "rata_jarak_hidran_m": 980.0,
-      "usulan_hidran_baru": 2
+      "usulan_hidran_baru": 1
     },
     "rekomendasi_pencegahan": [
-      "Prioritas Pemasangan 2 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -193,7 +193,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -224,7 +224,7 @@
     "rekomendasi_pencegahan": [
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -256,7 +256,7 @@
       "Prioritas Penambahan & Pemeriksaan Hidran",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -287,7 +287,7 @@
     "rekomendasi_pencegahan": [
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -319,7 +319,7 @@
       "Prioritas Penambahan & Pemeriksaan Hidran",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -350,7 +350,7 @@
     "rekomendasi_pencegahan": [
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -382,7 +382,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -415,7 +415,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -448,7 +448,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -481,7 +481,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -513,7 +513,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -539,14 +539,14 @@
       "jumlah_hidran_presisi_terpetakan": 0,
       "titik_api_di_luar_radius_200m": 5,
       "rata_jarak_hidran_m": 559.6,
-      "usulan_hidran_baru": 1
+      "usulan_hidran_baru": 0
     },
     "rekomendasi_pencegahan": [
-      "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Penambahan & Pemeriksaan Hidran",
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -578,7 +578,7 @@
       "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -611,7 +611,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -643,7 +643,7 @@
       "Prioritas Penambahan & Pemeriksaan Hidran",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -676,7 +676,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -709,7 +709,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -742,7 +742,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -774,7 +774,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -800,14 +800,14 @@
       "jumlah_hidran_presisi_terpetakan": 0,
       "titik_api_di_luar_radius_200m": 3,
       "rata_jarak_hidran_m": 545.5,
-      "usulan_hidran_baru": 0
+      "usulan_hidran_baru": 1
     },
     "rekomendasi_pencegahan": [
-      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -840,7 +840,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -866,14 +866,14 @@
       "jumlah_hidran_presisi_terpetakan": 3,
       "titik_api_di_luar_radius_200m": 3,
       "rata_jarak_hidran_m": 163.5,
-      "usulan_hidran_baru": 0
+      "usulan_hidran_baru": 3
     },
     "rekomendasi_pencegahan": [
-      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Pemasangan 3 Titik Hidran Baru (Coverage Gap >200m)",
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -906,7 +906,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -932,14 +932,14 @@
       "jumlah_hidran_presisi_terpetakan": 2,
       "titik_api_di_luar_radius_200m": 2,
       "rata_jarak_hidran_m": 676.7,
-      "usulan_hidran_baru": 0
+      "usulan_hidran_baru": 1
     },
     "rekomendasi_pencegahan": [
-      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -972,7 +972,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1004,7 +1004,7 @@
       "Prioritas Penambahan & Pemeriksaan Hidran",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1037,7 +1037,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1062,7 +1062,7 @@
       "jumlah_hidran_2024": 6,
       "jumlah_hidran_presisi_terpetakan": 3,
       "titik_api_di_luar_radius_200m": 6,
-      "rata_jarak_hidran_m": 613.5,
+      "rata_jarak_hidran_m": 720.0,
       "usulan_hidran_baru": 0
     },
     "rekomendasi_pencegahan": [
@@ -1071,7 +1071,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1104,7 +1104,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1136,7 +1136,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1168,7 +1168,7 @@
       "Prioritas Penambahan & Pemeriksaan Hidran",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1193,7 +1193,7 @@
       "jumlah_hidran_2024": 2,
       "jumlah_hidran_presisi_terpetakan": 1,
       "titik_api_di_luar_radius_200m": 5,
-      "rata_jarak_hidran_m": 580.3,
+      "rata_jarak_hidran_m": 776.4,
       "usulan_hidran_baru": 0
     },
     "rekomendasi_pencegahan": [
@@ -1201,7 +1201,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1234,7 +1234,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1259,7 +1259,7 @@
       "jumlah_hidran_2024": 0,
       "jumlah_hidran_presisi_terpetakan": 1,
       "titik_api_di_luar_radius_200m": 4,
-      "rata_jarak_hidran_m": 1042.8,
+      "rata_jarak_hidran_m": 1093.5,
       "usulan_hidran_baru": 0
     },
     "rekomendasi_pencegahan": [
@@ -1267,7 +1267,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1292,7 +1292,7 @@
       "jumlah_hidran_2024": 2,
       "jumlah_hidran_presisi_terpetakan": 0,
       "titik_api_di_luar_radius_200m": 4,
-      "rata_jarak_hidran_m": 1151.0,
+      "rata_jarak_hidran_m": 2723.9,
       "usulan_hidran_baru": 0
     },
     "rekomendasi_pencegahan": [
@@ -1300,7 +1300,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1333,7 +1333,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1358,15 +1358,15 @@
       "jumlah_hidran_2024": 0,
       "jumlah_hidran_presisi_terpetakan": 0,
       "titik_api_di_luar_radius_200m": 11,
-      "rata_jarak_hidran_m": 1951.0,
-      "usulan_hidran_baru": 2
+      "rata_jarak_hidran_m": 2223.4,
+      "usulan_hidran_baru": 1
     },
     "rekomendasi_pencegahan": [
-      "Prioritas Pemasangan 2 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1391,7 +1391,7 @@
       "jumlah_hidran_2024": 0,
       "jumlah_hidran_presisi_terpetakan": 0,
       "titik_api_di_luar_radius_200m": 5,
-      "rata_jarak_hidran_m": 2598.5,
+      "rata_jarak_hidran_m": 3670.0,
       "usulan_hidran_baru": 0
     },
     "rekomendasi_pencegahan": [
@@ -1399,7 +1399,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1423,8 +1423,8 @@
       "kasus_korsleting_listrik": 7,
       "jumlah_hidran_2024": 0,
       "jumlah_hidran_presisi_terpetakan": 13,
-      "titik_api_di_luar_radius_200m": 13,
-      "rata_jarak_hidran_m": 629.5,
+      "titik_api_di_luar_radius_200m": 14,
+      "rata_jarak_hidran_m": 2549.2,
       "usulan_hidran_baru": 3
     },
     "rekomendasi_pencegahan": [
@@ -1432,7 +1432,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1458,14 +1458,14 @@
       "jumlah_hidran_presisi_terpetakan": 2,
       "titik_api_di_luar_radius_200m": 2,
       "rata_jarak_hidran_m": 897.8,
-      "usulan_hidran_baru": 0
+      "usulan_hidran_baru": 1
     },
     "rekomendasi_pencegahan": [
-      "Prioritas Penambahan & Pemeriksaan Hidran",
+      "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1496,7 +1496,7 @@
     "rekomendasi_pencegahan": [
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1529,7 +1529,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1561,7 +1561,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1586,7 +1586,7 @@
       "jumlah_hidran_2024": 3,
       "jumlah_hidran_presisi_terpetakan": 2,
       "titik_api_di_luar_radius_200m": 4,
-      "rata_jarak_hidran_m": 348.9,
+      "rata_jarak_hidran_m": 365.8,
       "usulan_hidran_baru": 0
     },
     "rekomendasi_pencegahan": [
@@ -1594,7 +1594,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1618,15 +1618,15 @@
       "kasus_korsleting_listrik": 1,
       "jumlah_hidran_2024": 3,
       "jumlah_hidran_presisi_terpetakan": 1,
-      "titik_api_di_luar_radius_200m": 1,
-      "rata_jarak_hidran_m": 277.2,
+      "titik_api_di_luar_radius_200m": 2,
+      "rata_jarak_hidran_m": 369.2,
       "usulan_hidran_baru": 0
     },
     "rekomendasi_pencegahan": [
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Rutin (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1659,7 +1659,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1692,7 +1692,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1718,14 +1718,14 @@
       "jumlah_hidran_presisi_terpetakan": 0,
       "titik_api_di_luar_radius_200m": 8,
       "rata_jarak_hidran_m": 2393.4,
-      "usulan_hidran_baru": 1
+      "usulan_hidran_baru": 0
     },
     "rekomendasi_pencegahan": [
-      "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Penambahan & Pemeriksaan Hidran",
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1758,7 +1758,7 @@
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1790,7 +1790,7 @@
       "Prioritas Penambahan & Pemeriksaan Hidran",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   },
   {
@@ -1816,14 +1816,14 @@
       "jumlah_hidran_presisi_terpetakan": 3,
       "titik_api_di_luar_radius_200m": 3,
       "rata_jarak_hidran_m": 813.4,
-      "usulan_hidran_baru": 2
+      "usulan_hidran_baru": 1
     },
     "rekomendasi_pencegahan": [
-      "Prioritas Pemasangan 2 Titik Hidran Baru (Coverage Gap >200m)",
+      "Prioritas Pemasangan 1 Titik Hidran Baru (Coverage Gap >200m)",
       "Prioritas Inspeksi Instalasi Listrik Rumah Warga",
       "Penjadwalan Sosialisasi & Edukasi Pencegahan Prioritas (RT/RW, Redkar, PPSU)"
     ],
-    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.1.0)",
+    "status_validasi": "Tervalidasi (5-Fold Stratified CV Pipeline Bebas Target Leakage - v3.2.0)",
     "batasan": "Sistem analisis spasial penentuan titik hidran dan pencegahan pra-kejadian bagi petugas dan perangkat kelurahan."
   }
 ]

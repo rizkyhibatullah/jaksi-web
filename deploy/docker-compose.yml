@@ -31,6 +31,9 @@ services:
       KEBAKARAN_DB_PORT: '5432'
       AI_SERVICE_URL: http://ai:8000
       DATA_GIS_DIR: /app/data-gis
+      KEBAKARAN_MODEL_DIR: /app/kebakaran-model
+      KEBAKARAN_PYTHON: /opt/kebakaran-venv/bin/python
+      KEBAKARAN_MODEL_TIMEOUT_SECONDS: '900'
       DETECTION_STORAGE_DIR: storage/detections
       WITHDRAWAL_STORAGE_DIR: storage/withdrawals
     volumes:

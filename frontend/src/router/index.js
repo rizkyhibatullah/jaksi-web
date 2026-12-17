@@ -268,7 +268,29 @@ const routes = [
       title: 'Hidran Kebakaran',
       requiresAuth: true,
       roles: ['super_admin', 'module_admin'],
-      breadcrumb: ['Beranda', 'Administrator', 'Hidran Kebakaran'],
+      breadcrumb: ['Beranda', 'Administrator', 'Kebakaran', 'Hidran'],
+    },
+  },
+  {
+    path: '/admin/kebakaran/kejadian',
+    name: 'adminKebakaranKejadian',
+    component: () => import('../views/AdminKejadianKebakaranView.vue'),
+    meta: {
+      title: 'Input Kejadian Kebakaran',
+      requiresAuth: true,
+      roles: ['super_admin', 'module_admin'],
+      breadcrumb: ['Beranda', 'Administrator', 'Kebakaran', 'Input Kejadian'],
+    },
+  },
+  {
+    path: '/admin/kebakaran/pemodelan',
+    name: 'adminKebakaranPemodelan',
+    component: () => import('../views/AdminPemodelanKebakaranView.vue'),
+    meta: {
+      title: 'Pemodelan Kebakaran',
+      requiresAuth: true,
+      roles: ['super_admin', 'module_admin'],
+      breadcrumb: ['Beranda', 'Administrator', 'Kebakaran', 'Pemodelan'],
     },
   },
   {

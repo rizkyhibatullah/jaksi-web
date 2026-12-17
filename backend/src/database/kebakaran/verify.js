@@ -8,20 +8,26 @@ const EXPECTED = {
   risikoRendah: 24,
   hotspot: 225,
   noise: 95,
-  blindSpot: 200,
-  aman: 12,
-  darurat: 13,
+  blindSpot: 202,
+  aman: 11,
+  darurat: 12,
   hidran: 34,
   hidranUnit: 91,
   hidranPresisi: 141,
   hidranPresisiAktif: 87,
   hidranPresisiPerluVerifikasi: 53,
   hidranPresisiRusak: 1,
+  hidranLayakDamkar: 103,
+  hidranPrivat: 37,
+  hidranPerluCek: 53,
+  hidranTepiJalanRaya: 56,
+  hidranDalamGang: 85,
   rekomendasi: 20,
   pos: 21,
-  objekVital: 497,
-  objekVitalPemerintahan: 477,
+  objekVital: 166,
+  objekVitalPemerintahan: 146,
   objekVitalCagarBudaya: 20,
+  metadataKeys: 9,
 };
 
 async function count(query, params = []) {
@@ -108,6 +114,55 @@ async function main() {
     EXPECTED.hidranPresisiRusak,
   ]);
   checks.push([
+    'Hidran layak damkar',
+    await count(
+      `SELECT count(*) FROM tb_titik_hidran_presisi
+       WHERE LOWER(COALESCE(kondisi, '')) NOT LIKE '%rusak%'
+         AND LOWER(COALESCE(kategori_akses, '')) NOT LIKE '%privat%'
+         AND LOWER(COALESCE(kategori_akses, '')) NOT LIKE '%kompleks%'`,
+    ),
+    EXPECTED.hidranLayakDamkar,
+  ]);
+  checks.push([
+    'Hidran privat/kompleks dikecualikan',
+    await count(
+      `SELECT count(*) FROM tb_titik_hidran_presisi
+       WHERE LOWER(COALESCE(kategori_akses, '')) LIKE '%privat%'
+          OR LOWER(COALESCE(kategori_akses, '')) LIKE '%kompleks%'`,
+    ),
+    EXPECTED.hidranPrivat,
+  ]);
+  checks.push([
+    'Hidran presisi perlu cek akses',
+    await count("SELECT count(*) FROM tb_titik_hidran_presisi WHERE kategori_akses = 'Perlu Cek'"),
+    EXPECTED.hidranPerluCek,
+  ]);
+  checks.push([
+    'Hidran tepi jalan raya',
+    await count(
+      "SELECT count(*) FROM tb_titik_hidran_presisi WHERE akses_jalan_damkar = 'Tepi Jalan Raya'",
+    ),
+    EXPECTED.hidranTepiJalanRaya,
+  ]);
+  checks.push([
+    'Hidran dalam gang/jalan lingkungan',
+    await count(
+      `SELECT count(*) FROM tb_titik_hidran_presisi
+       WHERE akses_jalan_damkar = 'Dalam Gang / Jalan Lingkungan'`,
+    ),
+    EXPECTED.hidranDalamGang,
+  ]);
+  checks.push([
+    'Hidran tanpa atribut akses jalan',
+    await count(
+      `SELECT count(*) FROM tb_titik_hidran_presisi
+       WHERE jarak_ke_jalan_raya_m IS NULL
+          OR jalan_raya_terdekat IS NULL
+          OR akses_jalan_damkar IS NULL`,
+    ),
+    0,
+  ]);
+  checks.push([
     'Rekomendasi hidran baru',
     await count('SELECT count(*) FROM tb_rekomendasi_hidran_baru'),
     EXPECTED.rekomendasi,
@@ -127,6 +182,28 @@ async function main() {
           OR jumlah_objek_vital_300m IS NULL`,
     ),
     0,
+  ]);
+  checks.push([
+    'Rekomendasi tanpa atribut kepadatan/akses',
+    await count(
+      `SELECT count(*) FROM tb_rekomendasi_hidran_baru
+       WHERE kepadatan_penduduk_jiwa_km2 IS NULL
+          OR kategori_kepadatan IS NULL
+          OR faktor_akses_jalan IS NULL`,
+    ),
+    0,
+  ]);
+  checks.push([
+    'Metadata kebakaran',
+    await count("SELECT count(*) FROM tb_kebakaran_metadata WHERE kunci <> 'pemodelan_terakhir'"),
+    EXPECTED.metadataKeys,
+  ]);
+  checks.push([
+    'Metadata bobot kepadatan penduduk',
+    await count(
+      "SELECT count(*) FROM tb_kebakaran_metadata WHERE kunci = 'bobot_kepadatan_penduduk'",
+    ),
+    1,
   ]);
   checks.push([
     'Objek vital',
@@ -167,6 +244,16 @@ async function main() {
     'Baris view cakupan hidran',
     await count('SELECT count(*) FROM vw_cakupan_hidran_kejadian_jakbar'),
     EXPECTED.hotspot,
+  ]);
+  checks.push([
+    'View cakupan hanya hidran layak damkar',
+    await count(
+      `SELECT count(*) FROM vw_cakupan_hidran_kejadian_jakbar
+       WHERE LOWER(COALESCE(hidran_kondisi, '')) LIKE '%rusak%'
+          OR LOWER(COALESCE(kategori_akses, '')) LIKE '%privat%'
+          OR LOWER(COALESCE(kategori_akses, '')) LIKE '%kompleks%'`,
+    ),
+    0,
   ]);
   checks.push([
     'ID wilayah duplikat',

@@ -69,6 +69,10 @@ tmp/
 temp/
 *.tmp
 
+# Generated fire modeling artifacts
+kebakaran-model/modul_kebakaran_clean/04_models_and_reports/*
+!kebakaran-model/modul_kebakaran_clean/04_models_and_reports/.gitkeep
+
 # Internal documents (not part of the application)
 /docs/
 /PRD-PILAH SAMPAH.md

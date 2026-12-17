@@ -66,6 +66,11 @@ function mapsUrl(row) {
           <p class="text-[10.5px] font-semibold uppercase tracking-wide text-muted">Verifikasi</p>
           <p class="mt-2 text-[13px] font-semibold text-navy-700">{{ hidran.tanggal_verifikasi ?? '-' }}</p>
         </div>
+        <div class="rounded-xl bg-canvas p-3.5">
+          <p class="text-[10.5px] font-semibold uppercase tracking-wide text-muted">Akses mobil damkar</p>
+          <p class="mt-2 text-[13px] font-semibold text-navy-700">{{ hidran.akses_jalan_damkar ?? 'Belum dihitung' }}</p>
+          <p class="mt-1 text-[11px] text-soft">{{ formatDistance(hidran.jarak_ke_jalan_raya_m) }} ke jalan raya</p>
+        </div>
       </div>
       <div class="rounded-xl border border-line p-4">
         <p class="text-[12px] font-semibold text-navy-700">Alamat</p>
@@ -135,6 +140,16 @@ function mapsUrl(row) {
           <p class="text-[10.5px] font-semibold uppercase tracking-wide text-muted">Objek vital <=300 m</p>
           <p class="mt-1 text-[20px] font-semibold leading-none text-navy-700">{{ formatNumber(rekomendasi.jumlah_objek_vital_300m) }}</p>
           <p class="mt-1 text-[11px] text-soft">Dalam radius 300 m</p>
+        </div>
+        <div class="rounded-xl bg-canvas p-3.5">
+          <p class="text-[10.5px] font-semibold uppercase tracking-wide text-muted">Kepadatan penduduk</p>
+          <p class="mt-1 text-[13px] font-semibold text-navy-700">{{ rekomendasi.kategori_kepadatan ?? '-' }}</p>
+          <p class="mt-1 text-[11px] text-soft">{{ formatNumber(rekomendasi.kepadatan_penduduk_jiwa_km2) }} jiwa/km&sup2;</p>
+        </div>
+        <div class="rounded-xl bg-canvas p-3.5">
+          <p class="text-[10.5px] font-semibold uppercase tracking-wide text-muted">Faktor akses jalan</p>
+          <p class="mt-1 text-[13px] font-semibold text-navy-700">{{ rekomendasi.faktor_akses_jalan ?? '-' }}</p>
+          <p class="mt-1 text-[11px] text-soft">Pengali skor urgensi</p>
         </div>
       </div>
       <div class="rounded-xl border border-line p-4">

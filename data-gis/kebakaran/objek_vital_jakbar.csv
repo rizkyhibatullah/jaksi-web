@@ -58,441 +58,110 @@ OV-JB-056,KEBON JERUK,KELAPA DUA,Komisi Pemilihan Umum Jakarta Barat,Gedung Peme
 OV-JB-057,KALIDERES,TEGAL ALUR,Balai Latihan Kerja Daerah Jakarta,Gedung Pemerintahan,office:government,DKI Jakarta,-6.118148,106.720254,OpenStreetMap (Overpass API),way/508955416
 OV-JB-058,TAMAN SARI,KEAGUNGAN,"Kantor Imigrasi kelas 1, Wilayah 1",Gedung Pemerintahan,office:government,"Jalan Gajah Mada, 174",-6.149208,106.815214,OpenStreetMap (Overpass API),node/6183569886
 OV-JB-059,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,Kantor Lurah Tanjung Duren Selatan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.181218,106.787754,OpenStreetMap (Overpass API),way/514712503
-OV-JB-060,KEMBANGAN,KEMBANGAN UTARA,Balai RW Siaga 01 Kembangan Utara,Gedung Pemerintahan,office:government,DKI Jakarta,-6.1752,106.733149,OpenStreetMap (Overpass API),way/493711372
-OV-JB-061,GROGOL PETAMBURAN,JELAMBAR BARU,Dinas Sosial Sasana Tresna Werdha,Gedung Pemerintahan,office:government,,-6.15223,106.790293,OpenStreetMap (Overpass API),node/6284617985
-OV-JB-062,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,KPP Pratama Jakarta Kebon Jeruk I,Gedung Pemerintahan,office:government,DKI Jakarta,-6.186093,106.782375,OpenStreetMap (Overpass API),way/484439756
-OV-JB-063,KEMBANGAN,JOGLO,Sekretariat RW 02 Kelurahan Joglo,Gedung Pemerintahan,office:government,DKI Jakarta,-6.221201,106.727108,OpenStreetMap (Overpass API),way/499781140
-OV-JB-064,KEMBANGAN,JOGLO,Sekretariat RW 04 Kelurahan Joglo,Gedung Pemerintahan,office:government,DKI Jakarta,-6.223124,106.735857,OpenStreetMap (Overpass API),way/499614060
-OV-JB-065,GROGOL PETAMBURAN,TANJUNG DUREN UTARA,Kantor Lurah Tanjung Duren Utara,Gedung Pemerintahan,office:government,DKI Jakarta,-6.173352,106.788962,OpenStreetMap (Overpass API),way/156922054
-OV-JB-066,GROGOL PETAMBURAN,TOMANG,Kantor Wilayah DJP Jakarta Barat,Gedung Pemerintahan,office:government,,-6.178304,106.798797,OpenStreetMap (Overpass API),node/6210540791
-OV-JB-067,PALMERAH,KOTA BAMBU UTARA,Pemerintah Provinsi Riau Jakarta,Gedung Pemerintahan,office:government,"Jalan Brigjen Katamso, 35A",-6.188962,106.799817,OpenStreetMap (Overpass API),node/6260013694
-OV-JB-068,CENGKARENG,DURI KOSAMBI,Dinas Perhubungan Jakarta Barat,Gedung Pemerintahan,office:government,DKI Jakarta,-6.160637,106.72514,OpenStreetMap (Overpass API),way/515552345
-OV-JB-069,GROGOL PETAMBURAN,JELAMBAR,KUA Kecamatan Grogol Petamburan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.157423,106.782202,OpenStreetMap (Overpass API),way/517171091
-OV-JB-070,PALMERAH,KOTA BAMBU SELATAN,Kantor Lurah Kota Bambu Selatan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.185089,106.801932,OpenStreetMap (Overpass API),way/495395307
-OV-JB-071,GROGOL PETAMBURAN,TOMANG,Mabes AD Direktorat Perhubungan,Gedung Pemerintahan,office:government,,-6.177929,106.795794,OpenStreetMap (Overpass API),node/6210540389
-OV-JB-072,PALMERAH,KOTA BAMBU UTARA,Pengadilan Negeri Jakarta Barat,Gedung Pemerintahan,amenity:courthouse,Letjend. Siswondo Parman,-6.193204,106.79788,OpenStreetMap (Overpass API),way/156928896
-OV-JB-073,CENGKARENG,CENGKARENG BARAT,KPP Pratama Jakarta Cengkareng,Gedung Pemerintahan,office:government,DKI Jakarta,-6.142542,106.730219,OpenStreetMap (Overpass API),way/335519371
-OV-JB-074,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,Kantor Camat Grogol Petamburan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.177986,106.783293,OpenStreetMap (Overpass API),way/156922053
-OV-JB-075,CENGKARENG,KEDAUNG KALI ANGKE,Kantor Lurah Kedaung Kaliangke,Gedung Pemerintahan,office:government,DKI Jakarta,-6.153578,106.762145,OpenStreetMap (Overpass API),way/519953308
-OV-JB-076,KEMBANGAN,KEMBANGAN SELATAN,Kantor Lurah Kembangan Selatan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.183283,106.751811,OpenStreetMap (Overpass API),way/156917360
-OV-JB-077,KEMBANGAN,KEMBANGAN SELATAN,Pengadilan Agama Jakarta Barat,Gedung Pemerintahan,office:government,DKI Jakarta,-6.185012,106.755232,OpenStreetMap (Overpass API),way/494155129
-OV-JB-078,KALIDERES,KALIDERES,Rumah Detensi Imigrasi Jakarta,Gedung Pemerintahan,office:government,DKI Jakarta,-6.149199,106.70325,OpenStreetMap (Overpass API),way/500913130
-OV-JB-079,GROGOL PETAMBURAN,TOMANG,KPP Pratama Grogol Petamburan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.178288,106.796151,OpenStreetMap (Overpass API),way/518301830
-OV-JB-080,KEBON JERUK,KEBON JERUK,KPP Pratama Jakarta Kembangan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.187691,106.774886,OpenStreetMap (Overpass API),way/511179579
-OV-JB-081,CENGKARENG,CENGKARENG BARAT,Kantor Lurah Cengkareng Timur,Gedung Pemerintahan,office:government,"Jalan Fajar Baru Utara, DKI Jakarta",-6.145147,106.733239,OpenStreetMap (Overpass API),way/518166929
-OV-JB-082,PALMERAH,KOTA BAMBU SELATAN,Kantor Lurah Kota Bambu Utara,Gedung Pemerintahan,office:government,DKI Jakarta,-6.185506,106.807439,OpenStreetMap (Overpass API),way/156919207
-OV-JB-083,KEBON JERUK,SUKABUMI SELATAN,Kantor Lurah Sukabumi Selatan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.217811,106.769938,OpenStreetMap (Overpass API),way/499839530
-OV-JB-084,KEMBANGAN,MERUYA UTARA,Kantor Walikota Jakarta Barat,Gedung Pemerintahan,office:government,DKI Jakarta,-6.185973,106.737657,OpenStreetMap (Overpass API),way/494189226
-OV-JB-085,TAMAN SARI,PINANGSIA,Pusat Konservasi Cagar Budaya,Gedung Pemerintahan,office:government,,-6.136218,106.813244,OpenStreetMap (Overpass API),node/14335865201
-OV-JB-086,GROGOL PETAMBURAN,TOMANG,KPP Pratama Jakarta Palmerah,Gedung Pemerintahan,office:government,DKI Jakarta,-6.179621,106.797014,OpenStreetMap (Overpass API),way/156915176
-OV-JB-087,KEMBANGAN,KEMBANGAN UTARA,Kantor Lurah Kembangan Utara,Gedung Pemerintahan,office:government,DKI Jakarta,-6.179109,106.735342,OpenStreetMap (Overpass API),way/493711357
-OV-JB-088,TAMBORA,ROA MALAKA,KPP Pratama Jakarta Tambora,Gedung Pemerintahan,office:government,"Jalan Roa Malaka Selatan, DKI Jakarta",-6.135736,106.810563,OpenStreetMap (Overpass API),way/491984860
-OV-JB-089,TAMBORA,KALI ANYAR,Kantor Kelurahan Duri Utara,Gedung Pemerintahan,office:government,DKI Jakarta,-6.154863,106.80199,OpenStreetMap (Overpass API),way/494634666
-OV-JB-090,TAMBORA,JEMBATAN BESI,Kantor Lurah Jembatabn Besi,Gedung Pemerintahan,office:government,DKI Jakarta,-6.152719,106.797942,OpenStreetMap (Overpass API),way/489423488
-OV-JB-091,KEBON JERUK,KEDOYA SELATAN,Kantor Lurah Kedoya Selatan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.179886,106.758991,OpenStreetMap (Overpass API),way/509126746
-OV-JB-092,KEMBANGAN,JOGLO,Kantor Lurah Meruya Selatan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.214647,106.736335,OpenStreetMap (Overpass API),way/496571974
-OV-JB-093,KEBON JERUK,SUKABUMI UTARA,Kantor Lurah Sukabumi Utara,Gedung Pemerintahan,office:government,DKI Jakarta,-6.210031,106.777637,OpenStreetMap (Overpass API),way/500872026
-OV-JB-094,KALIDERES,KALIDERES,PT. PLN Pelayanan Kalideres,Gedung Pemerintahan,office:government,DKI Jakarta,-6.147923,106.694302,OpenStreetMap (Overpass API),way/500648151
-OV-JB-095,KEMBANGAN,SRENGSENG,Sekretariat RW 01 Srengseng,Gedung Pemerintahan,office:government,DKI Jakarta,-6.201074,106.757334,OpenStreetMap (Overpass API),way/500325244
-OV-JB-096,KEMBANGAN,SRENGSENG,Sekretariat RW 05 Srengseng,Gedung Pemerintahan,office:government,DKI Jakarta,-6.203196,106.758981,OpenStreetMap (Overpass API),way/500325242
-OV-JB-097,KEMBANGAN,SRENGSENG,Sekretariat RW 11 Srengseng,Gedung Pemerintahan,office:government,DKI Jakarta,-6.202523,106.750872,OpenStreetMap (Overpass API),way/499819137
-OV-JB-098,KEMBANGAN,KEMBANGAN UTARA,Balai Penyuluhan Pertanian,Gedung Pemerintahan,office:government,DKI Jakarta,-6.176007,106.746512,OpenStreetMap (Overpass API),way/493711348
-OV-JB-099,TAMAN SARI,PINANGSIA,Kantor Kecamatan Tamansari,Gedung Pemerintahan,office:government,DKI Jakarta,-6.134205,106.815388,OpenStreetMap (Overpass API),way/156918938
-OV-JB-100,GROGOL PETAMBURAN,JELAMBAR BARU,Kantor Lurah Jelambar Baru,Gedung Pemerintahan,office:government,DKI Jakarta,-6.147249,106.781537,OpenStreetMap (Overpass API),way/519224926
-OV-JB-101,TAMBORA,KALI ANYAR,Kantor Lurah Jembatan Lima,Gedung Pemerintahan,office:government,DKI Jakarta,-6.146177,106.801288,OpenStreetMap (Overpass API),way/492336597
-OV-JB-102,GROGOL PETAMBURAN,WIJAYA KUSUMA,Kantor Lurah Wijaya Kusuma,Gedung Pemerintahan,office:government,DKI Jakarta,-6.15364,106.772438,OpenStreetMap (Overpass API),way/521966017
-OV-JB-103,TAMBORA,JEMBATAN LIMA,Sekretariat Panwas Tambora,Gedung Pemerintahan,office:government,DKI Jakarta,-6.148102,106.793302,OpenStreetMap (Overpass API),way/484094819
-OV-JB-104,CENGKARENG,DURI KOSAMBI,Kantor Lurah Duri Kosambi,Gedung Pemerintahan,office:government,DKI Jakarta,-6.170093,106.722351,OpenStreetMap (Overpass API),way/315867351
-OV-JB-105,TAMBORA,DURI SELATAN,Kantor Lurah Duri Selatan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.158174,106.802507,OpenStreetMap (Overpass API),way/495346762
-OV-JB-106,KEBON JERUK,KEDOYA SELATAN,Kantor Lurah Kedoya Utara,Gedung Pemerintahan,office:government,DKI Jakarta,-6.176987,106.767387,OpenStreetMap (Overpass API),way/512260729
-OV-JB-107,TAMAN SARI,MAPHAR,Kantor Lurah Mangga Besar,Gedung Pemerintahan,office:government,DKI Jakarta,-6.147348,106.81929,OpenStreetMap (Overpass API),way/156917851
-OV-JB-108,KEMBANGAN,KEMBANGAN SELATAN,Kantor Lurah Meruya Utara,Gedung Pemerintahan,office:government,DKI Jakarta,-6.196335,106.747602,OpenStreetMap (Overpass API),way/157206022
-OV-JB-109,TAMBORA,TANAH SEREAL,Kantor Lurah Tanah Sereal,Gedung Pemerintahan,office:government,DKI Jakarta,-6.15866,106.808737,OpenStreetMap (Overpass API),way/156919547
-OV-JB-110,PALMERAH,KOTA BAMBU SELATAN,Kantor Sekertariat RW 010,Gedung Pemerintahan,office:government,Jalan MHT,-6.182608,106.808872,OpenStreetMap (Overpass API),way/156915171
-OV-JB-111,KALIDERES,PEGADUNGAN,Kantor Sekretariat RW 014,Gedung Pemerintahan,office:government,DKI Jakarta,-6.13862,106.699298,OpenStreetMap (Overpass API),way/507486744
-OV-JB-112,KEBON JERUK,KELAPA DUA,Kantor Camat Kebon Jeruk,Gedung Pemerintahan,office:government,DKI Jakarta,-6.1988,106.76426,OpenStreetMap (Overpass API),way/508109465
-OV-JB-113,TAMBORA,ANGKE,Kantor Kecamatan Tambora,Gedung Pemerintahan,office:government,DKI Jakarta,-6.143514,106.791294,OpenStreetMap (Overpass API),way/490047981
-OV-JB-114,PALMERAH,KEMANGGISAN,Kantor Lurah Kemanggisan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.192378,106.786615,OpenStreetMap (Overpass API),way/156917692
-OV-JB-115,KEBON JERUK,KEBON JERUK,Kantor Lurah kebon Jeruk,Gedung Pemerintahan,office:government,DKI Jakarta,-6.189974,106.772963,OpenStreetMap (Overpass API),way/508109490
-OV-JB-116,CENGKARENG,RAWA BUAYA,Kantor Samsat Daan Mogot,Gedung Pemerintahan,office:government,,-6.153694,106.738013,OpenStreetMap (Overpass API),way/528305247
-OV-JB-117,GROGOL PETAMBURAN,TOMANG,Kantor Sekertariat RW 02,Gedung Pemerintahan,office:government,Jalan Nangka,-6.17886,106.804253,OpenStreetMap (Overpass API),way/156915119
-OV-JB-118,PALMERAH,JATIPULO,Kantor Sekertariat RW 07,Gedung Pemerintahan,office:government,Jalan Semangka II,-6.180543,106.80847,OpenStreetMap (Overpass API),way/156915153
-OV-JB-119,KEBON JERUK,SUKABUMI SELATAN,Kantor Sekretariat RW 06,Gedung Pemerintahan,office:government,Jalan Pos Pengumben Perum BULOG,-6.217028,106.769884,OpenStreetMap (Overpass API),way/499839522
-OV-JB-120,KEBON JERUK,KELAPA DUA,Pelatihan Anak Usia Dini,Gedung Pemerintahan,office:government,DKI Jakarta,-6.198379,106.7652,OpenStreetMap (Overpass API),way/508109461
-OV-JB-121,TAMAN SARI,PINANGSIA,KPP Pratama Penjaringan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.135647,106.813703,OpenStreetMap (Overpass API),way/120141216
-OV-JB-122,KEMBANGAN,KEMBANGAN UTARA,KUA Kecamatan Kembangan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.181107,106.734868,OpenStreetMap (Overpass API),way/493711396
-OV-JB-123,CENGKARENG,CENGKARENG BARAT,Kantor Camat Cengkareng,Gedung Pemerintahan,office:government,DKI Jakarta,-6.150337,106.726883,OpenStreetMap (Overpass API),way/316896252
-OV-JB-124,TAMBORA,JEMBATAN BESI,Kantor Lurah Kali Anyar,Gedung Pemerintahan,office:government,DKI Jakarta,-6.156287,106.799341,OpenStreetMap (Overpass API),way/156917734
-OV-JB-125,KEBON JERUK,SUKABUMI SELATAN,Kantor Lurah Kelapa Dua,Gedung Pemerintahan,office:government,DKI Jakarta,-6.214353,106.769567,OpenStreetMap (Overpass API),way/508583296
-OV-JB-126,KALIDERES,PEGADUNGAN,Kantor Lurah Pegadungan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.129848,106.710895,OpenStreetMap (Overpass API),way/507229176
-OV-JB-127,KEMBANGAN,KEMBANGAN UTARA,Kantor Lurah Rawa Buaya,Gedung Pemerintahan,office:government,DKI Jakarta,-6.169735,106.734455,OpenStreetMap (Overpass API),way/512733003
-OV-JB-128,TAMBORA,PEKOJAN,Kantor Lurah Roa Malaka,Gedung Pemerintahan,office:government,DKI Jakarta,-6.132475,106.80758,OpenStreetMap (Overpass API),way/211849550
-OV-JB-129,KALIDERES,TEGAL ALUR,Kantor Lurah Tegal Alur,Gedung Pemerintahan,office:government,DKI Jakarta,-6.118369,106.719787,OpenStreetMap (Overpass API),way/509195632
-OV-JB-130,CENGKARENG,CENGKARENG BARAT,Kantor UPPRD Cengkareng,Gedung Pemerintahan,office:government,"Jalan Lingkar Barat, 11, Cengkareng Timur, West Jakarta",-6.149798,106.728232,OpenStreetMap (Overpass API),way/371565271
-OV-JB-131,KALIDERES,KALIDERES,PT. PLN Area Cengkareng,Gedung Pemerintahan,office:government,DKI Jakarta,-6.153708,106.702976,OpenStreetMap (Overpass API),way/500647736
-OV-JB-132,CENGKARENG,KEDAUNG KALI ANGKE,SATPAS POLDA Metro Jaya,Gedung Pemerintahan,office:government,DKI Jakarta,-6.15318,106.757575,OpenStreetMap (Overpass API),way/156918145
-OV-JB-133,KEMBANGAN,JOGLO,Sekretariat RW 07 Joglo,Gedung Pemerintahan,office:government,DKI Jakarta,-6.220918,106.74872,OpenStreetMap (Overpass API),way/500361697
-OV-JB-134,KALIDERES,KALIDERES,Gedung Pertemuan Citra,Gedung Pemerintahan,amenity:townhall,,-6.147902,106.693697,OpenStreetMap (Overpass API),way/500648153
-OV-JB-135,PALMERAH,KEMANGGISAN,KUA Kecamatan Palmerah,Gedung Pemerintahan,office:government,Jalan Melati Putih,-6.193226,106.791296,OpenStreetMap (Overpass API),way/156921637
-OV-JB-136,KALIDERES,KALIDERES,Kantor Camat Kalideres,Gedung Pemerintahan,office:government,DKI Jakarta,-6.14226,106.702163,OpenStreetMap (Overpass API),way/507229281
-OV-JB-137,KEMBANGAN,MERUYA UTARA,Kantor Camat Kembangan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.195257,106.736464,OpenStreetMap (Overpass API),way/505432101
-OV-JB-138,KALIDERES,KAMAL,Kantor Kelurahan Benda,Gedung Pemerintahan,office:government,,-6.119361,106.687823,OpenStreetMap (Overpass API),way/510628301
-OV-JB-139,KEBON JERUK,KEBON JERUK,Kantor Lurah Duri Kepa,Gedung Pemerintahan,office:government,DKI Jakarta,-6.185041,106.77322,OpenStreetMap (Overpass API),way/157198012
-OV-JB-140,GROGOL PETAMBURAN,TOMANG,Kantor Lurah Jati Pulo,Gedung Pemerintahan,office:government,DKI Jakarta,-6.177106,106.804264,OpenStreetMap (Overpass API),way/156915048
-OV-JB-141,KALIDERES,KALIDERES,Kantor Lurah Kalideres,Gedung Pemerintahan,office:government,DKI Jakarta,-6.143292,106.692457,OpenStreetMap (Overpass API),way/500876984
-OV-JB-142,TAMAN SARI,KRUKUT,Kantor Lurah Keagungan,Gedung Pemerintahan,office:government,"Jalan Keagungan, 57-59, DKI Jakarta",-6.150912,106.814948,OpenStreetMap (Overpass API),way/156918494
-OV-JB-143,TAMAN SARI,PINANGSIA,Kantor Lurah Pinangsia,Gedung Pemerintahan,office:government,DKI Jakarta,-6.138051,106.819684,OpenStreetMap (Overpass API),way/156918940
-OV-JB-144,KEMBANGAN,SRENGSENG,Kantor Lurah Srengseng,Gedung Pemerintahan,office:government,DKI Jakarta,-6.203577,106.756728,OpenStreetMap (Overpass API),way/500304815
-OV-JB-145,TAMAN SARI,TAMAN SARI,Kantor Lurah Tamansari,Gedung Pemerintahan,office:government,DKI Jakarta,-6.150634,106.823254,OpenStreetMap (Overpass API),way/509130668
-OV-JB-146,GROGOL PETAMBURAN,WIJAYA KUSUMA,PMI Kota Jakarta Barat,Gedung Pemerintahan,office:government,DKI Jakarta,-6.151861,106.775229,OpenStreetMap (Overpass API),way/521966020
-OV-JB-147,KALIDERES,KAMAL,Pos Sekretariat RW. 01,Gedung Pemerintahan,office:government,,-6.101409,106.71531,OpenStreetMap (Overpass API),way/316748074
-OV-JB-148,CENGKARENG,DURI KOSAMBI,Pos Sekretariat RW. 03,Gedung Pemerintahan,office:government,,-6.177552,106.71975,OpenStreetMap (Overpass API),way/319373644
-OV-JB-149,TAMAN SARI,MANGGA BESAR,Sekretariat RW 02 / 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.142022,106.819083,OpenStreetMap (Overpass API),way/512238492
-OV-JB-150,GROGOL PETAMBURAN,TOMANG,UPPD Grogol Petamburan,Gedung Pemerintahan,office:government,,-6.176374,106.797443,OpenStreetMap (Overpass API),node/5162758521
-OV-JB-151,GROGOL PETAMBURAN,GROGOL,Balai Pertemuan RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.157394,106.797881,OpenStreetMap (Overpass API),way/489184917
-OV-JB-152,TAMBORA,PEKOJAN,KUA Kecamatan Tambora,Gedung Pemerintahan,office:government,DKI Jakarta,-6.140796,106.803539,OpenStreetMap (Overpass API),way/491583082
-OV-JB-153,PALMERAH,PALMERAH,Kantor Camat Palmerah,Gedung Pemerintahan,office:government,DKI Jakarta,-6.198878,106.786947,OpenStreetMap (Overpass API),way/493633451
-OV-JB-154,PALMERAH,PALMERAH,Kantor Camat Palmerah,Gedung Pemerintahan,office:government,,-6.199419,106.78762,OpenStreetMap (Overpass API),way/505440208
-OV-JB-155,GROGOL PETAMBURAN,JELAMBAR,Kantor Lurah Jelambar,Gedung Pemerintahan,office:government,DKI Jakarta,-6.161406,106.781531,OpenStreetMap (Overpass API),way/517182301
-OV-JB-156,TAMBORA,KALI ANYAR,Kantor Lurah Krendang,Gedung Pemerintahan,office:government,DKI Jakarta,-6.152129,106.801861,OpenStreetMap (Overpass API),way/153318857
-OV-JB-157,PALMERAH,PALMERAH,Kantor Lurah Palmerah,Gedung Pemerintahan,office:government,DKI Jakarta,-6.20214,106.787111,OpenStreetMap (Overpass API),way/493633476
-OV-JB-158,KALIDERES,TEGAL ALUR,Pos Sekretariat RW 02,Gedung Pemerintahan,office:government,,-6.115778,106.717304,OpenStreetMap (Overpass API),way/316748064
-OV-JB-159,TAMBORA,KALI ANYAR,Pos Sekretariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.149255,106.801391,OpenStreetMap (Overpass API),way/492702872
-OV-JB-160,TAMBORA,KALI ANYAR,Pos Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.150927,106.803537,OpenStreetMap (Overpass API),way/492702873
-OV-JB-161,TAMBORA,KALI ANYAR,Pos Sekretariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.150744,106.802431,OpenStreetMap (Overpass API),way/492702871
-OV-JB-162,TAMBORA,KALI ANYAR,Pos Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.153038,106.80165,OpenStreetMap (Overpass API),way/501935600
-OV-JB-163,KALIDERES,TEGAL ALUR,Pos Sekretariat RW 08,Gedung Pemerintahan,office:government,,-6.117681,106.726321,OpenStreetMap (Overpass API),way/316748069
-OV-JB-164,KALIDERES,KAMAL,Pos Sekretariat RW 09,Gedung Pemerintahan,office:government,,-6.105626,106.708429,OpenStreetMap (Overpass API),way/316748070
-OV-JB-165,KALIDERES,TEGAL ALUR,Pos Sekretariat RW 15,Gedung Pemerintahan,office:government,,-6.123375,106.712546,OpenStreetMap (Overpass API),way/316748072
-OV-JB-166,CENGKARENG,KAPUK,Pos Sekretariat RW.07,Gedung Pemerintahan,office:government,,-6.143584,106.751358,OpenStreetMap (Overpass API),way/314357268
-OV-JB-167,KEMBANGAN,MERUYA UTARA,UPPD & PTSP Kembangan,Gedung Pemerintahan,office:government,,-6.186644,106.737369,OpenStreetMap (Overpass API),node/5091061225
-OV-JB-168,TAMBORA,PEKOJAN,Kantor Lurah Pekojan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.139456,106.800753,OpenStreetMap (Overpass API),way/491583114
-OV-JB-169,KALIDERES,SEMANAN,Kantor Lurah Semanan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.160026,106.705421,OpenStreetMap (Overpass API),way/499250292
-OV-JB-170,TAMBORA,KRENDANG,Kantor Lurah Tambora,Gedung Pemerintahan,office:government,DKI Jakarta,-6.146743,106.808569,OpenStreetMap (Overpass API),way/496640530
-OV-JB-171,TAMBORA,TANAH SEREAL,Sekretariat RW 010/5,Gedung Pemerintahan,office:government,DKI Jakarta,-6.154099,106.811153,OpenStreetMap (Overpass API),way/513840220
-OV-JB-172,TAMBORA,DURI SELATAN,Sekretariat RW 06/03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.157871,106.803759,OpenStreetMap (Overpass API),way/495346757
-OV-JB-173,TAMAN SARI,KEAGUNGAN,Kantor Lurah Glodok,Gedung Pemerintahan,office:government,DKI Jakarta,-6.146261,106.812987,OpenStreetMap (Overpass API),way/493934323
-OV-JB-174,GROGOL PETAMBURAN,GROGOL,Kantor Lurah Grogol,Gedung Pemerintahan,office:government,DKI Jakarta,-6.159313,106.793383,OpenStreetMap (Overpass API),way/156909655
-OV-JB-175,TAMAN SARI,KRUKUT,Kantor Lurah Krukut,Gedung Pemerintahan,office:government,DKI Jakarta,-6.155685,106.816554,OpenStreetMap (Overpass API),way/511606265
-OV-JB-176,TAMAN SARI,MAPHAR,Kantor Lurah Maphar,Gedung Pemerintahan,office:government,DKI Jakarta,-6.153901,106.819564,OpenStreetMap (Overpass API),way/510931672
-OV-JB-177,GROGOL PETAMBURAN,TOMANG,Kantor Lurah Tomang,Gedung Pemerintahan,office:government,DKI Jakarta,-6.171833,106.80014,OpenStreetMap (Overpass API),way/518483274
-OV-JB-178,TAMAN SARI,MAPHAR,Paroki Mangga Besar,Gedung Pemerintahan,office:government,Jl. Mangga Besar Raya,-6.148149,106.821769,OpenStreetMap (Overpass API),way/155252923
-OV-JB-179,PALMERAH,KOTA BAMBU UTARA,Pusdiklat PLN & PGN,Gedung Pemerintahan,office:government,DKI Jakarta,-6.193869,106.796781,OpenStreetMap (Overpass API),way/121239712
-OV-JB-180,TAMAN SARI,KRUKUT,Sekretariat RW 01/6,Gedung Pemerintahan,office:government,DKI Jakarta,-6.153896,106.815345,OpenStreetMap (Overpass API),way/510751843
-OV-JB-181,KALIDERES,KALIDERES,Sekretariat RW 013J,Gedung Pemerintahan,office:government,DKI Jakarta,-6.135407,106.687204,OpenStreetMap (Overpass API),way/500876939
-OV-JB-182,TAMAN SARI,KEAGUNGAN,Sekretariat RW 02/5,Gedung Pemerintahan,office:government,DKI Jakarta,-6.148262,106.814026,OpenStreetMap (Overpass API),way/513840224
-OV-JB-183,TAMAN SARI,KRUKUT,Sekretariat RW 03/5,Gedung Pemerintahan,office:government,DKI Jakarta,-6.149909,106.812252,OpenStreetMap (Overpass API),way/513840215
-OV-JB-184,TAMAN SARI,KRUKUT,Sekretariat RW 04/6,Gedung Pemerintahan,office:government,DKI Jakarta,-6.15717,106.813978,OpenStreetMap (Overpass API),way/513573242
-OV-JB-185,TAMAN SARI,TAMAN SARI,Sekretariat RW 04/7,Gedung Pemerintahan,office:government,DKI Jakarta,-6.155125,106.825229,OpenStreetMap (Overpass API),way/510503382
-OV-JB-186,TAMAN SARI,KRUKUT,Sekretariat RW 06/5,Gedung Pemerintahan,office:government,DKI Jakarta,-6.151559,106.812154,OpenStreetMap (Overpass API),way/513840229
-OV-JB-187,TAMAN SARI,TAMAN SARI,Sekretariat RW 06/7,Gedung Pemerintahan,office:government,DKI Jakarta,-6.156385,106.825296,OpenStreetMap (Overpass API),way/510503132
-OV-JB-188,TAMAN SARI,TAMAN SARI,Sekretariat RW 07/7,Gedung Pemerintahan,office:government,DKI Jakarta,-6.15783,106.824104,OpenStreetMap (Overpass API),way/510986668
-OV-JB-189,TAMBORA,KALI ANYAR,Balai Warga RW 010,Gedung Pemerintahan,office:government,DKI Jakarta,-6.15415,106.801124,OpenStreetMap (Overpass API),way/490815218
-OV-JB-190,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,Gedung Data Tomang,Gedung Pemerintahan,office:government,DKI Jakarta,-6.18175,106.788336,OpenStreetMap (Overpass API),way/514712502
-OV-JB-191,TAMBORA,JEMBATAN LIMA,Kantor Lurah Angke,Gedung Pemerintahan,office:government,DKI Jakarta,-6.143405,106.800145,OpenStreetMap (Overpass API),way/490047939
-OV-JB-192,KEMBANGAN,JOGLO,Kantor Lurah Joglo,Gedung Pemerintahan,office:government,DKI Jakarta,-6.220507,106.735457,OpenStreetMap (Overpass API),way/156924237
-OV-JB-193,KALIDERES,KAMAL,Kantor Lurah Kamal,Gedung Pemerintahan,office:government,DKI Jakarta,-6.104387,106.706134,OpenStreetMap (Overpass API),way/502250203
-OV-JB-194,CENGKARENG,CENGKARENG TIMUR,Kantor Lurah Kapuk,Gedung Pemerintahan,office:government,DKI Jakarta,-6.13135,106.746148,OpenStreetMap (Overpass API),way/156926425
-OV-JB-195,PALMERAH,SLIPI,Kantor Lurah Slipi,Gedung Pemerintahan,office:government,DKI Jakarta,-6.193644,106.801898,OpenStreetMap (Overpass API),way/497090093
-OV-JB-196,PALMERAH,JATIPULO,Kantor RW 05 Siaga,Gedung Pemerintahan,office:government,DKI Jakarta,-6.177216,106.807729,OpenStreetMap (Overpass API),way/156915088
-OV-JB-197,TAMBORA,PEKOJAN,Sekretariat RW 010,Gedung Pemerintahan,office:government,DKI Jakarta,-6.133594,106.805487,OpenStreetMap (Overpass API),way/491870529
-OV-JB-198,TAMBORA,TANAH SEREAL,Sekretariat RW 010,Gedung Pemerintahan,office:government,DKI Jakarta,-6.15415,106.809612,OpenStreetMap (Overpass API),way/494303949
-OV-JB-199,KALIDERES,PEGADUNGAN,Sekretariat RW 010,Gedung Pemerintahan,office:government,DKI Jakarta,-6.137168,106.700325,OpenStreetMap (Overpass API),way/507229273
-OV-JB-200,KALIDERES,TEGAL ALUR,Sekretariat RW 010,Gedung Pemerintahan,office:government,DKI Jakarta,-6.125809,106.719242,OpenStreetMap (Overpass API),way/509195696
-OV-JB-201,CENGKARENG,RAWA BUAYA,Sekretariat RW 010,Gedung Pemerintahan,office:government,DKI Jakarta,-6.165159,106.746328,OpenStreetMap (Overpass API),way/513554843
-OV-JB-202,CENGKARENG,CENGKARENG BARAT,Sekretariat RW 010,Gedung Pemerintahan,office:government,DKI Jakarta,-6.132336,106.724751,OpenStreetMap (Overpass API),way/516619352
-OV-JB-203,CENGKARENG,KEDAUNG KALI ANGKE,Sekretariat RW 010,Gedung Pemerintahan,office:government,DKI Jakarta,-6.157088,106.762766,OpenStreetMap (Overpass API),way/520167892
-OV-JB-204,TAMBORA,JEMBATAN BESI,Sekretariat RW 011,Gedung Pemerintahan,office:government,DKI Jakarta,-6.148558,106.798093,OpenStreetMap (Overpass API),way/490047983
-OV-JB-205,TAMBORA,PEKOJAN,Sekretariat RW 011,Gedung Pemerintahan,office:government,DKI Jakarta,-6.136142,106.801634,OpenStreetMap (Overpass API),way/491870546
-OV-JB-206,TAMBORA,TANAH SEREAL,Sekretariat RW 011,Gedung Pemerintahan,office:government,DKI Jakarta,-6.156035,106.810329,OpenStreetMap (Overpass API),way/495328962
-OV-JB-207,KALIDERES,SEMANAN,Sekretariat RW 011,Gedung Pemerintahan,office:government,DKI Jakarta,-6.171895,106.702366,OpenStreetMap (Overpass API),way/499250439
-OV-JB-208,KALIDERES,KALIDERES,Sekretariat RW 011,Gedung Pemerintahan,office:government,DKI Jakarta,-6.150044,106.700302,OpenStreetMap (Overpass API),way/500648063
-OV-JB-209,CENGKARENG,CENGKARENG BARAT,Sekretariat RW 011,Gedung Pemerintahan,office:government,DKI Jakarta,-6.14774,106.714785,OpenStreetMap (Overpass API),way/508137821
-OV-JB-210,CENGKARENG,DURI KOSAMBI,Sekretariat RW 011,Gedung Pemerintahan,office:government,DKI Jakarta,-6.164382,106.718549,OpenStreetMap (Overpass API),way/515426831
-OV-JB-211,CENGKARENG,CENGKARENG BARAT,Sekretariat RW 011,Gedung Pemerintahan,office:government,DKI Jakarta,-6.136063,106.725439,OpenStreetMap (Overpass API),way/516619345
-OV-JB-212,CENGKARENG,CENGKARENG TIMUR,Sekretariat RW 011,Gedung Pemerintahan,office:government,DKI Jakarta,-6.124621,106.733326,OpenStreetMap (Overpass API),way/518491804
-OV-JB-213,KALIDERES,SEMANAN,Sekretariat RW 012,Gedung Pemerintahan,office:government,DKI Jakarta,-6.177908,106.708576,OpenStreetMap (Overpass API),way/315867401
-OV-JB-214,TAMBORA,PEKOJAN,Sekretariat RW 012,Gedung Pemerintahan,office:government,DKI Jakarta,-6.132887,106.803084,OpenStreetMap (Overpass API),way/491870537
-OV-JB-215,PALMERAH,PALMERAH,Sekretariat RW 012,Gedung Pemerintahan,office:government,DKI Jakarta,-6.197553,106.786345,OpenStreetMap (Overpass API),way/492969264
-OV-JB-216,TAMBORA,TANAH SEREAL,Sekretariat RW 012,Gedung Pemerintahan,office:government,DKI Jakarta,-6.157652,106.810258,OpenStreetMap (Overpass API),way/495328974
-OV-JB-217,KALIDERES,SEMANAN,Sekretariat RW 012,Gedung Pemerintahan,office:government,DKI Jakarta,-6.149699,106.716358,OpenStreetMap (Overpass API),way/500647879
-OV-JB-218,KALIDERES,PEGADUNGAN,Sekretariat RW 012,Gedung Pemerintahan,office:government,DKI Jakarta,-6.142401,106.711125,OpenStreetMap (Overpass API),way/507486753
-OV-JB-219,CENGKARENG,RAWA BUAYA,Sekretariat RW 012,Gedung Pemerintahan,office:government,DKI Jakarta,-6.162313,106.744289,OpenStreetMap (Overpass API),way/513554983
-OV-JB-220,CENGKARENG,KAPUK,Sekretariat RW 012,Gedung Pemerintahan,office:government,DKI Jakarta,-6.134781,106.748682,OpenStreetMap (Overpass API),way/521693719
-OV-JB-221,CENGKARENG,CENGKARENG BARAT,Sekretariat RW 013,Gedung Pemerintahan,office:government,DKI Jakarta,-6.137733,106.724401,OpenStreetMap (Overpass API),way/314673241
-OV-JB-222,TAMBORA,TANAH SEREAL,Sekretariat RW 013,Gedung Pemerintahan,office:government,DKI Jakarta,-6.158631,106.809232,OpenStreetMap (Overpass API),way/492735305
-OV-JB-223,PALMERAH,KEMANGGISAN,Sekretariat RW 013,Gedung Pemerintahan,office:government,DKI Jakarta,-6.193185,106.784892,OpenStreetMap (Overpass API),way/492969112
-OV-JB-224,CENGKARENG,RAWA BUAYA,Sekretariat RW 013,Gedung Pemerintahan,office:government,DKI Jakarta,-6.15283,106.739961,OpenStreetMap (Overpass API),way/518276554
-OV-JB-225,KALIDERES,KALIDERES,Sekretariat RW 014,Gedung Pemerintahan,office:government,DKI Jakarta,-6.148692,106.706917,OpenStreetMap (Overpass API),way/500648037
-OV-JB-226,CENGKARENG,DURI KOSAMBI,Sekretariat RW 014,Gedung Pemerintahan,office:government,DKI Jakarta,-6.157944,106.718967,OpenStreetMap (Overpass API),way/515552336
-OV-JB-227,CENGKARENG,CENGKARENG TIMUR,Sekretariat RW 014,Gedung Pemerintahan,office:government,DKI Jakarta,-6.138461,106.736544,OpenStreetMap (Overpass API),way/518491813
-OV-JB-228,CENGKARENG,KAPUK,Sekretariat RW 014,Gedung Pemerintahan,office:government,DKI Jakarta,-6.145729,106.748169,OpenStreetMap (Overpass API),way/523573488
-OV-JB-229,CENGKARENG,CENGKARENG BARAT,Sekretariat RW 015,Gedung Pemerintahan,office:government,DKI Jakarta,-6.140071,106.724849,OpenStreetMap (Overpass API),way/314670164
-OV-JB-230,KALIDERES,KALIDERES,Sekretariat RW 015,Gedung Pemerintahan,office:government,DKI Jakarta,-6.154915,106.697459,OpenStreetMap (Overpass API),way/500877006
-OV-JB-231,KALIDERES,SEMANAN,Sekretariat RW 015,Gedung Pemerintahan,office:government,DKI Jakarta,-6.176122,106.710096,OpenStreetMap (Overpass API),way/515426810
-OV-JB-232,CENGKARENG,CENGKARENG TIMUR,Sekretariat RW 015,Gedung Pemerintahan,office:government,DKI Jakarta,-6.143404,106.73809,OpenStreetMap (Overpass API),way/518166972
-OV-JB-233,CENGKARENG,RAWA BUAYA,Sekretariat RW 015,Gedung Pemerintahan,office:government,DKI Jakarta,-6.149538,106.741999,OpenStreetMap (Overpass API),way/523573497
-OV-JB-234,CENGKARENG,CENGKARENG BARAT,Sekretariat RW 016,Gedung Pemerintahan,office:government,DKI Jakarta,-6.134383,106.72215,OpenStreetMap (Overpass API),way/316896268
-OV-JB-235,KALIDERES,KALIDERES,Sekretariat RW 016,Gedung Pemerintahan,office:government,DKI Jakarta,-6.146686,106.696783,OpenStreetMap (Overpass API),way/500876882
-OV-JB-236,KALIDERES,SEMANAN,Sekretariat RW 017,Gedung Pemerintahan,office:government,DKI Jakarta,-6.153439,106.714689,OpenStreetMap (Overpass API),way/500647939
-OV-JB-237,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,Balai Warga RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.179701,106.781612,OpenStreetMap (Overpass API),way/515218144
-OV-JB-238,CENGKARENG,RAWA BUAYA,Balai Warga RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.164654,106.738651,OpenStreetMap (Overpass API),way/512733016
-OV-JB-239,PALMERAH,KEMANGGISAN,Komplek Sekneg RI,Gedung Pemerintahan,office:government,,-6.187283,106.793006,OpenStreetMap (Overpass API),way/156923222
-OV-JB-240,PALMERAH,KEMANGGISAN,Pos Terpadu RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.191632,106.79255,OpenStreetMap (Overpass API),way/494099197
-OV-JB-241,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,Sekertariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.182155,106.788215,OpenStreetMap (Overpass API),way/514712501
-OV-JB-242,GROGOL PETAMBURAN,TANJUNG DUREN UTARA,Sekertariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.167588,106.78449,OpenStreetMap (Overpass API),way/515218174
-OV-JB-243,GROGOL PETAMBURAN,TOMANG,Sekertariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.178365,106.79656,OpenStreetMap (Overpass API),way/518301900
-OV-JB-244,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,Sekertariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.183055,106.779897,OpenStreetMap (Overpass API),way/511876110
-OV-JB-245,GROGOL PETAMBURAN,GROGOL,Sekertariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.163111,106.797782,OpenStreetMap (Overpass API),way/515492400
-OV-JB-246,GROGOL PETAMBURAN,TOMANG,Sekertariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.174209,106.797144,OpenStreetMap (Overpass API),way/518301901
-OV-JB-247,GROGOL PETAMBURAN,TANJUNG DUREN UTARA,Sekertariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.172324,106.781538,OpenStreetMap (Overpass API),way/515218175
-OV-JB-248,GROGOL PETAMBURAN,TOMANG,Sekertariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.177118,106.796012,OpenStreetMap (Overpass API),way/518301902
-OV-JB-249,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,Sekertariat RW 04,Gedung Pemerintahan,office:government,Jakarta Barat,-6.179437,106.784253,OpenStreetMap (Overpass API),way/511603846
-OV-JB-250,KEBON JERUK,DURI KEPA,Sekertariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.173701,106.768362,OpenStreetMap (Overpass API),way/511895427
-OV-JB-251,GROGOL PETAMBURAN,GROGOL,Sekertariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.163057,106.790929,OpenStreetMap (Overpass API),way/515492401
-OV-JB-252,GROGOL PETAMBURAN,TOMANG,Sekertariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.174069,106.798479,OpenStreetMap (Overpass API),way/518301903
-OV-JB-253,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,Sekertariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.177518,106.780805,OpenStreetMap (Overpass API),way/511637697
-OV-JB-254,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,Sekertariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.175408,106.785183,OpenStreetMap (Overpass API),way/515415626
-OV-JB-255,GROGOL PETAMBURAN,GROGOL,Sekertariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.158786,106.793765,OpenStreetMap (Overpass API),way/515492402
-OV-JB-256,GROGOL PETAMBURAN,JELAMBAR BARU,Sekertariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.146358,106.787452,OpenStreetMap (Overpass API),way/519224991
-OV-JB-257,KEBON JERUK,DURI KEPA,Sekertariat RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.178861,106.77762,OpenStreetMap (Overpass API),way/511371183
-OV-JB-258,GROGOL PETAMBURAN,TANJUNG DUREN UTARA,Sekertariat RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.170263,106.792818,OpenStreetMap (Overpass API),way/518483316
-OV-JB-259,GROGOL PETAMBURAN,WIJAYA KUSUMA,Sekertariat RW 09,Gedung Pemerintahan,office:government,DKI Jakarta,-6.150749,106.77877,OpenStreetMap (Overpass API),way/521966054
-OV-JB-260,KEBON JERUK,DURI KEPA,Sekertariat RW 10,Gedung Pemerintahan,office:government,DKI Jakarta,-6.179643,106.77148,OpenStreetMap (Overpass API),way/511876048
-OV-JB-261,GROGOL PETAMBURAN,TOMANG,Sekertariat RW 10,Gedung Pemerintahan,office:government,DKI Jakarta,-6.169094,106.800586,OpenStreetMap (Overpass API),way/518483330
-OV-JB-262,GROGOL PETAMBURAN,JELAMBAR BARU,Sekertariat RW 10,Gedung Pemerintahan,office:government,DKI Jakarta,-6.144505,106.784244,OpenStreetMap (Overpass API),way/519224947
-OV-JB-263,GROGOL PETAMBURAN,GROGOL,Sekertariat RW 11,Gedung Pemerintahan,office:government,DKI Jakarta,-6.167978,106.801294,OpenStreetMap (Overpass API),way/506408660
-OV-JB-264,KEBON JERUK,DURI KEPA,Sekertariat RW 11,Gedung Pemerintahan,office:government,DKI Jakarta,-6.179614,106.772918,OpenStreetMap (Overpass API),way/511876052
-OV-JB-265,KEBON JERUK,KELAPA DUA,Sekertariat RW 13,Gedung Pemerintahan,office:government,DKI Jakarta,-6.197967,106.771261,OpenStreetMap (Overpass API),way/508109502
-OV-JB-266,TAMBORA,JEMBATAN LIMA,Sekratariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.142392,106.798745,OpenStreetMap (Overpass API),way/492430864
-OV-JB-267,CENGKARENG,RAWA BUAYA,Sekretariat RT 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.161545,106.730907,OpenStreetMap (Overpass API),way/525760636
-OV-JB-268,GROGOL PETAMBURAN,TOMANG,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.179432,106.798823,OpenStreetMap (Overpass API),way/156915122
-OV-JB-269,TAMBORA,JEMBATAN BESI,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.155667,106.796224,OpenStreetMap (Overpass API),way/489257901
-OV-JB-270,TAMBORA,PEKOJAN,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.140595,106.803255,OpenStreetMap (Overpass API),way/491583106
-OV-JB-271,TAMBORA,ROA MALAKA,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.137699,106.809606,OpenStreetMap (Overpass API),way/491987154
-OV-JB-272,TAMBORA,DURI UTARA,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.150936,106.805897,OpenStreetMap (Overpass API),way/492965790
-OV-JB-273,TAMBORA,DURI UTARA,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.152306,106.806503,OpenStreetMap (Overpass API),way/494065382
-OV-JB-274,TAMBORA,TANAH SEREAL,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.156558,106.806637,OpenStreetMap (Overpass API),way/495235629
-OV-JB-275,PALMERAH,KOTA BAMBU SELATAN,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.18763,106.810195,OpenStreetMap (Overpass API),way/495395289
-OV-JB-276,TAMBORA,TAMBORA,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.142219,106.808769,OpenStreetMap (Overpass API),way/496640529
-OV-JB-277,PALMERAH,SLIPI,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.191508,106.802054,OpenStreetMap (Overpass API),way/497089958
-OV-JB-278,KALIDERES,SEMANAN,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.15629,106.713785,OpenStreetMap (Overpass API),way/499250332
-OV-JB-279,KALIDERES,KALIDERES,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.153254,106.704854,OpenStreetMap (Overpass API),way/500913140
-OV-JB-280,KALIDERES,KAMAL,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.103587,106.710516,OpenStreetMap (Overpass API),way/502250171
-OV-JB-281,CENGKARENG,RAWA BUAYA,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.156527,106.731034,OpenStreetMap (Overpass API),way/513554967
-OV-JB-282,TAMAN SARI,KEAGUNGAN,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.14915,106.812123,OpenStreetMap (Overpass API),way/513840234
-OV-JB-283,TAMAN SARI,GLODOK,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.144137,106.812944,OpenStreetMap (Overpass API),way/514126291
-OV-JB-284,TAMAN SARI,TANGKI,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.142052,106.822387,OpenStreetMap (Overpass API),way/515984636
-OV-JB-285,CENGKARENG,CENGKARENG BARAT,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.147005,106.720989,OpenStreetMap (Overpass API),way/517144333
-OV-JB-286,GROGOL PETAMBURAN,WIJAYA KUSUMA,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.158576,106.780276,OpenStreetMap (Overpass API),way/517171138
-OV-JB-287,CENGKARENG,RAWA BUAYA,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.154457,106.733304,OpenStreetMap (Overpass API),way/518166968
-OV-JB-288,GROGOL PETAMBURAN,WIJAYA KUSUMA,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.151189,106.773151,OpenStreetMap (Overpass API),way/521966027
-OV-JB-289,CENGKARENG,KEDAUNG KALI ANGKE,Sekretariat RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.142759,106.768862,OpenStreetMap (Overpass API),way/522414874
-OV-JB-290,GROGOL PETAMBURAN,WIJAYA KUSUMA,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.159902,106.768832,OpenStreetMap (Overpass API),way/291424519
-OV-JB-291,CENGKARENG,RAWA BUAYA,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.151878,106.7309,OpenStreetMap (Overpass API),way/334801955
-OV-JB-292,TAMBORA,TAMBORA,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.140574,106.806367,OpenStreetMap (Overpass API),way/491583103
-OV-JB-293,TAMBORA,TAMBORA,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.143251,106.805768,OpenStreetMap (Overpass API),way/492273385
-OV-JB-294,PALMERAH,PALMERAH,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.199633,106.793874,OpenStreetMap (Overpass API),way/493633419
-OV-JB-295,KEMBANGAN,KEMBANGAN UTARA,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.176168,106.736542,OpenStreetMap (Overpass API),way/493711398
-OV-JB-296,TAMBORA,DURI UTARA,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.153167,106.805762,OpenStreetMap (Overpass API),way/494065397
-OV-JB-297,TAMBORA,DURI SELATAN,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.161346,106.806276,OpenStreetMap (Overpass API),way/495346784
-OV-JB-298,PALMERAH,KOTA BAMBU SELATAN,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.187968,106.807122,OpenStreetMap (Overpass API),way/495395095
-OV-JB-299,PALMERAH,KOTA BAMBU SELATAN,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.184448,106.808536,OpenStreetMap (Overpass API),way/496038060
-OV-JB-300,TAMBORA,TAMBORA,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.144831,106.808802,OpenStreetMap (Overpass API),way/496640536
-OV-JB-301,PALMERAH,KOTA BAMBU UTARA,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.190533,106.801234,OpenStreetMap (Overpass API),way/497090176
-OV-JB-302,KALIDERES,KAMAL,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.101097,106.704414,OpenStreetMap (Overpass API),way/502250246
-OV-JB-303,TAMAN SARI,KEAGUNGAN,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.144574,106.812443,OpenStreetMap (Overpass API),way/507210997
-OV-JB-304,KEBON JERUK,KELAPA DUA,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.204819,106.771524,OpenStreetMap (Overpass API),way/508130710
-OV-JB-305,KALIDERES,TEGAL ALUR,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.115792,106.714938,OpenStreetMap (Overpass API),way/508955446
-OV-JB-306,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.183526,106.784021,OpenStreetMap (Overpass API),way/511604589
-OV-JB-307,TAMAN SARI,KRUKUT,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.155033,106.814647,OpenStreetMap (Overpass API),way/513573219
-OV-JB-308,GROGOL PETAMBURAN,JELAMBAR,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.154577,106.789124,OpenStreetMap (Overpass API),way/519230290
-OV-JB-309,GROGOL PETAMBURAN,WIJAYA KUSUMA,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.154778,106.768715,OpenStreetMap (Overpass API),way/519953259
-OV-JB-310,GROGOL PETAMBURAN,WIJAYA KUSUMA,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.163703,106.777939,OpenStreetMap (Overpass API),way/521422101
-OV-JB-311,CENGKARENG,KAPUK,Sekretariat RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.139589,106.763549,OpenStreetMap (Overpass API),way/523796042
-OV-JB-312,GROGOL PETAMBURAN,TOMANG,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.175883,106.803419,OpenStreetMap (Overpass API),way/156915097
-OV-JB-313,TAMBORA,ROA MALAKA,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.133068,106.808403,OpenStreetMap (Overpass API),way/491918546
-OV-JB-314,TAMBORA,TAMBORA,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.143288,106.803169,OpenStreetMap (Overpass API),way/492273380
-OV-JB-315,TAMBORA,KRENDANG,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.148943,106.805277,OpenStreetMap (Overpass API),way/492965756
-OV-JB-316,TAMBORA,DURI SELATAN,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.161554,106.803487,OpenStreetMap (Overpass API),way/493581920
-OV-JB-317,PALMERAH,PALMERAH,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.202565,106.791951,OpenStreetMap (Overpass API),way/493633533
-OV-JB-318,TAMAN SARI,KEAGUNGAN,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.145465,106.810009,OpenStreetMap (Overpass API),way/493921719
-OV-JB-319,TAMBORA,TANAH SEREAL,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.154641,106.807939,OpenStreetMap (Overpass API),way/494634706
-OV-JB-320,PALMERAH,KOTA BAMBU UTARA,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.191436,106.798684,OpenStreetMap (Overpass API),way/497090849
-OV-JB-321,KALIDERES,PEGADUNGAN,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.133406,106.710696,OpenStreetMap (Overpass API),way/507486809
-OV-JB-322,KEBON JERUK,KELAPA DUA,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.202588,106.76702,OpenStreetMap (Overpass API),way/508130711
-OV-JB-323,KALIDERES,TEGAL ALUR,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.114374,106.712474,OpenStreetMap (Overpass API),way/508955442
-OV-JB-324,TAMAN SARI,TAMAN SARI,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.153489,106.823535,OpenStreetMap (Overpass API),way/509134473
-OV-JB-325,TAMAN SARI,TAMAN SARI,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.159345,106.827148,OpenStreetMap (Overpass API),way/510931637
-OV-JB-326,CENGKARENG,RAWA BUAYA,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.163281,106.731199,OpenStreetMap (Overpass API),way/512732997
-OV-JB-327,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,Sekretariat RW 03,Gedung Pemerintahan,office:government,Jalan Tanjung Duren Timur Dalam IV,-6.180695,106.785318,OpenStreetMap (Overpass API),way/514712521
-OV-JB-328,TAMAN SARI,PINANGSIA,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.137889,106.819029,OpenStreetMap (Overpass API),way/515984634
-OV-JB-329,CENGKARENG,CENGKARENG BARAT,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.149882,106.726483,OpenStreetMap (Overpass API),way/516542340
-OV-JB-330,GROGOL PETAMBURAN,TANJUNG DUREN UTARA,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.164333,106.783198,OpenStreetMap (Overpass API),way/517182459
-OV-JB-331,CENGKARENG,RAWA BUAYA,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.151977,106.737643,OpenStreetMap (Overpass API),way/518276556
-OV-JB-332,CENGKARENG,KEDAUNG KALI ANGKE,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.15559,106.761618,OpenStreetMap (Overpass API),way/519953281
-OV-JB-333,GROGOL PETAMBURAN,WIJAYA KUSUMA,Sekretariat RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.161272,106.774295,OpenStreetMap (Overpass API),way/521856841
-OV-JB-334,TAMBORA,JEMBATAN LIMA,Sekretariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.142148,106.801261,OpenStreetMap (Overpass API),way/156917460
-OV-JB-335,GROGOL PETAMBURAN,JELAMBAR,Sekretariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.163729,106.788559,OpenStreetMap (Overpass API),way/156923944
-OV-JB-336,CENGKARENG,CENGKARENG BARAT,Sekretariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.128676,106.71854,OpenStreetMap (Overpass API),way/316748065
-OV-JB-337,TAMBORA,ROA MALAKA,Sekretariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.138893,106.807427,OpenStreetMap (Overpass API),way/491583093
-OV-JB-338,PALMERAH,PALMERAH,Sekretariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.200301,106.796436,OpenStreetMap (Overpass API),way/493633467
-OV-JB-339,TAMBORA,DURI UTARA,Sekretariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.156467,106.805795,OpenStreetMap (Overpass API),way/494634690
-OV-JB-340,KEMBANGAN,MERUYA SELATAN,Sekretariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.198887,106.738296,OpenStreetMap (Overpass API),way/495402683
-OV-JB-341,TAMAN SARI,KRUKUT,Sekretariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.150153,106.811459,OpenStreetMap (Overpass API),way/496586372
-OV-JB-342,TAMBORA,DURI SELATAN,Sekretariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.160693,106.802442,OpenStreetMap (Overpass API),way/500064009
-OV-JB-343,KALIDERES,KAMAL,Sekretariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.10486,106.690381,OpenStreetMap (Overpass API),way/502250103
-OV-JB-344,TAMAN SARI,KEAGUNGAN,Sekretariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.14992,106.814173,OpenStreetMap (Overpass API),way/507470044
-OV-JB-345,KEBON JERUK,KEDOYA SELATAN,Sekretariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.184759,106.76433,OpenStreetMap (Overpass API),way/509126854
-OV-JB-346,CENGKARENG,RAWA BUAYA,Sekretariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.167394,106.734259,OpenStreetMap (Overpass API),way/513554860
-OV-JB-347,CENGKARENG,DURI KOSAMBI,Sekretariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.151462,106.724719,OpenStreetMap (Overpass API),way/516542334
-OV-JB-348,CENGKARENG,RAWA BUAYA,Sekretariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.154981,106.74858,OpenStreetMap (Overpass API),way/519953295
-OV-JB-349,GROGOL PETAMBURAN,WIJAYA KUSUMA,Sekretariat RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.156124,106.772386,OpenStreetMap (Overpass API),way/521856842
-OV-JB-350,TAMBORA,JEMBATAN LIMA,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.144651,106.796931,OpenStreetMap (Overpass API),way/490881670
-OV-JB-351,TAMBORA,PEKOJAN,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.136384,106.80398,OpenStreetMap (Overpass API),way/492079688
-OV-JB-352,TAMBORA,KALI ANYAR,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.14597,106.801596,OpenStreetMap (Overpass API),way/492336596
-OV-JB-353,CENGKARENG,KEDAUNG KALI ANGKE,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.159777,106.756248,OpenStreetMap (Overpass API),way/493603806
-OV-JB-354,TAMAN SARI,KEAGUNGAN,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.146902,106.813829,OpenStreetMap (Overpass API),way/493935250
-OV-JB-355,TAMBORA,DURI UTARA,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.155914,106.803637,OpenStreetMap (Overpass API),way/494634641
-OV-JB-356,TAMBORA,DURI SELATAN,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.158544,106.802148,OpenStreetMap (Overpass API),way/495346797
-OV-JB-357,PALMERAH,KOTA BAMBU SELATAN,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.186038,106.804463,OpenStreetMap (Overpass API),way/495395290
-OV-JB-358,PALMERAH,KOTA BAMBU SELATAN,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.184829,106.804648,OpenStreetMap (Overpass API),way/496038070
-OV-JB-359,TAMBORA,KRENDANG,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.149678,106.80808,OpenStreetMap (Overpass API),way/496586376
-OV-JB-360,TAMBORA,KRENDANG,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.146454,106.807828,OpenStreetMap (Overpass API),way/496640532
-OV-JB-361,PALMERAH,KOTA BAMBU UTARA,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.197916,106.799332,OpenStreetMap (Overpass API),way/497090057
-OV-JB-362,PALMERAH,SLIPI,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.195582,106.80445,OpenStreetMap (Overpass API),way/497090161
-OV-JB-363,KALIDERES,KALIDERES,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.157735,106.697298,OpenStreetMap (Overpass API),way/500876712
-OV-JB-364,KALIDERES,KAMAL,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.106563,106.701521,OpenStreetMap (Overpass API),way/502327661
-OV-JB-365,KALIDERES,TEGAL ALUR,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.125243,106.716095,OpenStreetMap (Overpass API),way/509803424
-OV-JB-366,TAMAN SARI,TAMAN SARI,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.155578,106.819431,OpenStreetMap (Overpass API),way/510931658
-OV-JB-367,CENGKARENG,RAWA BUAYA,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.160634,106.736689,OpenStreetMap (Overpass API),way/513554922
-OV-JB-368,TAMAN SARI,KRUKUT,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.157834,106.814002,OpenStreetMap (Overpass API),way/513573231
-OV-JB-369,CENGKARENG,DURI KOSAMBI,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.157055,106.720526,OpenStreetMap (Overpass API),way/515552333
-OV-JB-370,TAMAN SARI,GLODOK,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.14035,106.816703,OpenStreetMap (Overpass API),way/515984635
-OV-JB-371,CENGKARENG,CENGKARENG BARAT,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.140524,106.717219,OpenStreetMap (Overpass API),way/516542321
-OV-JB-372,GROGOL PETAMBURAN,JELAMBAR,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.160959,106.787249,OpenStreetMap (Overpass API),way/517182353
-OV-JB-373,CENGKARENG,KEDAUNG KALI ANGKE,Sekretariat RW 05,Gedung Pemerintahan,office:government,DKI Jakarta,-6.156499,106.766621,OpenStreetMap (Overpass API),way/519953257
-OV-JB-374,PALMERAH,JATIPULO,Sekretariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.179012,106.806888,OpenStreetMap (Overpass API),way/156915086
-OV-JB-375,TAMBORA,KRENDANG,Sekretariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.145587,106.804674,OpenStreetMap (Overpass API),way/156917462
-OV-JB-376,CENGKARENG,KEDAUNG KALI ANGKE,Sekretariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.155226,106.758855,OpenStreetMap (Overpass API),way/470100610
-OV-JB-377,CENGKARENG,KEDAUNG KALI ANGKE,Sekretariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.159873,106.753088,OpenStreetMap (Overpass API),way/493599020
-OV-JB-378,TAMBORA,PEKOJAN,Sekretariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.139671,106.802269,OpenStreetMap (Overpass API),way/494200285
-OV-JB-379,TAMBORA,DURI SELATAN,Sekretariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.156568,106.801981,OpenStreetMap (Overpass API),way/494634684
-OV-JB-380,PALMERAH,KOTA BAMBU SELATAN,Sekretariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.18535,106.801358,OpenStreetMap (Overpass API),way/495395094
-OV-JB-381,KEMBANGAN,KEMBANGAN SELATAN,Sekretariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.195063,106.747562,OpenStreetMap (Overpass API),way/495402104
-OV-JB-382,TAMAN SARI,KRUKUT,Sekretariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.150727,106.810484,OpenStreetMap (Overpass API),way/496586401
-OV-JB-383,KALIDERES,SEMANAN,Sekretariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.165061,106.702404,OpenStreetMap (Overpass API),way/499778142
-OV-JB-384,KALIDERES,KALIDERES,Sekretariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.152135,106.690418,OpenStreetMap (Overpass API),way/500877002
-OV-JB-385,KALIDERES,KAMAL,Sekretariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.099482,106.705918,OpenStreetMap (Overpass API),way/502250371
-OV-JB-386,TAMBORA,DURI SELATAN,Sekretariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.158577,106.801277,OpenStreetMap (Overpass API),way/506848577
-OV-JB-387,TAMBORA,JEMBATAN LIMA,Sekretariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.147885,106.79721,OpenStreetMap (Overpass API),way/507224876
-OV-JB-388,KALIDERES,TEGAL ALUR,Sekretariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.124623,106.721072,OpenStreetMap (Overpass API),way/508955411
-OV-JB-389,TAMAN SARI,MAPHAR,Sekretariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.148185,106.816777,OpenStreetMap (Overpass API),way/512238489
-OV-JB-390,CENGKARENG,RAWA BUAYA,Sekretariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.161967,106.739647,OpenStreetMap (Overpass API),way/513554746
-OV-JB-391,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,Sekretariat RW 06,Gedung Pemerintahan,office:government,Jalan Tanjung Duren Timur,-6.179852,106.788396,OpenStreetMap (Overpass API),way/515415650
-OV-JB-392,CENGKARENG,CENGKARENG BARAT,Sekretariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.145343,106.72753,OpenStreetMap (Overpass API),way/516542343
-OV-JB-393,GROGOL PETAMBURAN,WIJAYA KUSUMA,Sekretariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.155697,106.778001,OpenStreetMap (Overpass API),way/521856843
-OV-JB-394,CENGKARENG,CENGKARENG BARAT,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.14385,106.724233,OpenStreetMap (Overpass API),way/316896250
-OV-JB-395,CENGKARENG,CENGKARENG BARAT,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.14656,106.732585,OpenStreetMap (Overpass API),way/334821069
-OV-JB-396,TAMBORA,DURI SELATAN,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.159348,106.801017,OpenStreetMap (Overpass API),way/489257888
-OV-JB-397,TAMBORA,JEMBATAN LIMA,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.14401,106.793897,OpenStreetMap (Overpass API),way/490047956
-OV-JB-398,TAMBORA,PEKOJAN,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.141623,106.80262,OpenStreetMap (Overpass API),way/491583110
-OV-JB-399,KEBON JERUK,KEDOYA UTARA,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.162218,106.754437,OpenStreetMap (Overpass API),way/493594394
-OV-JB-400,PALMERAH,PALMERAH,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.20589,106.792737,OpenStreetMap (Overpass API),way/493633433
-OV-JB-401,PALMERAH,KEMANGGISAN,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.192789,106.786207,OpenStreetMap (Overpass API),way/494099983
-OV-JB-402,TAMBORA,DURI UTARA,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.154133,106.802806,OpenStreetMap (Overpass API),way/494634654
-OV-JB-403,TAMBORA,TANAH SEREAL,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.152454,106.810008,OpenStreetMap (Overpass API),way/495328967
-OV-JB-404,PALMERAH,SLIPI,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.188902,106.801979,OpenStreetMap (Overpass API),way/495395292
-OV-JB-405,KEMBANGAN,MERUYA UTARA,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.19391,106.738674,OpenStreetMap (Overpass API),way/495402731
-OV-JB-406,PALMERAH,SLIPI,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.195245,106.801688,OpenStreetMap (Overpass API),way/497089944
-OV-JB-407,KALIDERES,SEMANAN,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.158056,106.705296,OpenStreetMap (Overpass API),way/499250369
-OV-JB-408,KALIDERES,KALIDERES,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.143192,106.695489,OpenStreetMap (Overpass API),way/500877001
-OV-JB-409,KALIDERES,KAMAL,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.10976,106.701955,OpenStreetMap (Overpass API),way/502327887
-OV-JB-410,KEBON JERUK,KEDOYA UTARA,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.167011,106.765124,OpenStreetMap (Overpass API),way/505499324
-OV-JB-411,KALIDERES,KALIDERES,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.143808,106.70223,OpenStreetMap (Overpass API),way/507229275
-OV-JB-412,KALIDERES,TEGAL ALUR,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.123159,106.720195,OpenStreetMap (Overpass API),way/508955390
-OV-JB-413,TAMAN SARI,TAMAN SARI,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.154526,106.820965,OpenStreetMap (Overpass API),way/510698497
-OV-JB-414,CENGKARENG,RAWA BUAYA,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.164164,106.741021,OpenStreetMap (Overpass API),way/513554985
-OV-JB-415,TAMAN SARI,KRUKUT,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.158604,106.817491,OpenStreetMap (Overpass API),way/513573225
-OV-JB-416,CENGKARENG,DURI KOSAMBI,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.166504,106.725303,OpenStreetMap (Overpass API),way/514735130
-OV-JB-417,TAMBORA,ROA MALAKA,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.131916,106.812133,OpenStreetMap (Overpass API),way/515775743
-OV-JB-418,GROGOL PETAMBURAN,JELAMBAR,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.155805,106.787328,OpenStreetMap (Overpass API),way/517171139
-OV-JB-419,GROGOL PETAMBURAN,TOMANG,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.17355,106.795213,OpenStreetMap (Overpass API),way/518301904
-OV-JB-420,GROGOL PETAMBURAN,WIJAYA KUSUMA,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.153204,106.778119,OpenStreetMap (Overpass API),way/521966028
-OV-JB-421,CENGKARENG,KEDAUNG KALI ANGKE,Sekretariat RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.147336,106.766535,OpenStreetMap (Overpass API),way/523796037
-OV-JB-422,PALMERAH,JATIPULO,Sekretariat RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.181833,106.808666,OpenStreetMap (Overpass API),way/156915177
-OV-JB-423,CENGKARENG,KAPUK,Sekretariat RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.143395,106.749009,OpenStreetMap (Overpass API),way/316900148
-OV-JB-424,GROGOL PETAMBURAN,GROGOL,Sekretariat RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.15923,106.798709,OpenStreetMap (Overpass API),way/489257875
-OV-JB-425,TAMBORA,KRENDANG,Sekretariat RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.146514,106.806522,OpenStreetMap (Overpass API),way/492336618
-OV-JB-426,TAMBORA,DURI UTARA,Sekretariat RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.151561,106.804587,OpenStreetMap (Overpass API),way/494065390
-OV-JB-427,PALMERAH,KEMANGGISAN,Sekretariat RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.188528,106.789903,OpenStreetMap (Overpass API),way/494561839
-OV-JB-428,KEMBANGAN,KEMBANGAN SELATAN,Sekretariat RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.192688,106.749011,OpenStreetMap (Overpass API),way/495402101
-OV-JB-429,PALMERAH,KOTA BAMBU SELATAN,Sekretariat RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.184038,106.801056,OpenStreetMap (Overpass API),way/496038130
-OV-JB-430,KALIDERES,SEMANAN,Sekretariat RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.168327,106.705134,OpenStreetMap (Overpass API),way/499778094
-OV-JB-431,TAMBORA,JEMBATAN BESI,Sekretariat RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.154808,106.800263,OpenStreetMap (Overpass API),way/506629890
-OV-JB-432,KALIDERES,PEGADUNGAN,Sekretariat RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.132937,106.691549,OpenStreetMap (Overpass API),way/507229287
-OV-JB-433,KEBON JERUK,KEBON JERUK,Sekretariat RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.191621,106.77354,OpenStreetMap (Overpass API),way/508109581
-OV-JB-434,TAMAN SARI,TAMAN SARI,Sekretariat RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.159028,106.824777,OpenStreetMap (Overpass API),way/510715709
-OV-JB-435,CENGKARENG,DURI KOSAMBI,Sekretariat RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.181274,106.7183,OpenStreetMap (Overpass API),way/515490584
-OV-JB-436,CENGKARENG,CENGKARENG BARAT,Sekretariat RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.130916,106.728814,OpenStreetMap (Overpass API),way/516619349
-OV-JB-437,GROGOL PETAMBURAN,JELAMBAR BARU,Sekretariat RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.153211,106.786836,OpenStreetMap (Overpass API),way/517171140
-OV-JB-438,CENGKARENG,CENGKARENG BARAT,Sekretariat RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.145442,106.73133,OpenStreetMap (Overpass API),way/518166969
-OV-JB-439,GROGOL PETAMBURAN,WIJAYA KUSUMA,Sekretariat RW 08,Gedung Pemerintahan,office:government,DKI Jakarta,-6.160168,106.771158,OpenStreetMap (Overpass API),way/521856844
-OV-JB-440,CENGKARENG,DURI KOSAMBI,Sekretariat RW 09,Gedung Pemerintahan,office:government,DKI Jakarta,-6.17214,106.716035,OpenStreetMap (Overpass API),way/315867415
-OV-JB-441,TAMBORA,JEMBATAN BESI,Sekretariat RW 09,Gedung Pemerintahan,office:government,DKI Jakarta,-6.155733,106.798496,OpenStreetMap (Overpass API),way/488397630
-OV-JB-442,TAMBORA,ANGKE,Sekretariat RW 09,Gedung Pemerintahan,office:government,DKI Jakarta,-6.143416,106.7907,OpenStreetMap (Overpass API),way/490047976
-OV-JB-443,TAMBORA,PEKOJAN,Sekretariat RW 09,Gedung Pemerintahan,office:government,DKI Jakarta,-6.138494,106.800453,OpenStreetMap (Overpass API),way/491583097
-OV-JB-444,PALMERAH,KEMANGGISAN,Sekretariat RW 09,Gedung Pemerintahan,office:government,DKI Jakarta,-6.191047,106.78382,OpenStreetMap (Overpass API),way/494099624
-OV-JB-445,TAMBORA,TANAH SEREAL,Sekretariat RW 09,Gedung Pemerintahan,office:government,DKI Jakarta,-6.153225,106.808317,OpenStreetMap (Overpass API),way/495328864
-OV-JB-446,KEMBANGAN,KEMBANGAN SELATAN,Sekretariat RW 09,Gedung Pemerintahan,office:government,DKI Jakarta,-6.195177,106.745985,OpenStreetMap (Overpass API),way/495402102
-OV-JB-447,KALIDERES,SEMANAN,Sekretariat RW 09,Gedung Pemerintahan,office:government,DKI Jakarta,-6.168617,106.696528,OpenStreetMap (Overpass API),way/499250364
-OV-JB-448,KALIDERES,KALIDERES,Sekretariat RW 09,Gedung Pemerintahan,office:government,DKI Jakarta,-6.148949,106.691468,OpenStreetMap (Overpass API),way/500913326
-OV-JB-449,KALIDERES,TEGAL ALUR,Sekretariat RW 09,Gedung Pemerintahan,office:government,DKI Jakarta,-6.119462,106.708847,OpenStreetMap (Overpass API),way/502327888
-OV-JB-450,TAMBORA,KALI ANYAR,Sekretariat RW 09,Gedung Pemerintahan,office:government,DKI Jakarta,-6.15322,106.801125,OpenStreetMap (Overpass API),way/506629888
-OV-JB-451,TAMAN SARI,MAPHAR,Sekretariat RW 09,Gedung Pemerintahan,office:government,DKI Jakarta,-6.15144,106.819251,OpenStreetMap (Overpass API),way/510931666
-OV-JB-452,CENGKARENG,RAWA BUAYA,Sekretariat RW 09,Gedung Pemerintahan,office:government,DKI Jakarta,-6.168541,106.737931,OpenStreetMap (Overpass API),way/512733007
-OV-JB-453,GROGOL PETAMBURAN,JELAMBAR,Sekretariat RW 09,Gedung Pemerintahan,office:government,DKI Jakarta,-6.156632,106.783951,OpenStreetMap (Overpass API),way/517171141
-OV-JB-454,CENGKARENG,CENGKARENG TIMUR,Sekretariat RW 09,Gedung Pemerintahan,office:government,DKI Jakarta,-6.145867,106.735807,OpenStreetMap (Overpass API),way/518276478
-OV-JB-455,CENGKARENG,KAPUK,Sekretariat RW 09,Gedung Pemerintahan,office:government,DKI Jakarta,-6.150257,106.747952,OpenStreetMap (Overpass API),way/522012612
-OV-JB-456,CENGKARENG,KAPUK,Sekretariat RW 10,Gedung Pemerintahan,office:government,,-6.142608,106.752846,OpenStreetMap (Overpass API),way/322422074
-OV-JB-457,KEMBANGAN,MERUYA SELATAN,Sekretariat RW 10,Gedung Pemerintahan,office:government,DKI Jakarta,-6.201584,106.728623,OpenStreetMap (Overpass API),way/496574703
-OV-JB-458,KEMBANGAN,MERUYA SELATAN,Sekretariat RW 10,Gedung Pemerintahan,office:government,DKI Jakarta,-6.207797,106.724471,OpenStreetMap (Overpass API),way/496608260
-OV-JB-459,CENGKARENG,DURI KOSAMBI,Sekretariat RW 10,Gedung Pemerintahan,office:government,DKI Jakarta,-6.167637,106.715698,OpenStreetMap (Overpass API),way/516524781
-OV-JB-460,GROGOL PETAMBURAN,JELAMBAR,Sekretariat RW 10,Gedung Pemerintahan,office:government,DKI Jakarta,-6.157952,106.784827,OpenStreetMap (Overpass API),way/517171077
-OV-JB-461,GROGOL PETAMBURAN,WIJAYA KUSUMA,Sekretariat RW 10,Gedung Pemerintahan,office:government,DKI Jakarta,-6.157722,106.778335,OpenStreetMap (Overpass API),way/521856845
-OV-JB-462,KALIDERES,TEGAL ALUR,Sekretariat RW 11,Gedung Pemerintahan,office:government,,-6.120711,106.714095,OpenStreetMap (Overpass API),way/316748092
-OV-JB-463,KEMBANGAN,JOGLO,Sekretariat RW 11,Gedung Pemerintahan,office:government,DKI Jakarta,-6.211642,106.743156,OpenStreetMap (Overpass API),way/497585905
-OV-JB-464,GROGOL PETAMBURAN,JELAMBAR,Sekretariat RW 11,Gedung Pemerintahan,office:government,DKI Jakarta,-6.159595,106.785751,OpenStreetMap (Overpass API),way/517182302
-OV-JB-465,GROGOL PETAMBURAN,TOMANG,Sekretariat RW 12,Gedung Pemerintahan,office:government,DKI Jakarta,-6.171564,106.802967,OpenStreetMap (Overpass API),way/508430966
-OV-JB-466,CENGKARENG,KAPUK,Sekretariat RW 13,Gedung Pemerintahan,office:government,,-6.144939,106.741916,OpenStreetMap (Overpass API),way/314689836
-OV-JB-467,KEBON JERUK,DURI KEPA,Sekretariat RW 14,Gedung Pemerintahan,office:government,DKI Jakarta,-6.166332,106.771467,OpenStreetMap (Overpass API),way/505720618
-OV-JB-468,CENGKARENG,KAPUK,Sekretariat RW 16,Gedung Pemerintahan,office:government,DKI Jakarta,-6.13925,106.74551,OpenStreetMap (Overpass API),way/522414832
-OV-JB-469,KEBON JERUK,SUKABUMI UTARA,Sekrtariat RW 06,Gedung Pemerintahan,office:government,DKI Jakarta,-6.203201,106.779629,OpenStreetMap (Overpass API),way/501533752
-OV-JB-470,CENGKARENG,CENGKARENG BARAT,Telkom Indonesia,Gedung Pemerintahan,office:government,DKI Jakarta,-6.149849,106.717982,OpenStreetMap (Overpass API),way/500647842
-OV-JB-471,KEBON JERUK,KELAPA DUA,UPPD Kebon Jeruk,Gedung Pemerintahan,office:government,,-6.198715,106.763855,OpenStreetMap (Overpass API),node/5616388421
-OV-JB-472,PALMERAH,KOTA BAMBU SELATAN,Indonesia Power,Gedung Pemerintahan,office:government,DKI Jakarta,-6.188028,106.809045,OpenStreetMap (Overpass API),way/495395305
-OV-JB-473,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,KUA Kebon Jeruk,Gedung Pemerintahan,office:government,DKI Jakarta,-6.183352,106.779559,OpenStreetMap (Overpass API),way/157205909
-OV-JB-474,GROGOL PETAMBURAN,JELAMBAR,Wijaya Biro SIM,Gedung Pemerintahan,office:government,"Jalan Latumen III Barat, 12, Jakarta Barat",-6.160823,106.790267,OpenStreetMap (Overpass API),node/5321025751
-OV-JB-475,PALMERAH,PALMERAH,Kantor RW 016,Gedung Pemerintahan,office:government,DKI Jakarta,-6.203004,106.794082,OpenStreetMap (Overpass API),way/492969257
-OV-JB-476,KALIDERES,KAMAL,Balai RW 010,Gedung Pemerintahan,office:government,DKI Jakarta,-6.119226,106.703219,OpenStreetMap (Overpass API),way/502327658
-OV-JB-477,PALMERAH,PALMERAH,Balai RW 014,Gedung Pemerintahan,office:government,DKI Jakarta,-6.20748,106.790179,OpenStreetMap (Overpass API),way/486528923
-OV-JB-478,KALIDERES,KAMAL,Balai RW 016,Gedung Pemerintahan,office:government,DKI Jakarta,-6.119411,106.699851,OpenStreetMap (Overpass API),way/508079388
-OV-JB-479,TAMAN SARI,TAMAN SARI,Kantor RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.151985,106.823211,OpenStreetMap (Overpass API),way/509134541
-OV-JB-480,CENGKARENG,DURI KOSAMBI,Kantor RW 07,Gedung Pemerintahan,office:government,,-6.1666,106.726366,OpenStreetMap (Overpass API),way/315867359
-OV-JB-481,KALIDERES,PEGADUNGAN,Kantor RW 17,Gedung Pemerintahan,office:government,DKI Jakarta,-6.135352,106.711065,OpenStreetMap (Overpass API),way/507486861
-OV-JB-482,TAMBORA,KRENDANG,Balai RW 01,Gedung Pemerintahan,office:government,DKI Jakarta,-6.145333,106.806562,OpenStreetMap (Overpass API),way/156917457
-OV-JB-483,TAMBORA,DURI SELATAN,Balai RW 02,Gedung Pemerintahan,office:government,DKI Jakarta,-6.156595,106.801085,OpenStreetMap (Overpass API),way/489184872
-OV-JB-484,KEMBANGAN,KEMBANGAN SELATAN,Balai RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.18227,106.748214,OpenStreetMap (Overpass API),way/492953070
-OV-JB-485,PALMERAH,KOTA BAMBU SELATAN,RW Siaga 09,Gedung Pemerintahan,office:government,DKI Jakarta,-6.183117,106.8067,OpenStreetMap (Overpass API),way/496038055
-OV-JB-486,PALMERAH,JATIPULO,RW Siaga 09,Gedung Pemerintahan,office:government,DKI Jakarta,-6.180728,106.806376,OpenStreetMap (Overpass API),way/497108831
-OV-JB-487,KEMBANGAN,MERUYA UTARA,Kantor PJU,Gedung Pemerintahan,office:government,Jalan Raya Meruya Utara Rt 2/01,-6.196246,106.730148,OpenStreetMap (Overpass API),way/157212204
-OV-JB-488,KALIDERES,TEGAL ALUR,Pos RW 012,Gedung Pemerintahan,office:government,DKI Jakarta,-6.119865,106.729747,OpenStreetMap (Overpass API),way/509803414
-OV-JB-489,TAMBORA,JEMBATAN LIMA,PIK RW 03,Gedung Pemerintahan,office:government,DKI Jakarta,-6.145461,106.798438,OpenStreetMap (Overpass API),way/490047942
-OV-JB-490,CENGKARENG,CENGKARENG BARAT,Pos RW 01,Gedung Pemerintahan,office:government,,-6.149692,106.72323,OpenStreetMap (Overpass API),way/314679085
-OV-JB-491,TAMAN SARI,PINANGSIA,Pos RW 02,Gedung Pemerintahan,office:government,Jl. Pangeran Jayakarta,-6.139723,106.820618,OpenStreetMap (Overpass API),way/156918948
-OV-JB-492,TAMAN SARI,PINANGSIA,Pos RW 04,Gedung Pemerintahan,office:government,Jalan Mangga Dua Raya,-6.137801,106.817939,OpenStreetMap (Overpass API),way/156918952
-OV-JB-493,PALMERAH,PALMERAH,Pos RW 04,Gedung Pemerintahan,office:government,DKI Jakarta,-6.198539,106.794928,OpenStreetMap (Overpass API),way/494099201
-OV-JB-494,TAMBORA,KALI ANYAR,Pos RW 07,Gedung Pemerintahan,office:government,DKI Jakarta,-6.147068,106.802013,OpenStreetMap (Overpass API),way/156917463
-OV-JB-495,CENGKARENG,KEDAUNG KALI ANGKE,Pos RW 08,Gedung Pemerintahan,office:government,,-6.157133,106.75496,OpenStreetMap (Overpass API),way/314085973
-OV-JB-496,CENGKARENG,RAWA BUAYA,Pos RW 15,Gedung Pemerintahan,office:government,,-6.148941,106.740711,OpenStreetMap (Overpass API),way/316766679
-OV-JB-497,GROGOL PETAMBURAN,WIJAYA KUSUMA,PBSI,Gedung Pemerintahan,office:government,DKI Jakarta,-6.155555,106.774607,OpenStreetMap (Overpass API),way/521856828
+OV-JB-060,GROGOL PETAMBURAN,JELAMBAR BARU,Dinas Sosial Sasana Tresna Werdha,Gedung Pemerintahan,office:government,,-6.15223,106.790293,OpenStreetMap (Overpass API),node/6284617985
+OV-JB-061,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,KPP Pratama Jakarta Kebon Jeruk I,Gedung Pemerintahan,office:government,DKI Jakarta,-6.186093,106.782375,OpenStreetMap (Overpass API),way/484439756
+OV-JB-062,GROGOL PETAMBURAN,TANJUNG DUREN UTARA,Kantor Lurah Tanjung Duren Utara,Gedung Pemerintahan,office:government,DKI Jakarta,-6.173352,106.788962,OpenStreetMap (Overpass API),way/156922054
+OV-JB-063,GROGOL PETAMBURAN,TOMANG,Kantor Wilayah DJP Jakarta Barat,Gedung Pemerintahan,office:government,,-6.178304,106.798797,OpenStreetMap (Overpass API),node/6210540791
+OV-JB-064,PALMERAH,KOTA BAMBU UTARA,Pemerintah Provinsi Riau Jakarta,Gedung Pemerintahan,office:government,"Jalan Brigjen Katamso, 35A",-6.188962,106.799817,OpenStreetMap (Overpass API),node/6260013694
+OV-JB-065,CENGKARENG,DURI KOSAMBI,Dinas Perhubungan Jakarta Barat,Gedung Pemerintahan,office:government,DKI Jakarta,-6.160637,106.72514,OpenStreetMap (Overpass API),way/515552345
+OV-JB-066,GROGOL PETAMBURAN,JELAMBAR,KUA Kecamatan Grogol Petamburan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.157423,106.782202,OpenStreetMap (Overpass API),way/517171091
+OV-JB-067,PALMERAH,KOTA BAMBU SELATAN,Kantor Lurah Kota Bambu Selatan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.185089,106.801932,OpenStreetMap (Overpass API),way/495395307
+OV-JB-068,GROGOL PETAMBURAN,TOMANG,Mabes AD Direktorat Perhubungan,Gedung Pemerintahan,office:government,,-6.177929,106.795794,OpenStreetMap (Overpass API),node/6210540389
+OV-JB-069,PALMERAH,KOTA BAMBU UTARA,Pengadilan Negeri Jakarta Barat,Gedung Pemerintahan,amenity:courthouse,Letjend. Siswondo Parman,-6.193204,106.79788,OpenStreetMap (Overpass API),way/156928896
+OV-JB-070,CENGKARENG,CENGKARENG BARAT,KPP Pratama Jakarta Cengkareng,Gedung Pemerintahan,office:government,DKI Jakarta,-6.142542,106.730219,OpenStreetMap (Overpass API),way/335519371
+OV-JB-071,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,Kantor Camat Grogol Petamburan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.177986,106.783293,OpenStreetMap (Overpass API),way/156922053
+OV-JB-072,CENGKARENG,KEDAUNG KALI ANGKE,Kantor Lurah Kedaung Kaliangke,Gedung Pemerintahan,office:government,DKI Jakarta,-6.153578,106.762145,OpenStreetMap (Overpass API),way/519953308
+OV-JB-073,KEMBANGAN,KEMBANGAN SELATAN,Kantor Lurah Kembangan Selatan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.183283,106.751811,OpenStreetMap (Overpass API),way/156917360
+OV-JB-074,KEMBANGAN,KEMBANGAN SELATAN,Pengadilan Agama Jakarta Barat,Gedung Pemerintahan,office:government,DKI Jakarta,-6.185012,106.755232,OpenStreetMap (Overpass API),way/494155129
+OV-JB-075,KALIDERES,KALIDERES,Rumah Detensi Imigrasi Jakarta,Gedung Pemerintahan,office:government,DKI Jakarta,-6.149199,106.70325,OpenStreetMap (Overpass API),way/500913130
+OV-JB-076,GROGOL PETAMBURAN,TOMANG,KPP Pratama Grogol Petamburan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.178288,106.796151,OpenStreetMap (Overpass API),way/518301830
+OV-JB-077,KEBON JERUK,KEBON JERUK,KPP Pratama Jakarta Kembangan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.187691,106.774886,OpenStreetMap (Overpass API),way/511179579
+OV-JB-078,CENGKARENG,CENGKARENG BARAT,Kantor Lurah Cengkareng Timur,Gedung Pemerintahan,office:government,"Jalan Fajar Baru Utara, DKI Jakarta",-6.145147,106.733239,OpenStreetMap (Overpass API),way/518166929
+OV-JB-079,PALMERAH,KOTA BAMBU SELATAN,Kantor Lurah Kota Bambu Utara,Gedung Pemerintahan,office:government,DKI Jakarta,-6.185506,106.807439,OpenStreetMap (Overpass API),way/156919207
+OV-JB-080,KEBON JERUK,SUKABUMI SELATAN,Kantor Lurah Sukabumi Selatan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.217811,106.769938,OpenStreetMap (Overpass API),way/499839530
+OV-JB-081,KEMBANGAN,MERUYA UTARA,Kantor Walikota Jakarta Barat,Gedung Pemerintahan,office:government,DKI Jakarta,-6.185973,106.737657,OpenStreetMap (Overpass API),way/494189226
+OV-JB-082,TAMAN SARI,PINANGSIA,Pusat Konservasi Cagar Budaya,Gedung Pemerintahan,office:government,,-6.136218,106.813244,OpenStreetMap (Overpass API),node/14335865201
+OV-JB-083,GROGOL PETAMBURAN,TOMANG,KPP Pratama Jakarta Palmerah,Gedung Pemerintahan,office:government,DKI Jakarta,-6.179621,106.797014,OpenStreetMap (Overpass API),way/156915176
+OV-JB-084,KEMBANGAN,KEMBANGAN UTARA,Kantor Lurah Kembangan Utara,Gedung Pemerintahan,office:government,DKI Jakarta,-6.179109,106.735342,OpenStreetMap (Overpass API),way/493711357
+OV-JB-085,TAMBORA,ROA MALAKA,KPP Pratama Jakarta Tambora,Gedung Pemerintahan,office:government,"Jalan Roa Malaka Selatan, DKI Jakarta",-6.135736,106.810563,OpenStreetMap (Overpass API),way/491984860
+OV-JB-086,TAMBORA,KALI ANYAR,Kantor Kelurahan Duri Utara,Gedung Pemerintahan,office:government,DKI Jakarta,-6.154863,106.80199,OpenStreetMap (Overpass API),way/494634666
+OV-JB-087,TAMBORA,JEMBATAN BESI,Kantor Lurah Jembatabn Besi,Gedung Pemerintahan,office:government,DKI Jakarta,-6.152719,106.797942,OpenStreetMap (Overpass API),way/489423488
+OV-JB-088,KEBON JERUK,KEDOYA SELATAN,Kantor Lurah Kedoya Selatan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.179886,106.758991,OpenStreetMap (Overpass API),way/509126746
+OV-JB-089,KEMBANGAN,JOGLO,Kantor Lurah Meruya Selatan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.214647,106.736335,OpenStreetMap (Overpass API),way/496571974
+OV-JB-090,KEBON JERUK,SUKABUMI UTARA,Kantor Lurah Sukabumi Utara,Gedung Pemerintahan,office:government,DKI Jakarta,-6.210031,106.777637,OpenStreetMap (Overpass API),way/500872026
+OV-JB-091,KALIDERES,KALIDERES,PT. PLN Pelayanan Kalideres,Gedung Pemerintahan,office:government,DKI Jakarta,-6.147923,106.694302,OpenStreetMap (Overpass API),way/500648151
+OV-JB-092,KEMBANGAN,KEMBANGAN UTARA,Balai Penyuluhan Pertanian,Gedung Pemerintahan,office:government,DKI Jakarta,-6.176007,106.746512,OpenStreetMap (Overpass API),way/493711348
+OV-JB-093,TAMAN SARI,PINANGSIA,Kantor Kecamatan Tamansari,Gedung Pemerintahan,office:government,DKI Jakarta,-6.134205,106.815388,OpenStreetMap (Overpass API),way/156918938
+OV-JB-094,GROGOL PETAMBURAN,JELAMBAR BARU,Kantor Lurah Jelambar Baru,Gedung Pemerintahan,office:government,DKI Jakarta,-6.147249,106.781537,OpenStreetMap (Overpass API),way/519224926
+OV-JB-095,TAMBORA,KALI ANYAR,Kantor Lurah Jembatan Lima,Gedung Pemerintahan,office:government,DKI Jakarta,-6.146177,106.801288,OpenStreetMap (Overpass API),way/492336597
+OV-JB-096,GROGOL PETAMBURAN,WIJAYA KUSUMA,Kantor Lurah Wijaya Kusuma,Gedung Pemerintahan,office:government,DKI Jakarta,-6.15364,106.772438,OpenStreetMap (Overpass API),way/521966017
+OV-JB-097,TAMBORA,JEMBATAN LIMA,Sekretariat Panwas Tambora,Gedung Pemerintahan,office:government,DKI Jakarta,-6.148102,106.793302,OpenStreetMap (Overpass API),way/484094819
+OV-JB-098,CENGKARENG,DURI KOSAMBI,Kantor Lurah Duri Kosambi,Gedung Pemerintahan,office:government,DKI Jakarta,-6.170093,106.722351,OpenStreetMap (Overpass API),way/315867351
+OV-JB-099,TAMBORA,DURI SELATAN,Kantor Lurah Duri Selatan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.158174,106.802507,OpenStreetMap (Overpass API),way/495346762
+OV-JB-100,KEBON JERUK,KEDOYA SELATAN,Kantor Lurah Kedoya Utara,Gedung Pemerintahan,office:government,DKI Jakarta,-6.176987,106.767387,OpenStreetMap (Overpass API),way/512260729
+OV-JB-101,TAMAN SARI,MAPHAR,Kantor Lurah Mangga Besar,Gedung Pemerintahan,office:government,DKI Jakarta,-6.147348,106.81929,OpenStreetMap (Overpass API),way/156917851
+OV-JB-102,KEMBANGAN,KEMBANGAN SELATAN,Kantor Lurah Meruya Utara,Gedung Pemerintahan,office:government,DKI Jakarta,-6.196335,106.747602,OpenStreetMap (Overpass API),way/157206022
+OV-JB-103,TAMBORA,TANAH SEREAL,Kantor Lurah Tanah Sereal,Gedung Pemerintahan,office:government,DKI Jakarta,-6.15866,106.808737,OpenStreetMap (Overpass API),way/156919547
+OV-JB-104,KEBON JERUK,KELAPA DUA,Kantor Camat Kebon Jeruk,Gedung Pemerintahan,office:government,DKI Jakarta,-6.1988,106.76426,OpenStreetMap (Overpass API),way/508109465
+OV-JB-105,TAMBORA,ANGKE,Kantor Kecamatan Tambora,Gedung Pemerintahan,office:government,DKI Jakarta,-6.143514,106.791294,OpenStreetMap (Overpass API),way/490047981
+OV-JB-106,PALMERAH,KEMANGGISAN,Kantor Lurah Kemanggisan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.192378,106.786615,OpenStreetMap (Overpass API),way/156917692
+OV-JB-107,KEBON JERUK,KEBON JERUK,Kantor Lurah kebon Jeruk,Gedung Pemerintahan,office:government,DKI Jakarta,-6.189974,106.772963,OpenStreetMap (Overpass API),way/508109490
+OV-JB-108,CENGKARENG,RAWA BUAYA,Kantor Samsat Daan Mogot,Gedung Pemerintahan,office:government,,-6.153694,106.738013,OpenStreetMap (Overpass API),way/528305247
+OV-JB-109,KEBON JERUK,KELAPA DUA,Pelatihan Anak Usia Dini,Gedung Pemerintahan,office:government,DKI Jakarta,-6.198379,106.7652,OpenStreetMap (Overpass API),way/508109461
+OV-JB-110,TAMAN SARI,PINANGSIA,KPP Pratama Penjaringan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.135647,106.813703,OpenStreetMap (Overpass API),way/120141216
+OV-JB-111,KEMBANGAN,KEMBANGAN UTARA,KUA Kecamatan Kembangan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.181107,106.734868,OpenStreetMap (Overpass API),way/493711396
+OV-JB-112,CENGKARENG,CENGKARENG BARAT,Kantor Camat Cengkareng,Gedung Pemerintahan,office:government,DKI Jakarta,-6.150337,106.726883,OpenStreetMap (Overpass API),way/316896252
+OV-JB-113,TAMBORA,JEMBATAN BESI,Kantor Lurah Kali Anyar,Gedung Pemerintahan,office:government,DKI Jakarta,-6.156287,106.799341,OpenStreetMap (Overpass API),way/156917734
+OV-JB-114,KEBON JERUK,SUKABUMI SELATAN,Kantor Lurah Kelapa Dua,Gedung Pemerintahan,office:government,DKI Jakarta,-6.214353,106.769567,OpenStreetMap (Overpass API),way/508583296
+OV-JB-115,KALIDERES,PEGADUNGAN,Kantor Lurah Pegadungan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.129848,106.710895,OpenStreetMap (Overpass API),way/507229176
+OV-JB-116,KEMBANGAN,KEMBANGAN UTARA,Kantor Lurah Rawa Buaya,Gedung Pemerintahan,office:government,DKI Jakarta,-6.169735,106.734455,OpenStreetMap (Overpass API),way/512733003
+OV-JB-117,TAMBORA,PEKOJAN,Kantor Lurah Roa Malaka,Gedung Pemerintahan,office:government,DKI Jakarta,-6.132475,106.80758,OpenStreetMap (Overpass API),way/211849550
+OV-JB-118,KALIDERES,TEGAL ALUR,Kantor Lurah Tegal Alur,Gedung Pemerintahan,office:government,DKI Jakarta,-6.118369,106.719787,OpenStreetMap (Overpass API),way/509195632
+OV-JB-119,CENGKARENG,CENGKARENG BARAT,Kantor UPPRD Cengkareng,Gedung Pemerintahan,office:government,"Jalan Lingkar Barat, 11, Cengkareng Timur, West Jakarta",-6.149798,106.728232,OpenStreetMap (Overpass API),way/371565271
+OV-JB-120,KALIDERES,KALIDERES,PT. PLN Area Cengkareng,Gedung Pemerintahan,office:government,DKI Jakarta,-6.153708,106.702976,OpenStreetMap (Overpass API),way/500647736
+OV-JB-121,CENGKARENG,KEDAUNG KALI ANGKE,SATPAS POLDA Metro Jaya,Gedung Pemerintahan,office:government,DKI Jakarta,-6.15318,106.757575,OpenStreetMap (Overpass API),way/156918145
+OV-JB-122,KALIDERES,KALIDERES,Gedung Pertemuan Citra,Gedung Pemerintahan,amenity:townhall,,-6.147902,106.693697,OpenStreetMap (Overpass API),way/500648153
+OV-JB-123,PALMERAH,KEMANGGISAN,KUA Kecamatan Palmerah,Gedung Pemerintahan,office:government,Jalan Melati Putih,-6.193226,106.791296,OpenStreetMap (Overpass API),way/156921637
+OV-JB-124,KALIDERES,KALIDERES,Kantor Camat Kalideres,Gedung Pemerintahan,office:government,DKI Jakarta,-6.14226,106.702163,OpenStreetMap (Overpass API),way/507229281
+OV-JB-125,KEMBANGAN,MERUYA UTARA,Kantor Camat Kembangan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.195257,106.736464,OpenStreetMap (Overpass API),way/505432101
+OV-JB-126,KALIDERES,KAMAL,Kantor Kelurahan Benda,Gedung Pemerintahan,office:government,,-6.119361,106.687823,OpenStreetMap (Overpass API),way/510628301
+OV-JB-127,KEBON JERUK,KEBON JERUK,Kantor Lurah Duri Kepa,Gedung Pemerintahan,office:government,DKI Jakarta,-6.185041,106.77322,OpenStreetMap (Overpass API),way/157198012
+OV-JB-128,GROGOL PETAMBURAN,TOMANG,Kantor Lurah Jati Pulo,Gedung Pemerintahan,office:government,DKI Jakarta,-6.177106,106.804264,OpenStreetMap (Overpass API),way/156915048
+OV-JB-129,KALIDERES,KALIDERES,Kantor Lurah Kalideres,Gedung Pemerintahan,office:government,DKI Jakarta,-6.143292,106.692457,OpenStreetMap (Overpass API),way/500876984
+OV-JB-130,TAMAN SARI,KRUKUT,Kantor Lurah Keagungan,Gedung Pemerintahan,office:government,"Jalan Keagungan, 57-59, DKI Jakarta",-6.150912,106.814948,OpenStreetMap (Overpass API),way/156918494
+OV-JB-131,TAMAN SARI,PINANGSIA,Kantor Lurah Pinangsia,Gedung Pemerintahan,office:government,DKI Jakarta,-6.138051,106.819684,OpenStreetMap (Overpass API),way/156918940
+OV-JB-132,KEMBANGAN,SRENGSENG,Kantor Lurah Srengseng,Gedung Pemerintahan,office:government,DKI Jakarta,-6.203577,106.756728,OpenStreetMap (Overpass API),way/500304815
+OV-JB-133,TAMAN SARI,TAMAN SARI,Kantor Lurah Tamansari,Gedung Pemerintahan,office:government,DKI Jakarta,-6.150634,106.823254,OpenStreetMap (Overpass API),way/509130668
+OV-JB-134,GROGOL PETAMBURAN,WIJAYA KUSUMA,PMI Kota Jakarta Barat,Gedung Pemerintahan,office:government,DKI Jakarta,-6.151861,106.775229,OpenStreetMap (Overpass API),way/521966020
+OV-JB-135,GROGOL PETAMBURAN,TOMANG,UPPD Grogol Petamburan,Gedung Pemerintahan,office:government,,-6.176374,106.797443,OpenStreetMap (Overpass API),node/5162758521
+OV-JB-136,TAMBORA,PEKOJAN,KUA Kecamatan Tambora,Gedung Pemerintahan,office:government,DKI Jakarta,-6.140796,106.803539,OpenStreetMap (Overpass API),way/491583082
+OV-JB-137,PALMERAH,PALMERAH,Kantor Camat Palmerah,Gedung Pemerintahan,office:government,DKI Jakarta,-6.198878,106.786947,OpenStreetMap (Overpass API),way/493633451
+OV-JB-138,PALMERAH,PALMERAH,Kantor Camat Palmerah,Gedung Pemerintahan,office:government,,-6.199419,106.78762,OpenStreetMap (Overpass API),way/505440208
+OV-JB-139,GROGOL PETAMBURAN,JELAMBAR,Kantor Lurah Jelambar,Gedung Pemerintahan,office:government,DKI Jakarta,-6.161406,106.781531,OpenStreetMap (Overpass API),way/517182301
+OV-JB-140,TAMBORA,KALI ANYAR,Kantor Lurah Krendang,Gedung Pemerintahan,office:government,DKI Jakarta,-6.152129,106.801861,OpenStreetMap (Overpass API),way/153318857
+OV-JB-141,PALMERAH,PALMERAH,Kantor Lurah Palmerah,Gedung Pemerintahan,office:government,DKI Jakarta,-6.20214,106.787111,OpenStreetMap (Overpass API),way/493633476
+OV-JB-142,KEMBANGAN,MERUYA UTARA,UPPD & PTSP Kembangan,Gedung Pemerintahan,office:government,,-6.186644,106.737369,OpenStreetMap (Overpass API),node/5091061225
+OV-JB-143,TAMBORA,PEKOJAN,Kantor Lurah Pekojan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.139456,106.800753,OpenStreetMap (Overpass API),way/491583114
+OV-JB-144,KALIDERES,SEMANAN,Kantor Lurah Semanan,Gedung Pemerintahan,office:government,DKI Jakarta,-6.160026,106.705421,OpenStreetMap (Overpass API),way/499250292
+OV-JB-145,TAMBORA,KRENDANG,Kantor Lurah Tambora,Gedung Pemerintahan,office:government,DKI Jakarta,-6.146743,106.808569,OpenStreetMap (Overpass API),way/496640530
+OV-JB-146,TAMAN SARI,KEAGUNGAN,Kantor Lurah Glodok,Gedung Pemerintahan,office:government,DKI Jakarta,-6.146261,106.812987,OpenStreetMap (Overpass API),way/493934323
+OV-JB-147,GROGOL PETAMBURAN,GROGOL,Kantor Lurah Grogol,Gedung Pemerintahan,office:government,DKI Jakarta,-6.159313,106.793383,OpenStreetMap (Overpass API),way/156909655
+OV-JB-148,TAMAN SARI,KRUKUT,Kantor Lurah Krukut,Gedung Pemerintahan,office:government,DKI Jakarta,-6.155685,106.816554,OpenStreetMap (Overpass API),way/511606265
+OV-JB-149,TAMAN SARI,MAPHAR,Kantor Lurah Maphar,Gedung Pemerintahan,office:government,DKI Jakarta,-6.153901,106.819564,OpenStreetMap (Overpass API),way/510931672
+OV-JB-150,GROGOL PETAMBURAN,TOMANG,Kantor Lurah Tomang,Gedung Pemerintahan,office:government,DKI Jakarta,-6.171833,106.80014,OpenStreetMap (Overpass API),way/518483274
+OV-JB-151,TAMAN SARI,MAPHAR,Paroki Mangga Besar,Gedung Pemerintahan,office:government,Jl. Mangga Besar Raya,-6.148149,106.821769,OpenStreetMap (Overpass API),way/155252923
+OV-JB-152,PALMERAH,KOTA BAMBU UTARA,Pusdiklat PLN & PGN,Gedung Pemerintahan,office:government,DKI Jakarta,-6.193869,106.796781,OpenStreetMap (Overpass API),way/121239712
+OV-JB-153,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,Gedung Data Tomang,Gedung Pemerintahan,office:government,DKI Jakarta,-6.18175,106.788336,OpenStreetMap (Overpass API),way/514712502
+OV-JB-154,TAMBORA,JEMBATAN LIMA,Kantor Lurah Angke,Gedung Pemerintahan,office:government,DKI Jakarta,-6.143405,106.800145,OpenStreetMap (Overpass API),way/490047939
+OV-JB-155,KEMBANGAN,JOGLO,Kantor Lurah Joglo,Gedung Pemerintahan,office:government,DKI Jakarta,-6.220507,106.735457,OpenStreetMap (Overpass API),way/156924237
+OV-JB-156,KALIDERES,KAMAL,Kantor Lurah Kamal,Gedung Pemerintahan,office:government,DKI Jakarta,-6.104387,106.706134,OpenStreetMap (Overpass API),way/502250203
+OV-JB-157,CENGKARENG,CENGKARENG TIMUR,Kantor Lurah Kapuk,Gedung Pemerintahan,office:government,DKI Jakarta,-6.13135,106.746148,OpenStreetMap (Overpass API),way/156926425
+OV-JB-158,PALMERAH,SLIPI,Kantor Lurah Slipi,Gedung Pemerintahan,office:government,DKI Jakarta,-6.193644,106.801898,OpenStreetMap (Overpass API),way/497090093
+OV-JB-159,PALMERAH,KEMANGGISAN,Komplek Sekneg RI,Gedung Pemerintahan,office:government,,-6.187283,106.793006,OpenStreetMap (Overpass API),way/156923222
+OV-JB-160,CENGKARENG,CENGKARENG BARAT,Telkom Indonesia,Gedung Pemerintahan,office:government,DKI Jakarta,-6.149849,106.717982,OpenStreetMap (Overpass API),way/500647842
+OV-JB-161,KEBON JERUK,KELAPA DUA,UPPD Kebon Jeruk,Gedung Pemerintahan,office:government,,-6.198715,106.763855,OpenStreetMap (Overpass API),node/5616388421
+OV-JB-162,PALMERAH,KOTA BAMBU SELATAN,Indonesia Power,Gedung Pemerintahan,office:government,DKI Jakarta,-6.188028,106.809045,OpenStreetMap (Overpass API),way/495395305
+OV-JB-163,GROGOL PETAMBURAN,TANJUNG DUREN SELATAN,KUA Kebon Jeruk,Gedung Pemerintahan,office:government,DKI Jakarta,-6.183352,106.779559,OpenStreetMap (Overpass API),way/157205909
+OV-JB-164,GROGOL PETAMBURAN,JELAMBAR,Wijaya Biro SIM,Gedung Pemerintahan,office:government,"Jalan Latumen III Barat, 12, Jakarta Barat",-6.160823,106.790267,OpenStreetMap (Overpass API),node/5321025751
+OV-JB-165,KEMBANGAN,MERUYA UTARA,Kantor PJU,Gedung Pemerintahan,office:government,Jalan Raya Meruya Utara Rt 2/01,-6.196246,106.730148,OpenStreetMap (Overpass API),way/157212204
+OV-JB-166,GROGOL PETAMBURAN,WIJAYA KUSUMA,PBSI,Gedung Pemerintahan,office:government,DKI Jakarta,-6.155555,106.774607,OpenStreetMap (Overpass API),way/521856828

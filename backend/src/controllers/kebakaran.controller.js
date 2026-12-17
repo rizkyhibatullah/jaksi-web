@@ -24,6 +24,26 @@ export async function ringkasanEksekutif(req, res) {
   return sendData(res, await kebakaranService.getRingkasanEksekutif());
 }
 
+export async function aksesSaya(req, res) {
+  return sendData(res, kebakaranService.getAksesSaya(req.user));
+}
+
+export async function batasWilayah(req, res) {
+  return sendData(res, await kebakaranService.getBatasWilayah());
+}
+
+export async function statusPemodelan(req, res) {
+  return sendData(res, await kebakaranService.getStatusPemodelan());
+}
+
+export async function jalankanUlangPemodelan(req, res) {
+  const result = await kebakaranService.jalankanUlangPemodelan(req.user, {
+    ip: req.ip,
+    userAgent: req.get('user-agent'),
+  });
+  return sendData(res, result);
+}
+
 export async function risikoKelurahan(req, res) {
   const { rows, meta } = await kebakaranService.getRisikoKelurahan({
     kecamatan: queryValue(req, 'kecamatan'),
@@ -115,6 +135,35 @@ export async function createHidranPresisi(req, res) {
   );
   res.status(201);
   return sendData(res, created);
+}
+
+export async function createKejadianKebakaran(req, res) {
+  const result = await kebakaranService.createKejadianKebakaran(
+    req.user,
+    {
+      tanggalKejadian: bodyValue(req, 'tanggal_kejadian'),
+      kecamatan: bodyValue(req, 'kecamatan'),
+      kelurahan: bodyValue(req, 'kelurahan'),
+      alamat: bodyValue(req, 'alamat'),
+      penyebabBencana: bodyValue(req, 'penyebab_bencana'),
+      latitude: bodyValue(req, 'latitude'),
+      longitude: bodyValue(req, 'longitude'),
+      jumlahNilaiKerugian: bodyValue(req, 'jumlah_nilai_kerugian') ?? 0,
+      rusakRumahTinggal: bodyValue(req, 'rusak_rumah_tinggal') ?? 0,
+      rusakSemiPermanen: bodyValue(req, 'rusak_semi_permanen') ?? 0,
+      rusakGedung: bodyValue(req, 'rusak_gedung') ?? 0,
+      rusakGudang: bodyValue(req, 'rusak_gudang') ?? 0,
+      rusakKiosRuko: bodyValue(req, 'rusak_kios_ruko') ?? 0,
+      rusakLainnya: bodyValue(req, 'rusak_lainnya') ?? 0,
+      jumlahKorbanMeninggal: bodyValue(req, 'jumlah_korban_meninggal') ?? 0,
+      jumlahKorbanLuka: bodyValue(req, 'jumlah_korban_luka') ?? 0,
+      jumlahPengungsi: bodyValue(req, 'jumlah_pengungsi') ?? 0,
+      pelapor: bodyValue(req, 'pelapor'),
+    },
+    { ip: req.ip, userAgent: req.get('user-agent') },
+  );
+  res.status(201);
+  return sendData(res, result);
 }
 
 export async function updateHidranPresisi(req, res) {

@@ -1,4 +1,4 @@
-import { test } from 'node:test';
+﻿import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import request from 'supertest';
 import { createApp } from '../src/app.js';
@@ -21,18 +21,18 @@ test('ringkasan eksekutif mengembalikan agregat database kebakaran', async () =>
   assert.equal(data.ringkasan.hidran_presisi_rusak, 1);
   assert.equal(data.ringkasan.hidran_presisi_perlu_verifikasi, 53);
   assert.equal(data.ringkasan.total_usulan_hidran_baru, 20);
-  assert.equal(data.ringkasan.total_objek_vital, 497);
-  assert.equal(data.ringkasan.total_blind_spot_200m, 200);
-  assert.equal(data.objek_vital_dan_road_snapping.total_objek_vital, 497);
-  assert.equal(data.objek_vital_dan_road_snapping.usulan_mencakup_objek_vital_300m, 11);
-  assert.equal(data.infrastruktur_mitigasi.total_objek_vital_terpetakan, 497);
+  assert.equal(data.ringkasan.total_objek_vital, 166);
+  assert.equal(data.ringkasan.total_blind_spot_200m, 202);
+  assert.equal(data.objek_vital_dan_road_snapping.total_objek_vital, 166);
+  assert.equal(data.objek_vital_dan_road_snapping.usulan_mencakup_objek_vital_300m, 7);
+  assert.equal(data.infrastruktur_mitigasi.total_objek_vital_terpetakan, 166);
   assert.equal(data.ringkasan.distribusi_kategori.Tinggi, 20);
   assert.equal(data.ringkasan.distribusi_kategori.Sedang, 12);
   assert.equal(data.ringkasan.distribusi_kategori.Rendah, 24);
   assert.equal(data.ringkasan.distribusi_kategori.Tinggi + data.ringkasan.distribusi_kategori.Sedang + data.ringkasan.distribusi_kategori.Rendah, 56);
-  assert.equal(data.cakupan_radius_hidran.kejadian_aman_100m, 12);
-  assert.equal(data.cakupan_radius_hidran.kejadian_darurat_200m, 13);
-  assert.equal(data.cakupan_radius_hidran.kejadian_blind_spot_gt200m, 200);
+  assert.equal(data.cakupan_radius_hidran.kejadian_aman_100m, 11);
+  assert.equal(data.cakupan_radius_hidran.kejadian_darurat_200m, 12);
+  assert.equal(data.cakupan_radius_hidran.kejadian_blind_spot_gt200m, 202);
   assert.equal(data.kecamatan.length, 8);
   assert.equal(data.metadata.statistik_kejadian.nilai.jumlah_klaster_hotspot, 4);
 });
@@ -87,7 +87,7 @@ test('hotspot dapat difilter hanya klaster aktif', async () => {
   const blindSpot = await request(app)
     .get('/api/v1/kebakaran/hotspot-stdbscan?hanya_blind_spot=true')
     .expect(200);
-  assert.equal(blindSpot.body.meta.total, 200);
+  assert.equal(blindSpot.body.meta.total, 202);
   assert.ok(
     blindSpot.body.data.every(
       (row) => row.jarak_hidran_terdekat_m === null || row.jarak_hidran_terdekat_m > 200,
@@ -112,10 +112,10 @@ test('pos pemadam dan hidran mengembalikan data hasil import', async () => {
 
 test('objek vital dapat difilter dan dikembalikan sebagai GeoJSON', async () => {
   const all = await request(app).get('/api/v1/kebakaran/objek-vital').expect(200);
-  assert.equal(all.body.meta.total, 497);
-  assert.equal(all.body.meta.ringkasan_kategori['Gedung Pemerintahan'], 477);
+  assert.equal(all.body.meta.total, 166);
+  assert.equal(all.body.meta.ringkasan_kategori['Gedung Pemerintahan'], 146);
   assert.equal(all.body.meta.ringkasan_kategori['Cagar Budaya / Bersejarah'], 20);
-  assert.equal(all.body.data.length, 497);
+  assert.equal(all.body.data.length, 166);
   assert.ok(all.body.data.every((row) => Number.isFinite(row.latitude)));
   assert.ok(all.body.data.every((row) => row.id_objek && row.nama_objek));
 
@@ -130,14 +130,14 @@ test('objek vital dapat difilter dan dikembalikan sebagai GeoJSON', async () => 
   const tambora = await request(app)
     .get('/api/v1/kebakaran/objek-vital?kecamatan=tambora')
     .expect(200);
-  assert.equal(tambora.body.meta.total, 91);
+  assert.equal(tambora.body.meta.total, 24);
   assert.ok(tambora.body.data.every((row) => row.kecamatan === 'TAMBORA'));
 
   const geojson = await request(app)
     .get('/api/v1/kebakaran/objek-vital?format_geojson=true')
     .expect(200);
   assert.equal(geojson.body.data.type, 'FeatureCollection');
-  assert.equal(geojson.body.data.features.length, 497);
+  assert.equal(geojson.body.data.features.length, 166);
 });
 
 test('analisis jarak mitigasi mengembalikan jarak garis lurus', async () => {
